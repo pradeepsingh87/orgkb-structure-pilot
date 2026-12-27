@@ -1,0 +1,46 @@
+{
+ "conditions": [
+  [
+   "p1.0",
+   1.0,
+   0.0
+  ],
+  [
+   "p0.9",
+   0.9,
+   0.0
+  ],
+  [
+   "p0.7",
+   0.7,
+   0.0
+  ],
+  [
+   "p0.5",
+   0.5,
+   0.0
+  ],
+  [
+   "drop0.3",
+   1.0,
+   0.3
+  ]
+ ],
+ "draws": [
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "merge": "interleave (equal slots per hop)",
+ "bases": [
+  "hybrid",
+  "bm25"
+ ],
+ "ks": [
+  10,
+  20
+ ],
+ "questions": "dev+test multi-hop (60 MH2, 40 MH3)"
+}

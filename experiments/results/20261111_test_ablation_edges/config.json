@@ -1,0 +1,81 @@
+{
+ "k_main": 10,
+ "ks": [
+  10
+ ],
+ "k_rrf": 60,
+ "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+ "dense_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "bm25": {
+  "k1": 1.5,
+  "b": 0.75
+ },
+ "graph_local": {
+  "min_weight": 8,
+  "max_neighbors": 5,
+  "ref_entities": false
+ },
+ "agentic_iter": {
+  "read_m": 2,
+  "max_new": 3,
+  "merge_scheme": "step1_first",
+  "edge_filter": null,
+  "sentence_focus": false
+ },
+ "router_mapping": {
+  "single_hop": "hybrid",
+  "multi_hop": "agentic_iter",
+  "aggregation": "agentic_iter"
+ },
+ "bootstrap": {
+  "n": 1000,
+  "seed": 13
+ },
+ "tuned_on": "dev",
+ "tuned_at_k": 10,
+ "split": "test",
+ "systems": [
+  "graph_local_w1",
+  "agentic_iter_w1",
+  "graph_local_w3",
+  "agentic_iter_w3"
+ ],
+ "overrides": {
+  "graph_local_w1": [
+   "graph_local",
+   {
+    "min_weight": 1,
+    "max_neighbors": 5,
+    "ref_entities": false
+   }
+  ],
+  "agentic_iter_w1": [
+   "agentic_iter",
+   {
+    "read_m": 2,
+    "max_new": 3,
+    "merge_scheme": "step1_first",
+    "edge_filter": 1,
+    "sentence_focus": false
+   }
+  ],
+  "graph_local_w3": [
+   "graph_local",
+   {
+    "min_weight": 3,
+    "max_neighbors": 5,
+    "ref_entities": false
+   }
+  ],
+  "agentic_iter_w3": [
+   "agentic_iter",
+   {
+    "read_m": 2,
+    "max_new": 3,
+    "merge_scheme": "step1_first",
+    "edge_filter": 3,
+    "sentence_focus": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,1366 @@
+{
+ "split": "test",
+ "n_questions": 168,
+ "n_answerable": 147,
+ "n_unanswerable_excluded": 21,
+ "systems": {
+  "bm25": {
+   "k5": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9047619047619048,
+     "group_recall": 0.9047619047619048,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 0.1877242618883472
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.023809523809523808,
+     "group_recall": 0.47619047619047616,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 0.24341173816754322
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.28571428571428564,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 0.2825284285401202
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.2857142857142857,
+     "group_recall": 0.5059863945578231,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 0.23992854283798287
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.3333333333333333,
+     "group_recall": 0.5694525429219306,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 0.23412249660408274
+    }
+   },
+   "k10": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9523809523809523,
+     "group_recall": 0.9523809523809523,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 0.5763968095249895,
+     "full_support_ci95": [
+      0.8809523809523809,
+      1.0
+     ]
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.09523809523809523,
+     "group_recall": 0.5476190476190477,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 0.24347028580623806,
+     "full_support_ci95": [
+      0.023809523809523808,
+      0.19047619047619047
+     ]
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3333333333333334,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 0.4183154643279912,
+     "full_support_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.34285714285714286,
+     "group_recall": 0.5920408163265305,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 0.20618211419787258,
+     "full_support_ci95": [
+      0.17142857142857143,
+      0.5142857142857142
+     ]
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.38095238095238093,
+     "group_recall": 0.6330255911888565,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 0.36301785715660445,
+     "full_support_ci95": [
+      0.3333333333333333,
+      0.43537414965986393
+     ]
+    }
+   },
+   "k20": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9523809523809523,
+     "group_recall": 0.9523809523809523,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 0.20422411901000442
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.11904761904761904,
+     "group_recall": 0.5595238095238095,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 0.5587430952281076
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.380952380952381,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 0.9371474286256541
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.42857142857142855,
+     "group_recall": 0.6884693877551019,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 0.5878440570865807
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.40816326530612246,
+     "group_recall": 0.668456430191124,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 0.536457775493533
+    }
+   }
+  },
+  "dense": {
+   "k5": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.6666666666666666,
+     "group_recall": 0.6666666666666666,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 4.962384904805124
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.023809523809523808,
+     "group_recall": 0.39285714285714285,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 4.855606261831521
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.2738095238095238,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 5.021098214261396
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.14285714285714285,
+     "group_recall": 0.37571428571428567,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 4.129361971510142
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.23129251700680273,
+     "group_recall": 0.44433106575963716,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 4.744721414972198
+    }
+   },
+   "k10": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.8571428571428571,
+     "group_recall": 0.8571428571428571,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 4.920748000001497,
+     "full_support_ci95": [
+      0.7380952380952381,
+      0.9523809523809523
+     ]
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.047619047619047616,
+     "group_recall": 0.4523809523809524,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.103375023844863,
+     "full_support_ci95": [
+      0.0,
+      0.11904761904761904
+     ]
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.03571428571428571,
+     "group_recall": 0.3214285714285715,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.013211357111556,
+     "full_support_ci95": [
+      0.0,
+      0.10714285714285714
+     ]
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.22857142857142856,
+     "group_recall": 0.47265306122448986,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.33514160004935,
+     "full_support_ci95": [
+      0.08571428571428572,
+      0.37142857142857144
+     ]
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.3197278911564626,
+     "group_recall": 0.547910592808552,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.08920436056053,
+     "full_support_ci95": [
+      0.272108843537415,
+      0.3741496598639456
+     ]
+    }
+   },
+   "k20": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9523809523809523,
+     "group_recall": 0.9523809523809523,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.073719238117476
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.11904761904761904,
+     "group_recall": 0.5238095238095238,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.246754976204621
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.03571428571428571,
+     "group_recall": 0.33333333333333337,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.180977785747538
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.2857142857142857,
+     "group_recall": 0.5882312925170068,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.654526114397283
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.38095238095238093,
+     "group_recall": 0.625315840621963,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.281875571471864
+    }
+   }
+  },
+  "hybrid": {
+   "k5": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.8809523809523809,
+     "group_recall": 0.8809523809523809,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 5.411628952320565
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.023809523809523808,
+     "group_recall": 0.4523809523809524,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 5.607940547503988
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.29761904761904756,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 5.857998428544826
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.17142857142857143,
+     "group_recall": 0.43965986394557827,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 5.576441714375895
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.29931972789115646,
+     "group_recall": 0.5423226433430515,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 5.5919818707145765
+    }
+   },
+   "k10": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9761904761904762,
+     "group_recall": 0.9761904761904762,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.46025099990965,
+     "full_support_ci95": [
+      0.9285714285714286,
+      1.0
+     ]
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.047619047619047616,
+     "group_recall": 0.5119047619047619,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.521735166612849,
+     "full_support_ci95": [
+      0.0,
+      0.11904761904761904
+     ]
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3333333333333334,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.849931535716938,
+     "full_support_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.4,
+     "group_recall": 0.6203741496598638,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.722702399855605,
+     "full_support_ci95": [
+      0.2571428571428571,
+      0.5714285714285714
+     ]
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.3877551020408163,
+     "group_recall": 0.6363702623906705,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.614531197203846,
+     "full_support_ci95": [
+      0.3469387755102041,
+      0.43537414965986393
+     ]
+    }
+   },
+   "k20": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 1.0,
+     "group_recall": 1.0,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 6.119886928618577
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.16666666666666666,
+     "group_recall": 0.5833333333333334,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.5896904524117765
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.03571428571428571,
+     "group_recall": 0.3690476190476191,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.867038857169454
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.42857142857142855,
+     "group_recall": 0.7251360544217688,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.379131028504552
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.4421768707482993,
+     "group_recall": 0.6953271784904438,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.743870231303937
+    }
+   }
+  },
+  "graph_local": {
+   "k5": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9285714285714286,
+     "group_recall": 0.9285714285714286,
+     "calls": 1.0,
+     "examined": 66.02380952380952,
+     "latency_ms": 5.998909761923902
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.047619047619047616,
+     "group_recall": 0.4880952380952381,
+     "calls": 1.0,
+     "examined": 63.57142857142857,
+     "latency_ms": 5.8923631190303976
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3333333333333334,
+     "calls": 1.0,
+     "examined": 48.892857142857146,
+     "latency_ms": 6.466421071471424
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.22857142857142856,
+     "group_recall": 0.46823129251700685,
+     "calls": 1.0,
+     "examined": 100.11428571428571,
+     "latency_ms": 8.698998828653462
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.3333333333333333,
+     "group_recall": 0.579737609329446,
+     "calls": 1.0,
+     "examined": 70.17687074829932,
+     "latency_ms": 6.7003959864228
+    }
+   },
+   "k10": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 1.0,
+     "group_recall": 1.0,
+     "calls": 1.0,
+     "examined": 68.14285714285714,
+     "latency_ms": 5.841735142829358,
+     "full_support_ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.07142857142857142,
+     "group_recall": 0.5238095238095238,
+     "calls": 1.0,
+     "examined": 65.54761904761905,
+     "latency_ms": 6.7653442381578355,
+     "full_support_ci95": [
+      0.0,
+      0.16666666666666666
+     ]
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3452380952380953,
+     "calls": 1.0,
+     "examined": 51.57142857142857,
+     "latency_ms": 6.102895821381286,
+     "full_support_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.4,
+     "group_recall": 0.6289455782312926,
+     "calls": 1.0,
+     "examined": 100.68571428571428,
+     "latency_ms": 5.727750142822125,
+     "full_support_ci95": [
+      0.2571428571428571,
+      0.5714285714285714
+     ]
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.4013605442176871,
+     "group_recall": 0.6508827340459994,
+     "calls": 1.0,
+     "examined": 71.99319727891157,
+     "latency_ms": 6.128229061217092,
+     "full_support_ci95": [
+      0.36054421768707484,
+      0.4489795918367347
+     ]
+    }
+   },
+   "k20": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 1.0,
+     "group_recall": 1.0,
+     "calls": 1.0,
+     "examined": 72.42857142857143,
+     "latency_ms": 5.760704428537013
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.14285714285714285,
+     "group_recall": 0.5714285714285714,
+     "calls": 1.0,
+     "examined": 69.5952380952381,
+     "latency_ms": 5.917598261952489
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.03571428571428571,
+     "group_recall": 0.3928571428571429,
+     "calls": 1.0,
+     "examined": 56.92857142857143,
+     "latency_ms": 6.108851214321476
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.4857142857142857,
+     "group_recall": 0.7622789115646258,
+     "calls": 1.0,
+     "examined": 101.82857142857142,
+     "latency_ms": 5.58531194297497
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.4489795918367347,
+     "group_recall": 0.7053045027534823,
+     "calls": 1.0,
+     "examined": 75.66666666666667,
+     "latency_ms": 5.8300847959570365
+    }
+   }
+  },
+  "agentic_iter": {
+   "k5": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.8095238095238095,
+     "group_recall": 0.8095238095238095,
+     "calls": 3.0,
+     "examined": 9.238095238095237,
+     "latency_ms": 17.757901809589036
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.047619047619047616,
+     "group_recall": 0.4523809523809524,
+     "calls": 3.0,
+     "examined": 9.547619047619047,
+     "latency_ms": 17.995641880870174
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.29761904761904756,
+     "calls": 3.0,
+     "examined": 9.857142857142858,
+     "latency_ms": 18.877729214312108
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.14285714285714285,
+     "group_recall": 0.42860544217687074,
+     "calls": 3.0,
+     "examined": 9.485714285714286,
+     "latency_ms": 19.79675477141427
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.2789115646258503,
+     "group_recall": 0.5192824748947198,
+     "calls": 3.0,
+     "examined": 9.503401360544217,
+     "latency_ms": 18.52456918367024
+    }
+   },
+   "k10": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9523809523809523,
+     "group_recall": 0.9523809523809523,
+     "calls": 3.0,
+     "examined": 19.476190476190474,
+     "latency_ms": 18.546735166615864,
+     "full_support_ci95": [
+      0.8809523809523809,
+      1.0
+     ]
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.11904761904761904,
+     "group_recall": 0.5238095238095238,
+     "calls": 3.0,
+     "examined": 19.69047619047619,
+     "latency_ms": 17.71789985722145,
+     "full_support_ci95": [
+      0.023809523809523808,
+      0.21428571428571427
+     ]
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3095238095238095,
+     "calls": 3.0,
+     "examined": 19.785714285714285,
+     "latency_ms": 19.010968714383125,
+     "full_support_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.22857142857142856,
+     "group_recall": 0.5134693877551021,
+     "calls": 3.0,
+     "examined": 20.17142857142857,
+     "latency_ms": 19.13047371425429,
+     "full_support_ci95": [
+      0.08571428571428572,
+      0.37142857142857144
+     ]
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.36054421768707484,
+     "group_recall": 0.6029802397149336,
+     "calls": 3.0,
+     "examined": 19.761904761904763,
+     "latency_ms": 18.537335884372755,
+     "full_support_ci95": [
+      0.3129251700680272,
+      0.41496598639455784
+     ]
+    },
+    "steps_hist": {
+     "1": 0,
+     "2": 0,
+     "3": 147
+    }
+   },
+   "k20": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9761904761904762,
+     "group_recall": 0.9761904761904762,
+     "calls": 3.0,
+     "examined": 38.023809523809526,
+     "latency_ms": 18.62152373810421
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.21428571428571427,
+     "group_recall": 0.5952380952380952,
+     "calls": 3.0,
+     "examined": 39.0,
+     "latency_ms": 18.04576090461567
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3690476190476191,
+     "calls": 3.0,
+     "examined": 38.142857142857146,
+     "latency_ms": 18.748458464220416
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.45714285714285713,
+     "group_recall": 0.7120408163265306,
+     "calls": 3.0,
+     "examined": 39.4,
+     "latency_ms": 17.824145171471173
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.4489795918367347,
+     "group_recall": 0.6888079041140265,
+     "calls": 3.0,
+     "examined": 38.6530612244898,
+     "latency_ms": 18.291346074788418
+    }
+   }
+  },
+  "router": {
+   "k5": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9047619047619048,
+     "group_recall": 0.9047619047619048,
+     "calls": 1.0952380952380953,
+     "examined": 5.261904761904762,
+     "latency_ms": 5.862236214267925
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.047619047619047616,
+     "group_recall": 0.4523809523809524,
+     "calls": 2.857142857142857,
+     "examined": 9.214285714285714,
+     "latency_ms": 17.852468214230264
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.29761904761904756,
+     "calls": 2.9285714285714284,
+     "examined": 9.607142857142858,
+     "latency_ms": 18.270086392703888
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.17142857142857143,
+     "group_recall": 0.4381292517006803,
+     "calls": 2.8285714285714287,
+     "examined": 9.17142857142857,
+     "latency_ms": 17.1179773428126
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.3129251700680272,
+     "group_recall": 0.5487609329446064,
+     "calls": 2.360544217687075,
+     "examined": 8.149659863945578,
+     "latency_ms": 14.331355183612748
+    }
+   },
+   "k10": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9761904761904762,
+     "group_recall": 0.9761904761904762,
+     "calls": 1.0952380952380953,
+     "examined": 10.571428571428571,
+     "latency_ms": 6.694775809548792,
+     "full_support_ci95": [
+      0.9285714285714286,
+      1.0
+     ]
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.11904761904761904,
+     "group_recall": 0.5238095238095238,
+     "calls": 2.857142857142857,
+     "examined": 19.047619047619047,
+     "latency_ms": 16.83665380954023,
+     "full_support_ci95": [
+      0.023809523809523808,
+      0.21428571428571427
+     ]
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3095238095238095,
+     "calls": 2.9285714285714284,
+     "examined": 19.25,
+     "latency_ms": 18.53330057133462,
+     "full_support_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.22857142857142856,
+     "group_recall": 0.5134693877551021,
+     "calls": 2.8285714285714287,
+     "examined": 19.142857142857142,
+     "latency_ms": 16.963426171423635,
+     "full_support_ci95": [
+      0.08571428571428572,
+      0.37142857142857144
+     ]
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.3673469387755102,
+     "group_recall": 0.609782960803369,
+     "calls": 2.360544217687075,
+     "examined": 16.687074829931973,
+     "latency_ms": 14.292329088428133,
+     "full_support_ci95": [
+      0.3197278911564626,
+      0.41496598639455784
+     ]
+    },
+    "steps_hist": {
+     "1": 0,
+     "2": 0,
+     "3": 100
+    },
+    "routed_to": {
+     "agentic_iter": 100,
+     "hybrid": 47
+    }
+   },
+   "k20": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 1.0,
+     "group_recall": 1.0,
+     "calls": 1.0952380952380953,
+     "examined": 21.023809523809526,
+     "latency_ms": 6.2298472381111685
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.21428571428571427,
+     "group_recall": 0.5952380952380952,
+     "calls": 2.857142857142857,
+     "examined": 37.95238095238095,
+     "latency_ms": 17.36331240473581
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3690476190476191,
+     "calls": 2.9285714285714284,
+     "examined": 37.214285714285715,
+     "latency_ms": 18.200525357185274
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.45714285714285713,
+     "group_recall": 0.7120408163265306,
+     "calls": 2.8285714285714287,
+     "examined": 37.457142857142856,
+     "latency_ms": 16.690433514200517
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.4557823129251701,
+     "group_recall": 0.6956106252024619,
+     "calls": 2.360544217687075,
+     "examined": 32.857142857142854,
+     "latency_ms": 14.181582231277407
+    }
+   }
+  },
+  "router_oracle": {
+   "k5": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.8809523809523809,
+     "group_recall": 0.8809523809523809,
+     "calls": 1.0,
+     "examined": 5.0,
+     "latency_ms": 5.88209814287395
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.047619047619047616,
+     "group_recall": 0.4523809523809524,
+     "calls": 3.0,
+     "examined": 9.547619047619047,
+     "latency_ms": 21.740607119075623
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.29761904761904756,
+     "calls": 3.0,
+     "examined": 9.857142857142858,
+     "latency_ms": 20.34080953571252
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.14285714285714285,
+     "group_recall": 0.42860544217687074,
+     "calls": 3.0,
+     "examined": 9.485714285714286,
+     "latency_ms": 18.78134885716593
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.29931972789115646,
+     "group_recall": 0.5396906381600258,
+     "calls": 2.4285714285714284,
+     "examined": 8.29251700680272,
+     "latency_ms": 16.238391142875106
+    }
+   },
+   "k10": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9761904761904762,
+     "group_recall": 0.9761904761904762,
+     "calls": 1.0,
+     "examined": 10.0,
+     "latency_ms": 5.881648833370231,
+     "full_support_ci95": [
+      0.9285714285714286,
+      1.0
+     ]
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.11904761904761904,
+     "group_recall": 0.5238095238095238,
+     "calls": 3.0,
+     "examined": 19.69047619047619,
+     "latency_ms": 21.292007880847883,
+     "full_support_ci95": [
+      0.023809523809523808,
+      0.21428571428571427
+     ]
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3095238095238095,
+     "calls": 3.0,
+     "examined": 19.785714285714285,
+     "latency_ms": 20.340326000028394,
+     "full_support_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.22857142857142856,
+     "group_recall": 0.5134693877551021,
+     "calls": 3.0,
+     "examined": 20.17142857142857,
+     "latency_ms": 19.676663114244416,
+     "full_support_ci95": [
+      0.08571428571428572,
+      0.37142857142857144
+     ]
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.3673469387755102,
+     "group_recall": 0.609782960803369,
+     "calls": 2.4285714285714284,
+     "examined": 17.05442176870748,
+     "latency_ms": 16.323169516983064,
+     "full_support_ci95": [
+      0.3197278911564626,
+      0.41496598639455784
+     ]
+    },
+    "steps_hist": {
+     "1": 0,
+     "2": 0,
+     "3": 105
+    },
+    "routed_to": {
+     "agentic_iter": 105,
+     "hybrid": 42
+    }
+   },
+   "k20": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 1.0,
+     "group_recall": 1.0,
+     "calls": 1.0,
+     "examined": 20.0,
+     "latency_ms": 5.54114283340823
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.21428571428571427,
+     "group_recall": 0.5952380952380952,
+     "calls": 3.0,
+     "examined": 39.0,
+     "latency_ms": 20.046329404803622
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3690476190476191,
+     "calls": 3.0,
+     "examined": 38.142857142857146,
+     "latency_ms": 19.569053571428544
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.45714285714285713,
+     "group_recall": 0.7120408163265306,
+     "calls": 3.0,
+     "examined": 39.4,
+     "latency_ms": 18.73636674294435
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.4557823129251701,
+     "group_recall": 0.6956106252024619,
+     "calls": 2.4285714285714284,
+     "examined": 33.50340136054422,
+     "latency_ms": 15.49918482998605
+    }
+   }
+  }
+ },
+ "paired_diff_full_support_k10": {
+  "graph_local-hybrid": {
+   "single_hop": {
+    "mean": 0.023809523809523808,
+    "ci95": [
+     0.0,
+     0.07142857142857142
+    ]
+   },
+   "multi_hop_2": {
+    "mean": 0.023809523809523808,
+    "ci95": [
+     0.0,
+     0.07142857142857142
+    ]
+   },
+   "multi_hop_3": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "aggregation": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "overall": {
+    "mean": 0.013605442176870748,
+    "ci95": [
+     0.0,
+     0.034013605442176874
+    ]
+   }
+  },
+  "agentic_iter-hybrid": {
+   "single_hop": {
+    "mean": -0.023809523809523808,
+    "ci95": [
+     -0.07142857142857142,
+     0.0
+    ]
+   },
+   "multi_hop_2": {
+    "mean": 0.07142857142857142,
+    "ci95": [
+     -0.023809523809523808,
+     0.19047619047619047
+    ]
+   },
+   "multi_hop_3": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "aggregation": {
+    "mean": -0.17142857142857143,
+    "ci95": [
+     -0.3142857142857143,
+     -0.02857142857142857
+    ]
+   },
+   "overall": {
+    "mean": -0.027210884353741496,
+    "ci95": [
+     -0.07482993197278912,
+     0.027210884353741496
+    ]
+   }
+  },
+  "graph_local-bm25": {
+   "single_hop": {
+    "mean": 0.047619047619047616,
+    "ci95": [
+     0.0,
+     0.11904761904761904
+    ]
+   },
+   "multi_hop_2": {
+    "mean": -0.023809523809523808,
+    "ci95": [
+     -0.07142857142857142,
+     0.0
+    ]
+   },
+   "multi_hop_3": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "aggregation": {
+    "mean": 0.05714285714285714,
+    "ci95": [
+     0.0,
+     0.14285714285714285
+    ]
+   },
+   "overall": {
+    "mean": 0.02040816326530612,
+    "ci95": [
+     -0.006802721088435374,
+     0.047619047619047616
+    ]
+   }
+  },
+  "agentic_iter-bm25": {
+   "single_hop": {
+    "mean": 0.0,
+    "ci95": [
+     -0.07142857142857142,
+     0.07142857142857142
+    ]
+   },
+   "multi_hop_2": {
+    "mean": 0.023809523809523808,
+    "ci95": [
+     -0.07142857142857142,
+     0.11904761904761904
+    ]
+   },
+   "multi_hop_3": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "aggregation": {
+    "mean": -0.11428571428571428,
+    "ci95": [
+     -0.2571428571428571,
+     0.0
+    ]
+   },
+   "overall": {
+    "mean": -0.02040816326530612,
+    "ci95": [
+     -0.06802721088435375,
+     0.027210884353741496
+    ]
+   }
+  },
+  "router-router_oracle": {
+   "single_hop": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "multi_hop_2": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "multi_hop_3": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "aggregation": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "overall": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "router-agentic_iter": {
+   "single_hop": {
+    "mean": 0.023809523809523808,
+    "ci95": [
+     0.0,
+     0.07142857142857142
+    ]
+   },
+   "multi_hop_2": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "multi_hop_3": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "aggregation": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "overall": {
+    "mean": 0.006802721088435374,
+    "ci95": [
+     0.0,
+     0.02040816326530612
+    ]
+   }
+  },
+  "router-hybrid": {
+   "single_hop": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "multi_hop_2": {
+    "mean": 0.07142857142857142,
+    "ci95": [
+     -0.023809523809523808,
+     0.19047619047619047
+    ]
+   },
+   "multi_hop_3": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "aggregation": {
+    "mean": -0.17142857142857143,
+    "ci95": [
+     -0.3142857142857143,
+     -0.02857142857142857
+    ]
+   },
+   "overall": {
+    "mean": -0.02040816326530612,
+    "ci95": [
+     -0.06802721088435375,
+     0.027210884353741496
+    ]
+   }
+  }
+ },
+ "router_classifier": {
+  "accuracy": 0.9387755102040817,
+  "n": 147,
+  "confusion": {
+   "single_hop": {
+    "single_hop": 40,
+    "multi_hop": 2,
+    "aggregation": 0
+   },
+   "multi_hop": {
+    "single_hop": 4,
+    "multi_hop": 66,
+    "aggregation": 0
+   },
+   "aggregation": {
+    "single_hop": 3,
+    "multi_hop": 0,
+    "aggregation": 32
+   }
+  },
+  "unanswerable_predicted": {
+   "single_hop": 18,
+   "multi_hop": 3,
+   "aggregation": 0
+  }
+ },
+ "abstention_signal": {
+  "bm25_top1": {
+   "answerable_mean": 12.87522991683236,
+   "unanswerable_mean": 11.405260119690547,
+   "auroc_answerable_vs_unanswerable": 0.5874635568513119
+  },
+  "dense_top1_cosine": {
+   "answerable_mean": 0.5737740995527125,
+   "unanswerable_mean": 0.5827978494621459,
+   "auroc_answerable_vs_unanswerable": 0.4505992873339812
+  }
+ }
+}

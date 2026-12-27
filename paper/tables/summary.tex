@@ -1,0 +1,28 @@
+% Hand-written summary; every number is traced in paper/NUMBERS.md.
+\begin{table*}[t]
+\centering
+\caption{Hypotheses and findings (full support at $k=10$ on test unless noted). Pre-stated rows exclude typed walk: H1--H3 were stated before the seed-13 test run, C4--C8 before the replicate runs (seeds 14 and 15). H1 and H2 compare graph-local and agentic-iter with BM25, dense, and hybrid. Oracle rows read gold labels; Router$^\dagger$ has perfect types but the same targets, so it is not a strict upper bound. Exploratory rows are post hoc.}
+\label{tab:summary}
+\footnotesize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{|l|l|l|l|}
+\hline
+Basis & Hypothesis or question & Key evidence & Conclusion \\
+\hline
+Pre-stated & H1: structure beats best flat on multi-hop & Seed 13, two-hop: BM25 0.119, graph-local 0.071 & Refuted; both replicates agree \\
+Pre-stated & H2: flat within 0.05 of structured on single-hop & Seed 13: 0.929 for both & Supported; both replicates agree \\
+Pre-stated & H3: router $\ge$90\% of Router$^\dagger$ at lower cost & Seed 13: 0.367 vs.\ 0.361; 15.9 vs.\ 19.0 docs & Held on all seeds; no gain vs.\ hybrid \\
+Pre-stated & C4: flat or reranked competitive on single-hop & Within 0.05 of the best system & Held on both replicates \\
+Pre-stated & C5: Hybrid+CE best overall, via aggregation & Aggregation: +0.200 (seed 13), +0.086 (seed 14) & Failed on seed 14 (CI includes 0) \\
+Pre-stated & C6: no system solves three-hop ($\le$0.10) & At most 0.07 & Held on both replicates \\
+Pre-stated & C7: typed-oracle support falls with precision & Seed 15, three-hop (dev+test): 0.175 to 0.080 & Failed on seed 15 (by 0.005) \\
+Pre-stated & C8: edge precision changes cost, not support & Seed 13: 320 to 70 docs; 0.381 to 0.395 & Held on both replicates \\
+\hline
+Oracle & Is bridge resolution a main bottleneck? & Gold bridges, two-hop: 0.429; 0.857 at $k=20$ & Dominant for two-hop at $k=20$ \\
+\hline
+Exploratory & Does a typed walk resolve bridges? & Two-hop mean 0.36 vs.\ 0.13 for BM25 & Two-hop gain; overall unclear vs.\ CE \\
+Exploratory & Is the true partner the top typed neighbor? & 64.6\% of bridge hops; chance 16.6\% & Often; depends on relation and ties \\
+Exploratory & Does Walk/CE routing help? & 0.50 to 0.52 vs.\ 0.42 to 0.44 for Hybrid+CE & Above CE on every seed \\
+\hline
+\end{tabular}
+\end{table*}

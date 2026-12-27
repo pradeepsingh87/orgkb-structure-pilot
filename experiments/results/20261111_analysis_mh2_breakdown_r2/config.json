@@ -1,0 +1,12 @@
+{
+ "source_runs": {
+  "dev": "20261111_dev_main_r2",
+  "test": "20261111_test_main"
+ },
+ "systems": [
+  "bm25",
+  "hybrid",
+  "agentic_iter"
+ ],
+ "k": 10
+}

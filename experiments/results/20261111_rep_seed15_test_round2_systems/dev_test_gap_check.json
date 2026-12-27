@@ -1,0 +1,26 @@
+[
+ {
+  "system": "ce_rerank",
+  "type": "aggregation",
+  "dev_minus_test": 0.2571428571428571,
+  "hybrid_dev_minus_test": 0.3619047619047619
+ },
+ {
+  "system": "dense_bge",
+  "type": "aggregation",
+  "dev_minus_test": 0.20952380952380956,
+  "hybrid_dev_minus_test": 0.3619047619047619
+ },
+ {
+  "system": "graph_local_bm25",
+  "type": "aggregation",
+  "dev_minus_test": 0.3904761904761905,
+  "hybrid_dev_minus_test": 0.3619047619047619
+ },
+ {
+  "system": "agentic_iter_bm25",
+  "type": "aggregation",
+  "dev_minus_test": 0.2476190476190476,
+  "hybrid_dev_minus_test": 0.3619047619047619
+ }
+]

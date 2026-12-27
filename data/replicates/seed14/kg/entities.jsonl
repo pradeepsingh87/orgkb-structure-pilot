@@ -1,0 +1,86 @@
+{"id": "dept_engineering", "type": "department", "name": "Engineering", "doc_freq": 52, "mention_count": 60}
+{"id": "dept_operations", "type": "department", "name": "Operations", "doc_freq": 27, "mention_count": 30}
+{"id": "dept_product", "type": "department", "name": "Product & Design", "doc_freq": 36, "mention_count": 39}
+{"id": "per_aleksander_siddiqui", "type": "person", "name": "Aleksander Siddiqui", "doc_freq": 43, "mention_count": 64}
+{"id": "per_amara_mahlangu", "type": "person", "name": "Amara Mahlangu", "doc_freq": 31, "mention_count": 42}
+{"id": "per_anjali_bello", "type": "person", "name": "Anjali Bello", "doc_freq": 39, "mention_count": 51}
+{"id": "per_annika_moretti", "type": "person", "name": "Annika Moretti", "doc_freq": 46, "mention_count": 66}
+{"id": "per_arjun_yilmaz", "type": "person", "name": "Arjun Yilmaz", "doc_freq": 54, "mention_count": 80}
+{"id": "per_ayesha_oyelaran", "type": "person", "name": "Ayesha Oyelaran", "doc_freq": 24, "mention_count": 33}
+{"id": "per_babajide_bergstrom", "type": "person", "name": "Babajide Bergstrom", "doc_freq": 35, "mention_count": 51}
+{"id": "per_bogdan_petrova", "type": "person", "name": "Bogdan Petrova", "doc_freq": 30, "mention_count": 42}
+{"id": "per_catalina_tanaka", "type": "person", "name": "Catalina Tanaka", "doc_freq": 35, "mention_count": 52}
+{"id": "per_chiara_ortega", "type": "person", "name": "Chiara Ortega", "doc_freq": 33, "mention_count": 50}
+{"id": "per_desmond_adeyemi", "type": "person", "name": "Desmond Adeyemi", "doc_freq": 29, "mention_count": 47}
+{"id": "per_dmitri_pillai", "type": "person", "name": "Dmitri Pillai", "doc_freq": 34, "mention_count": 55}
+{"id": "per_elif_lund", "type": "person", "name": "Elif Lund", "doc_freq": 44, "mention_count": 70}
+{"id": "per_emeka_doyle", "type": "person", "name": "Emeka Doyle", "doc_freq": 45, "mention_count": 68}
+{"id": "per_farah_eze", "type": "person", "name": "Farah Eze", "doc_freq": 32, "mention_count": 49}
+{"id": "per_fatima_morales", "type": "person", "name": "Fatima Morales", "doc_freq": 34, "mention_count": 43}
+{"id": "per_hamid_rahimi", "type": "person", "name": "Hamid Rahimi", "doc_freq": 41, "mention_count": 61}
+{"id": "per_haruto_park", "type": "person", "name": "Haruto Park", "doc_freq": 38, "mention_count": 57}
+{"id": "per_henrik_kapoor", "type": "person", "name": "Henrik Kapoor", "doc_freq": 31, "mention_count": 43}
+{"id": "per_hyejin_watanabe", "type": "person", "name": "Hyejin Watanabe", "doc_freq": 42, "mention_count": 52}
+{"id": "per_ignacio_sorensen", "type": "person", "name": "Ignacio Sorensen", "doc_freq": 31, "mention_count": 48}
+{"id": "per_imani_novak", "type": "person", "name": "Imani Novak", "doc_freq": 30, "mention_count": 44}
+{"id": "per_ingrid_kowalski", "type": "person", "name": "Ingrid Kowalski", "doc_freq": 36, "mention_count": 52}
+{"id": "per_jaewon_laine", "type": "person", "name": "Jaewon Laine", "doc_freq": 42, "mention_count": 59}
+{"id": "per_joaquin_benali", "type": "person", "name": "Joaquin Benali", "doc_freq": 38, "mention_count": 50}
+{"id": "per_kai_duarte", "type": "person", "name": "Kai Duarte", "doc_freq": 25, "mention_count": 38}
+{"id": "per_keiko_gallagher", "type": "person", "name": "Keiko Gallagher", "doc_freq": 34, "mention_count": 41}
+{"id": "per_kenji_castillo", "type": "person", "name": "Kenji Castillo", "doc_freq": 57, "mention_count": 74}
+{"id": "per_kofi_mensah", "type": "person", "name": "Kofi Mensah", "doc_freq": 30, "mention_count": 44}
+{"id": "per_kwame_ndlovu", "type": "person", "name": "Kwame Ndlovu", "doc_freq": 37, "mention_count": 46}
+{"id": "per_leilani_esposito", "type": "person", "name": "Leilani Esposito", "doc_freq": 35, "mention_count": 47}
+{"id": "per_linnea_hussain", "type": "person", "name": "Linnea Hussain", "doc_freq": 46, "mention_count": 60}
+{"id": "per_lorenzo_okafor", "type": "person", "name": "Lorenzo Okafor", "doc_freq": 37, "mention_count": 58}
+{"id": "per_lucia_nowak", "type": "person", "name": "Lucia Nowak", "doc_freq": 41, "mention_count": 57}
+{"id": "per_malik_chikwanha", "type": "person", "name": "Malik Chikwanha", "doc_freq": 45, "mention_count": 61}
+{"id": "per_marisol_romero", "type": "person", "name": "Marisol Romero", "doc_freq": 50, "mention_count": 68}
+{"id": "per_meilin_ricci", "type": "person", "name": "Meilin Ricci", "doc_freq": 40, "mention_count": 55}
+{"id": "per_mikael_sato", "type": "person", "name": "Mikael Sato", "doc_freq": 21, "mention_count": 37}
+{"id": "per_nadia_obi", "type": "person", "name": "Nadia Obi", "doc_freq": 51, "mention_count": 69}
+{"id": "per_nikhil_oduya", "type": "person", "name": "Nikhil Oduya", "doc_freq": 45, "mention_count": 75}
+{"id": "per_oluwaseun_mehta", "type": "person", "name": "Oluwaseun Mehta", "doc_freq": 36, "mention_count": 53}
+{"id": "per_paulo_asante", "type": "person", "name": "Paulo Asante", "doc_freq": 33, "mention_count": 56}
+{"id": "per_priya_volkov", "type": "person", "name": "Priya Volkov", "doc_freq": 37, "mention_count": 66}
+{"id": "per_rafael_lindqvist", "type": "person", "name": "Rafael Lindqvist", "doc_freq": 26, "mention_count": 36}
+{"id": "per_ravi_amaral", "type": "person", "name": "Ravi Amaral", "doc_freq": 40, "mention_count": 67}
+{"id": "per_roisin_brennan", "type": "person", "name": "Roisin Brennan", "doc_freq": 44, "mention_count": 64}
+{"id": "per_saoirse_villanueva", "type": "person", "name": "Saoirse Villanueva", "doc_freq": 30, "mention_count": 39}
+{"id": "per_siobhan_byrne", "type": "person", "name": "Siobhan Byrne", "doc_freq": 45, "mention_count": 57}
+{"id": "per_soren_kahale", "type": "person", "name": "Soren Kahale", "doc_freq": 33, "mention_count": 42}
+{"id": "per_sunita_fuentes", "type": "person", "name": "Sunita Fuentes", "doc_freq": 37, "mention_count": 58}
+{"id": "per_svetlana_herrera", "type": "person", "name": "Svetlana Herrera", "doc_freq": 22, "mention_count": 35}
+{"id": "per_tariq_mori", "type": "person", "name": "Tariq Mori", "doc_freq": 27, "mention_count": 47}
+{"id": "per_tendai_iyer", "type": "person", "name": "Tendai Iyer", "doc_freq": 48, "mention_count": 68}
+{"id": "per_thandiwe_haddad", "type": "person", "name": "Thandiwe Haddad", "doc_freq": 29, "mention_count": 41}
+{"id": "per_tomasz_karimi", "type": "person", "name": "Tomasz Karimi", "doc_freq": 36, "mention_count": 54}
+{"id": "per_valentina_bhatt", "type": "person", "name": "Valentina Bhatt", "doc_freq": 54, "mention_count": 85}
+{"id": "per_wilhelmina_zhang", "type": "person", "name": "Wilhelmina Zhang", "doc_freq": 37, "mention_count": 54}
+{"id": "per_ximena_vogel", "type": "person", "name": "Ximena Vogel", "doc_freq": 34, "mention_count": 56}
+{"id": "per_yuki_raman", "type": "person", "name": "Yuki Raman", "doc_freq": 44, "mention_count": 60}
+{"id": "per_zainab_popescu", "type": "person", "name": "Zainab Popescu", "doc_freq": 51, "mention_count": 69}
+{"id": "proj_atlas", "type": "project", "name": "Atlas", "doc_freq": 34, "mention_count": 84}
+{"id": "proj_heron", "type": "project", "name": "Heron", "doc_freq": 40, "mention_count": 78}
+{"id": "proj_juniper", "type": "project", "name": "Juniper", "doc_freq": 44, "mention_count": 84}
+{"id": "proj_kestrel", "type": "project", "name": "Kestrel", "doc_freq": 31, "mention_count": 76}
+{"id": "proj_lumen", "type": "project", "name": "Lumen", "doc_freq": 34, "mention_count": 72}
+{"id": "proj_marlin", "type": "project", "name": "Marlin", "doc_freq": 38, "mention_count": 76}
+{"id": "proj_nimbus", "type": "project", "name": "Nimbus", "doc_freq": 32, "mention_count": 71}
+{"id": "proj_orchid", "type": "project", "name": "Orchid", "doc_freq": 44, "mention_count": 86}
+{"id": "proj_pelican", "type": "project", "name": "Pelican", "doc_freq": 26, "mention_count": 64}
+{"id": "proj_quartz", "type": "project", "name": "Quartz", "doc_freq": 28, "mention_count": 67}
+{"id": "proj_sable", "type": "project", "name": "Sable", "doc_freq": 28, "mention_count": 72}
+{"id": "proj_tundra", "type": "project", "name": "Tundra", "doc_freq": 37, "mention_count": 86}
+{"id": "proj_vireo", "type": "project", "name": "Vireo", "doc_freq": 34, "mention_count": 74}
+{"id": "proj_willow", "type": "project", "name": "Willow", "doc_freq": 36, "mention_count": 82}
+{"id": "proj_zephyr", "type": "project", "name": "Zephyr", "doc_freq": 33, "mention_count": 72}
+{"id": "team_bizops", "type": "team", "name": "Business Operations", "doc_freq": 31, "mention_count": 44}
+{"id": "team_cs", "type": "team", "name": "Customer Success", "doc_freq": 24, "mention_count": 40}
+{"id": "team_data", "type": "team", "name": "Data Infrastructure", "doc_freq": 22, "mention_count": 35}
+{"id": "team_design", "type": "team", "name": "Design Research", "doc_freq": 42, "mention_count": 65}
+{"id": "team_mobile", "type": "team", "name": "Mobile Apps", "doc_freq": 33, "mention_count": 51}
+{"id": "team_platform", "type": "team", "name": "Platform Engineering", "doc_freq": 25, "mention_count": 37}
+{"id": "team_pm", "type": "team", "name": "Product Management", "doc_freq": 32, "mention_count": 46}
+{"id": "team_security", "type": "team", "name": "Security Engineering", "doc_freq": 35, "mention_count": 46}

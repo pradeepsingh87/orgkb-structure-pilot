@@ -1,0 +1,38 @@
+{
+ "graph_local_best": [
+  {
+   "min_weight": 8,
+   "max_neighbors": 5,
+   "ref_entities": false
+  },
+  {
+   "n": 63,
+   "full_support": 0.47619047619047616,
+   "group_recall": 0.680933484504913,
+   "calls": 1.0,
+   "examined": 73.38095238095238,
+   "latency_ms": 0.10334195235733955
+  }
+ ],
+ "agentic_iter_best": [
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 1
+  },
+  {
+   "n": 63,
+   "full_support": 0.4603174603174603,
+   "group_recall": 0.6412509448223733,
+   "calls": 3.0,
+   "examined": 17.53968253968254,
+   "latency_ms": 0.22118712691764583
+  }
+ ],
+ "router_mapping": {
+  "single_hop": "hybrid",
+  "multi_hop": "agentic_iter",
+  "aggregation": "graph_local"
+ }
+}

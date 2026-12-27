@@ -1,0 +1,33 @@
+{
+ "seeds": [
+  13,
+  14,
+  15
+ ],
+ "sources": {
+  "13": {
+   "walk": {
+    "dev": "20261111_dev_typed_walk",
+    "test": "20261111_posthoc_test_typed_walk"
+   },
+   "main": "20261111_test_main",
+   "typed": "20261111_posthoc_typed_graph_oracle"
+  },
+  "14": {
+   "walk": {
+    "dev": "20261111_rep_seed14_dev_typed_walk",
+    "test": "20261111_rep_seed14_test_typed_walk"
+   },
+   "main": "20261111_rep_seed14_test_main",
+   "typed": "20261111_rep_seed14_typed_graph_oracle"
+  },
+  "15": {
+   "walk": {
+    "dev": "20261111_rep_seed15_dev_typed_walk",
+    "test": "20261111_rep_seed15_test_typed_walk"
+   },
+   "main": "20261111_rep_seed15_test_main",
+   "typed": "20261111_rep_seed15_typed_graph_oracle"
+  }
+ }
+}

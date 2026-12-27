@@ -1,0 +1,60 @@
+{"split": "dev", "id": "orgqa-m2-002", "template": "m2_dep_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "dev", "id": "orgqa-m2-004", "template": "m2_expert_team", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 1, "hop2_rank_bridge_only_query": 1, "hop2_in_final": true}
+{"split": "dev", "id": "orgqa-m2-008", "template": "m2_owner_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "dev", "id": "orgqa-m2-011", "template": "m2_reporter_team", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 2, "n_new": 3, "hop2_rank_step2_query": 3, "hop2_rank_bridge_only_query": 4, "hop2_in_final": true}
+{"split": "dev", "id": "orgqa-m2-019", "template": "m2_inc_owner", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 3, "hop2_rank_bridge_only_query": 5, "hop2_in_final": true}
+{"split": "dev", "id": "orgqa-m2-020", "template": "m2_owner_dept", "bridge_found_step1": false, "full_support": 1.0}
+{"split": "dev", "id": "orgqa-m2-022", "template": "m2_person_dept", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 2, "n_new": 3, "hop2_rank_step2_query": 2, "hop2_rank_bridge_only_query": 1, "hop2_in_final": true}
+{"split": "dev", "id": "orgqa-m2-029", "template": "m2_dep_owner", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "dev", "id": "orgqa-m2-031", "template": "m2_inc_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "dev", "id": "orgqa-m2-035", "template": "m2_person_dept", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 2, "n_new": 3, "hop2_rank_step2_query": 7, "hop2_rank_bridge_only_query": 6, "hop2_in_final": false}
+{"split": "dev", "id": "orgqa-m2-040", "template": "m2_decider_team", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 14, "hop2_rank_bridge_only_query": 9, "hop2_in_final": false}
+{"split": "dev", "id": "orgqa-m2-042", "template": "m2_dep_owner", "bridge_found_step1": false, "full_support": 1.0}
+{"split": "dev", "id": "orgqa-m2-043", "template": "m2_expert_team", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 3, "hop2_rank_bridge_only_query": 3, "hop2_in_final": true}
+{"split": "dev", "id": "orgqa-m2-047", "template": "m2_owner_lead", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 2, "n_new": 3, "hop2_rank_step2_query": 4, "hop2_rank_bridge_only_query": 1, "hop2_in_final": true}
+{"split": "dev", "id": "orgqa-m2-048", "template": "m2_person_dept", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "dev", "id": "orgqa-m2-052", "template": "m2_skip_manager", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 4, "hop2_rank_bridge_only_query": 6, "hop2_in_final": true}
+{"split": "dev", "id": "orgqa-m2-054", "template": "m2_dep_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "dev", "id": "orgqa-m2-059", "template": "m2_owner_dept", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 64, "hop2_rank_bridge_only_query": 22, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-001", "template": "m2_decider_team", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-003", "template": "m2_dep_owner", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-005", "template": "m2_inc_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-006", "template": "m2_inc_owner", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-007", "template": "m2_owner_dept", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-009", "template": "m2_person_dept", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 2, "n_new": 3, "hop2_rank_step2_query": 15, "hop2_rank_bridge_only_query": 10, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-010", "template": "m2_projlead_manager", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 9, "hop2_rank_bridge_only_query": 11, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-012", "template": "m2_resolver_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-013", "template": "m2_skip_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-014", "template": "m2_decider_team", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 14, "hop2_rank_bridge_only_query": 15, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-015", "template": "m2_dep_lead", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 11, "hop2_rank_bridge_only_query": 1, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-016", "template": "m2_dep_owner", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-017", "template": "m2_expert_team", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 1, "hop2_rank_bridge_only_query": 1, "hop2_in_final": true}
+{"split": "test", "id": "orgqa-m2-018", "template": "m2_inc_lead", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 10, "hop2_rank_bridge_only_query": 5, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-021", "template": "m2_owner_lead", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 2, "n_new": 3, "hop2_rank_step2_query": 12, "hop2_rank_bridge_only_query": 4, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-023", "template": "m2_projlead_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-024", "template": "m2_reporter_team", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-025", "template": "m2_resolver_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-026", "template": "m2_skip_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-027", "template": "m2_decider_team", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 27, "hop2_rank_bridge_only_query": 19, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-028", "template": "m2_dep_lead", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 2, "n_new": 3, "hop2_rank_step2_query": 10, "hop2_rank_bridge_only_query": 2, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-030", "template": "m2_expert_team", "bridge_found_step1": true, "full_support": 1.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 3, "hop2_rank_bridge_only_query": 2, "hop2_in_final": true}
+{"split": "test", "id": "orgqa-m2-032", "template": "m2_inc_owner", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 12, "hop2_rank_bridge_only_query": 3, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-033", "template": "m2_owner_dept", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 43, "hop2_rank_bridge_only_query": 10, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-034", "template": "m2_owner_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-036", "template": "m2_projlead_manager", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 12, "hop2_rank_bridge_only_query": 11, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-037", "template": "m2_reporter_team", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-038", "template": "m2_resolver_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-039", "template": "m2_skip_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-041", "template": "m2_dep_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-044", "template": "m2_inc_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-045", "template": "m2_inc_owner", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-046", "template": "m2_owner_dept", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-049", "template": "m2_projlead_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-050", "template": "m2_reporter_team", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-051", "template": "m2_resolver_manager", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-053", "template": "m2_decider_team", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 21, "hop2_rank_bridge_only_query": 15, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-055", "template": "m2_dep_owner", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-056", "template": "m2_expert_team", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 1, "n_new": 3, "hop2_rank_step2_query": 18, "hop2_rank_bridge_only_query": 2, "hop2_in_final": false}
+{"split": "test", "id": "orgqa-m2-057", "template": "m2_inc_lead", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-058", "template": "m2_inc_owner", "bridge_found_step1": false, "full_support": 0.0}
+{"split": "test", "id": "orgqa-m2-060", "template": "m2_owner_lead", "bridge_found_step1": true, "full_support": 0.0, "bridge_position": 0, "n_new": 3, "hop2_rank_step2_query": 40, "hop2_rank_bridge_only_query": 19, "hop2_in_final": false}

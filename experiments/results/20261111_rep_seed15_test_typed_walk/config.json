@@ -1,0 +1,21 @@
+{
+ "label": "seed 15 test: designed after seed-13 results, untuned",
+ "seed": 15,
+ "split": "test",
+ "systems": {
+  "typed_walk": 1,
+  "typed_walk_top2": 2
+ },
+ "scorer": "hybrid (frozen k_rrf)",
+ "merge": "interleave (equal slots per hop; top2 interleaves candidates within a hop)",
+ "ks": [
+  10,
+  20
+ ],
+ "main_runs": {
+  "dev": "20261111_rep_seed15_dev_main",
+  "test": "20261111_rep_seed15_test_main"
+ },
+ "typed_oracle_run": "20261111_rep_seed15_typed_graph_oracle",
+ "design": "experiments/PLAN_round2.md, round 3"
+}

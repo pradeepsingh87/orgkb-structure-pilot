@@ -1,0 +1,39 @@
+{
+ "graph_local_best": [
+  {
+   "min_weight": 8,
+   "max_neighbors": 5,
+   "ref_entities": false
+  },
+  {
+   "n": 63,
+   "full_support": 0.47619047619047616,
+   "group_recall": 0.680933484504913,
+   "calls": 1.0,
+   "examined": 73.38095238095238,
+   "latency_ms": 0.10255214287792028
+  }
+ ],
+ "agentic_iter_best": [
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "n": 63,
+   "full_support": 0.5079365079365079,
+   "group_recall": 0.6435185185185186,
+   "calls": 3.0,
+   "examined": 19.428571428571427,
+   "latency_ms": 0.1639391110883379
+  }
+ ],
+ "router_mapping": {
+  "single_hop": "hybrid",
+  "multi_hop": "agentic_iter",
+  "aggregation": "agentic_iter"
+ }
+}

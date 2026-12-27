@@ -1,0 +1,11 @@
+{
+ "agentic_iter": {
+  "read_m": 2,
+  "max_new": 3,
+  "merge_scheme": "step1_first",
+  "edge_filter": null,
+  "sentence_focus": false
+ },
+ "k": 10,
+ "type": "multi_hop_2"
+}

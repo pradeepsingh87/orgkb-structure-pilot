@@ -1,0 +1,28 @@
+{
+ "seeds": [
+  13,
+  14,
+  15
+ ],
+ "k": 10,
+ "n_boot": 1000,
+ "bootstrap_seed": 13,
+ "sources": {
+  "13": {
+   "walk": "20261111_posthoc_test_typed_walk",
+   "ce": "20261111_posthoc_test_round2_systems",
+   "questions": "data/eval/splits/test.jsonl"
+  },
+  "14": {
+   "walk": "20261111_rep_seed14_test_typed_walk",
+   "ce": "20261111_rep_seed14_test_round2_systems",
+   "questions": "data/replicates/seed14/eval/splits/test.jsonl"
+  },
+  "15": {
+   "walk": "20261111_rep_seed15_test_typed_walk",
+   "ce": "20261111_rep_seed15_test_round2_systems",
+   "questions": "data/replicates/seed15/eval/splits/test.jsonl"
+  }
+ },
+ "combo": "typed_walk if classify(question)==multi_hop else ce_rerank; POST-HOC"
+}

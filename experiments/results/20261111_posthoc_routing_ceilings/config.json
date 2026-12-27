@@ -1,0 +1,22 @@
+{
+ "source": [
+  "20261111_test_main",
+  "20261111_posthoc_test_round2_systems"
+ ],
+ "pools": {
+  "round1": [
+   "bm25",
+   "dense",
+   "hybrid",
+   "graph_local",
+   "agentic_iter"
+  ],
+  "round2": [
+   "ce_rerank",
+   "dense_bge",
+   "ppr",
+   "graph_local_bm25",
+   "agentic_iter_bm25"
+  ]
+ }
+}

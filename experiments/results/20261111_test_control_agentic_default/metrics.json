@@ -1,0 +1,116 @@
+{
+ "split": "test",
+ "n_questions": 168,
+ "n_answerable": 147,
+ "n_unanswerable_excluded": 21,
+ "systems": {
+  "agentic_iter_default": {
+   "k10": {
+    "single_hop": {
+     "n": 42,
+     "full_support": 0.9047619047619048,
+     "group_recall": 0.9047619047619048,
+     "calls": 3.0,
+     "examined": 18.88095238095238,
+     "latency_ms": 14.046171666666938,
+     "full_support_ci95": [
+      0.8095238095238095,
+      0.9761904761904762
+     ]
+    },
+    "multi_hop_2": {
+     "n": 42,
+     "full_support": 0.047619047619047616,
+     "group_recall": 0.5,
+     "calls": 3.0,
+     "examined": 19.738095238095237,
+     "latency_ms": 13.837310499942154,
+     "full_support_ci95": [
+      0.0,
+      0.11904761904761904
+     ]
+    },
+    "multi_hop_3": {
+     "n": 28,
+     "full_support": 0.0,
+     "group_recall": 0.3333333333333334,
+     "calls": 3.0,
+     "examined": 18.178571428571427,
+     "latency_ms": 15.106730678748395,
+     "full_support_ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "aggregation": {
+     "n": 35,
+     "full_support": 0.34285714285714286,
+     "group_recall": 0.6403401360544217,
+     "calls": 3.0,
+     "examined": 18.885714285714286,
+     "latency_ms": 14.108008428541195,
+     "full_support_ci95": [
+      0.2,
+      0.5142857142857142
+     ]
+    },
+    "overall": {
+     "n": 147,
+     "full_support": 0.35374149659863946,
+     "group_recall": 0.6173145448655653,
+     "calls": 3.0,
+     "examined": 18.993197278911566,
+     "latency_ms": 14.20323132654067,
+     "full_support_ci95": [
+      0.30612244897959184,
+      0.4013605442176871
+     ]
+    },
+    "steps_hist": {
+     "1": 0,
+     "2": 0,
+     "3": 147
+    }
+   }
+  }
+ },
+ "paired_diff_full_support_k10": {},
+ "router_classifier": {
+  "accuracy": 0.9183673469387755,
+  "n": 147,
+  "confusion": {
+   "single_hop": {
+    "single_hop": 42,
+    "multi_hop": 0,
+    "aggregation": 0
+   },
+   "multi_hop": {
+    "single_hop": 3,
+    "multi_hop": 67,
+    "aggregation": 0
+   },
+   "aggregation": {
+    "single_hop": 6,
+    "multi_hop": 3,
+    "aggregation": 26
+   }
+  },
+  "unanswerable_predicted": {
+   "single_hop": 17,
+   "multi_hop": 4,
+   "aggregation": 0
+  }
+ },
+ "abstention_signal": {
+  "bm25_top1": {
+   "answerable_mean": 12.51318551380604,
+   "unanswerable_mean": 10.768245296721101,
+   "auroc_answerable_vs_unanswerable": 0.6005830903790087
+  },
+  "dense_top1_cosine": {
+   "answerable_mean": 0.5843968219092103,
+   "unanswerable_mean": 0.5459425903501964,
+   "auroc_answerable_vs_unanswerable": 0.6358924522189828
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "mention": {
+  "all": {
+   "precision": 0.991,
+   "recall": 0.9852,
+   "f1": 0.9881,
+   "tp": 3190,
+   "fp": 29,
+   "fn": 48
+  },
+  "department": {
+   "precision": 0.8496,
+   "recall": 1.0,
+   "f1": 0.9187,
+   "tp": 96,
+   "fp": 17,
+   "fn": 0
+  },
+  "person": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 2319,
+   "fp": 0,
+   "fn": 0
+  },
+  "project": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tp": 557,
+   "fp": 0,
+   "fn": 0
+  },
+  "team": {
+   "precision": 0.9478,
+   "recall": 0.8195,
+   "f1": 0.879,
+   "tp": 218,
+   "fp": 12,
+   "fn": 48
+  }
+ },
+ "fact_entity_recall": {
+  "direct": 0.9852,
+  "indirect": 0.6667
+ },
+ "edges": {
+  "weight>=1": {
+   "precision": 0.0708,
+   "recall": 1.0,
+   "f1": 0.1322,
+   "tp": 235,
+   "fp": 3085,
+   "fn": 0,
+   "n_edges": 3320
+  },
+  "weight>=2": {
+   "precision": 0.09,
+   "recall": 0.9872,
+   "f1": 0.165,
+   "tp": 232,
+   "fp": 2345,
+   "fn": 3,
+   "n_edges": 2577
+  },
+  "weight>=3": {
+   "precision": 0.1276,
+   "recall": 0.9404,
+   "f1": 0.2247,
+   "tp": 221,
+   "fp": 1511,
+   "fn": 14,
+   "n_edges": 1732
+  }
+ },
+ "n_true_relation_pairs": 235
+}

@@ -1,0 +1,49 @@
+{
+ "k_main": 10,
+ "ks": [
+  5,
+  10,
+  20
+ ],
+ "k_rrf": 60,
+ "dense_model": "sentence-transformers/all-MiniLM-L6-v2",
+ "dense_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+ "bm25": {
+  "k1": 1.5,
+  "b": 0.75
+ },
+ "graph_local": {
+  "min_weight": 8,
+  "max_neighbors": 5,
+  "ref_entities": false
+ },
+ "agentic_iter": {
+  "read_m": 2,
+  "max_new": 3,
+  "merge_scheme": "step1_first",
+  "edge_filter": null,
+  "sentence_focus": false
+ },
+ "router_mapping": {
+  "single_hop": "hybrid",
+  "multi_hop": "agentic_iter",
+  "aggregation": "agentic_iter"
+ },
+ "bootstrap": {
+  "n": 1000,
+  "seed": 13
+ },
+ "tuned_on": "dev",
+ "tuned_at_k": 10,
+ "split": "dev",
+ "systems": [
+  "bm25",
+  "dense",
+  "hybrid",
+  "graph_local",
+  "agentic_iter",
+  "router",
+  "router_oracle"
+ ],
+ "overrides": null
+}

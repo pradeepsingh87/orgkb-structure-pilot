@@ -1,0 +1,12 @@
+{
+ "threshold": 0.2,
+ "k": 10,
+ "seeds": [
+  14,
+  15
+ ],
+ "kinds": [
+  "main",
+  "round2_systems"
+ ]
+}

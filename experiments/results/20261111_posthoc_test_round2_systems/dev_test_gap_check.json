@@ -1,0 +1,20 @@
+[
+ {
+  "system": "dense_bge",
+  "type": "aggregation",
+  "dev_minus_test": -0.2380952380952381,
+  "hybrid_dev_minus_test": 0.02857142857142858
+ },
+ {
+  "system": "ppr",
+  "type": "multi_hop_2",
+  "dev_minus_test": 0.2698412698412699,
+  "hybrid_dev_minus_test": 0.26190476190476186
+ },
+ {
+  "system": "graph_local_bm25",
+  "type": "multi_hop_2",
+  "dev_minus_test": 0.24603174603174605,
+  "hybrid_dev_minus_test": 0.26190476190476186
+ }
+]

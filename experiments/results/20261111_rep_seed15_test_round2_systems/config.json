@@ -1,0 +1,41 @@
+{
+ "split": "test",
+ "systems": [
+  "ce_rerank",
+  "dense_bge",
+  "ppr",
+  "graph_local_bm25",
+  "agentic_iter_bm25"
+ ],
+ "ce": {
+  "model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "pool": 50,
+  "first_stage": "hybrid"
+ },
+ "dense_bge": {
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "query_prefix": true
+ },
+ "ppr": {
+  "damping": 0.5,
+  "tol": 1e-10,
+  "seeds": "gazetteer-linked; else seed_ref doc entities; else hybrid fallback",
+  "tie_break": "hybrid"
+ },
+ "frozen": {
+  "graph_local": {
+   "min_weight": 8,
+   "max_neighbors": 5,
+   "ref_entities": false
+  },
+  "agentic_iter": {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  }
+ }
+}

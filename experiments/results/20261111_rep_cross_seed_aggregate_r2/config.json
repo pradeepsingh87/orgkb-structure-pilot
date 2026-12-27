@@ -1,0 +1,35 @@
+{
+ "seeds": [
+  13,
+  14,
+  15
+ ],
+ "sources": {
+  "13": {
+   "main": "20261111_test_main",
+   "round2": "20261111_posthoc_test_round2_systems",
+   "nocap": "20261111_posthoc_test_graph_local_nocap",
+   "typed": "20261111_posthoc_typed_graph_oracle",
+   "bridge": "20261111_posthoc_test_oracle_bridge_merges",
+   "walk": "20261111_posthoc_test_typed_walk"
+  },
+  "14": {
+   "main": "20261111_rep_seed14_test_main",
+   "round2": "20261111_rep_seed14_test_round2_systems",
+   "nocap": "20261111_rep_seed14_test_graph_local_nocap",
+   "typed": "20261111_rep_seed14_typed_graph_oracle",
+   "bridge": "20261111_rep_seed14_test_oracle_bridge_merges",
+   "walk": "20261111_rep_seed14_test_typed_walk"
+  },
+  "15": {
+   "main": "20261111_rep_seed15_test_main",
+   "round2": "20261111_rep_seed15_test_round2_systems",
+   "nocap": "20261111_rep_seed15_test_graph_local_nocap",
+   "typed": "20261111_rep_seed15_typed_graph_oracle",
+   "bridge": "20261111_rep_seed15_test_oracle_bridge_merges",
+   "walk": "20261111_rep_seed15_test_typed_walk"
+  }
+ },
+ "k_main": 10,
+ "checks": "experiments/PLAN.md, held-out replication section"
+}

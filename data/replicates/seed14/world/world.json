@@ -1,0 +1,6440 @@
+{
+ "seed": 14,
+ "company": "Corvane Systems (fictional)",
+ "note": "Synthetic ground truth for evaluation only.",
+ "departments": [
+  {
+   "id": "dept_engineering",
+   "name": "Engineering",
+   "aliases": [
+    "Eng",
+    "the engineering org"
+   ],
+   "head": "per_valentina_bhatt",
+   "teams": [
+    "team_platform",
+    "team_data",
+    "team_mobile",
+    "team_security"
+   ]
+  },
+  {
+   "id": "dept_product",
+   "name": "Product & Design",
+   "aliases": [
+    "Product and Design",
+    "P&D"
+   ],
+   "head": "per_jaewon_laine",
+   "teams": [
+    "team_pm",
+    "team_design"
+   ]
+  },
+  {
+   "id": "dept_operations",
+   "name": "Operations",
+   "aliases": [
+    "Ops",
+    "the operations org"
+   ],
+   "head": "per_soren_kahale",
+   "teams": [
+    "team_cs",
+    "team_bizops"
+   ]
+  }
+ ],
+ "teams": [
+  {
+   "id": "team_platform",
+   "name": "Platform Engineering",
+   "short": "Platform",
+   "informal": [
+    "the platform folks",
+    "the infra crew"
+   ],
+   "focus": "shared infrastructure",
+   "department": "dept_engineering",
+   "lead": "per_arjun_yilmaz",
+   "members": [
+    "per_arjun_yilmaz",
+    "per_ignacio_sorensen",
+    "per_hyejin_watanabe",
+    "per_catalina_tanaka",
+    "per_thandiwe_haddad",
+    "per_marisol_romero",
+    "per_svetlana_herrera"
+   ]
+  },
+  {
+   "id": "team_data",
+   "name": "Data Infrastructure",
+   "short": "Data Infra",
+   "informal": [
+    "the data folks",
+    "the pipeline people"
+   ],
+   "focus": "pipelines and the warehouse",
+   "department": "dept_engineering",
+   "lead": "per_kenji_castillo",
+   "members": [
+    "per_kenji_castillo",
+    "per_elif_lund",
+    "per_malik_chikwanha",
+    "per_ingrid_kowalski",
+    "per_desmond_adeyemi",
+    "per_meilin_ricci",
+    "per_tariq_mori"
+   ]
+  },
+  {
+   "id": "team_mobile",
+   "name": "Mobile Apps",
+   "short": "Mobile",
+   "informal": [
+    "the app crew",
+    "the mobile folks"
+   ],
+   "focus": "the iOS and Android apps",
+   "department": "dept_engineering",
+   "lead": "per_linnea_hussain",
+   "members": [
+    "per_linnea_hussain",
+    "per_fatima_morales",
+    "per_aleksander_siddiqui",
+    "per_roisin_brennan",
+    "per_farah_eze",
+    "per_tendai_iyer",
+    "per_bogdan_petrova"
+   ]
+  },
+  {
+   "id": "team_security",
+   "name": "Security Engineering",
+   "short": "SecEng",
+   "informal": [
+    "the security folks",
+    "the sec crew"
+   ],
+   "focus": "application and cloud security",
+   "department": "dept_engineering",
+   "lead": "per_nadia_obi",
+   "members": [
+    "per_nadia_obi",
+    "per_saoirse_villanueva",
+    "per_babajide_bergstrom",
+    "per_hamid_rahimi",
+    "per_imani_novak",
+    "per_leilani_esposito",
+    "per_oluwaseun_mehta"
+   ]
+  },
+  {
+   "id": "team_pm",
+   "name": "Product Management",
+   "short": "PM",
+   "informal": [
+    "the product folks",
+    "the PMs"
+   ],
+   "focus": "roadmaps and requirements",
+   "department": "dept_product",
+   "lead": "per_emeka_doyle",
+   "members": [
+    "per_emeka_doyle",
+    "per_amara_mahlangu",
+    "per_kofi_mensah",
+    "per_priya_volkov",
+    "per_kwame_ndlovu",
+    "per_kai_duarte",
+    "per_henrik_kapoor"
+   ]
+  },
+  {
+   "id": "team_design",
+   "name": "Design Research",
+   "short": "Design",
+   "informal": [
+    "the designers",
+    "the UX crew"
+   ],
+   "focus": "research and visual design",
+   "department": "dept_product",
+   "lead": "per_zainab_popescu",
+   "members": [
+    "per_zainab_popescu",
+    "per_wilhelmina_zhang",
+    "per_dmitri_pillai",
+    "per_yuki_raman",
+    "per_rafael_lindqvist",
+    "per_joaquin_benali",
+    "per_lucia_nowak"
+   ]
+  },
+  {
+   "id": "team_cs",
+   "name": "Customer Success",
+   "short": "CS",
+   "informal": [
+    "the support folks",
+    "the customer crew"
+   ],
+   "focus": "onboarding and support",
+   "department": "dept_operations",
+   "lead": "per_keiko_gallagher",
+   "members": [
+    "per_keiko_gallagher",
+    "per_lorenzo_okafor",
+    "per_siobhan_byrne",
+    "per_ximena_vogel",
+    "per_haruto_park",
+    "per_tomasz_karimi",
+    "per_paulo_asante"
+   ]
+  },
+  {
+   "id": "team_bizops",
+   "name": "Business Operations",
+   "short": "BizOps",
+   "informal": [
+    "the ops analysts",
+    "the bizops crew"
+   ],
+   "focus": "finance, vendors, and planning",
+   "department": "dept_operations",
+   "lead": "per_nikhil_oduya",
+   "members": [
+    "per_nikhil_oduya",
+    "per_ayesha_oyelaran",
+    "per_mikael_sato",
+    "per_annika_moretti",
+    "per_sunita_fuentes",
+    "per_chiara_ortega",
+    "per_ravi_amaral"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "per_anjali_bello",
+   "name": "Anjali Bello",
+   "first": "Anjali",
+   "last": "Bello",
+   "nickname": null,
+   "pronoun": "she",
+   "team": null,
+   "department": null,
+   "manager": null,
+   "role": "ceo",
+   "skills": [
+    "applied cryptography",
+    "incident forensics"
+   ]
+  },
+  {
+   "id": "per_valentina_bhatt",
+   "name": "Valentina Bhatt",
+   "first": "Valentina",
+   "last": "Bhatt",
+   "nickname": "Vale",
+   "pronoun": "she",
+   "team": null,
+   "department": "dept_engineering",
+   "manager": "per_anjali_bello",
+   "role": "dept_head",
+   "skills": [
+    "SwiftUI",
+    "app store releases"
+   ]
+  },
+  {
+   "id": "per_arjun_yilmaz",
+   "name": "Arjun Yilmaz",
+   "first": "Arjun",
+   "last": "Yilmaz",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_platform",
+   "department": "dept_engineering",
+   "manager": "per_valentina_bhatt",
+   "role": "team_lead",
+   "skills": [
+    "Kubernetes",
+    "CI/CD pipelines"
+   ]
+  },
+  {
+   "id": "per_ignacio_sorensen",
+   "name": "Ignacio Sorensen",
+   "first": "Ignacio",
+   "last": "Sorensen",
+   "nickname": "Nacho",
+   "pronoun": "he",
+   "team": "team_platform",
+   "department": "dept_engineering",
+   "manager": "per_arjun_yilmaz",
+   "role": "member",
+   "skills": [
+    "service mesh networking",
+    "Go performance tuning"
+   ]
+  },
+  {
+   "id": "per_hyejin_watanabe",
+   "name": "Hyejin Watanabe",
+   "first": "Hyejin",
+   "last": "Watanabe",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_platform",
+   "department": "dept_engineering",
+   "manager": "per_arjun_yilmaz",
+   "role": "member",
+   "skills": [
+    "service mesh networking",
+    "applied cryptography"
+   ]
+  },
+  {
+   "id": "per_catalina_tanaka",
+   "name": "Catalina Tanaka",
+   "first": "Catalina",
+   "last": "Tanaka",
+   "nickname": "Cata",
+   "pronoun": "she",
+   "team": "team_platform",
+   "department": "dept_engineering",
+   "manager": "per_arjun_yilmaz",
+   "role": "member",
+   "skills": [
+    "Terraform",
+    "CI/CD pipelines"
+   ]
+  },
+  {
+   "id": "per_thandiwe_haddad",
+   "name": "Thandiwe Haddad",
+   "first": "Thandiwe",
+   "last": "Haddad",
+   "nickname": "Thandi",
+   "pronoun": "she",
+   "team": "team_platform",
+   "department": "dept_engineering",
+   "manager": "per_arjun_yilmaz",
+   "role": "member",
+   "skills": [
+    "service mesh networking",
+    "Go performance tuning"
+   ]
+  },
+  {
+   "id": "per_marisol_romero",
+   "name": "Marisol Romero",
+   "first": "Marisol",
+   "last": "Romero",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_platform",
+   "department": "dept_engineering",
+   "manager": "per_arjun_yilmaz",
+   "role": "member",
+   "skills": [
+    "Terraform",
+    "CI/CD pipelines"
+   ]
+  },
+  {
+   "id": "per_svetlana_herrera",
+   "name": "Svetlana Herrera",
+   "first": "Svetlana",
+   "last": "Herrera",
+   "nickname": "Sveta",
+   "pronoun": "she",
+   "team": "team_platform",
+   "department": "dept_engineering",
+   "manager": "per_arjun_yilmaz",
+   "role": "member",
+   "skills": [
+    "service mesh networking",
+    "CI/CD pipelines"
+   ]
+  },
+  {
+   "id": "per_kenji_castillo",
+   "name": "Kenji Castillo",
+   "first": "Kenji",
+   "last": "Castillo",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_data",
+   "department": "dept_engineering",
+   "manager": "per_valentina_bhatt",
+   "role": "team_lead",
+   "skills": [
+    "Kafka streaming",
+    "service mesh networking"
+   ]
+  },
+  {
+   "id": "per_elif_lund",
+   "name": "Elif Lund",
+   "first": "Elif",
+   "last": "Lund",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_data",
+   "department": "dept_engineering",
+   "manager": "per_kenji_castillo",
+   "role": "member",
+   "skills": [
+    "query optimization",
+    "dbt modeling"
+   ]
+  },
+  {
+   "id": "per_malik_chikwanha",
+   "name": "Malik Chikwanha",
+   "first": "Malik",
+   "last": "Chikwanha",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_data",
+   "department": "dept_engineering",
+   "manager": "per_kenji_castillo",
+   "role": "member",
+   "skills": [
+    "dbt modeling",
+    "Kafka streaming"
+   ]
+  },
+  {
+   "id": "per_ingrid_kowalski",
+   "name": "Ingrid Kowalski",
+   "first": "Ingrid",
+   "last": "Kowalski",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_data",
+   "department": "dept_engineering",
+   "manager": "per_kenji_castillo",
+   "role": "member",
+   "skills": [
+    "dbt modeling",
+    "data quality testing"
+   ]
+  },
+  {
+   "id": "per_desmond_adeyemi",
+   "name": "Desmond Adeyemi",
+   "first": "Desmond",
+   "last": "Adeyemi",
+   "nickname": "Dez",
+   "pronoun": "he",
+   "team": "team_data",
+   "department": "dept_engineering",
+   "manager": "per_kenji_castillo",
+   "role": "member",
+   "skills": [
+    "Kafka streaming",
+    "data quality testing"
+   ]
+  },
+  {
+   "id": "per_meilin_ricci",
+   "name": "Meilin Ricci",
+   "first": "Meilin",
+   "last": "Ricci",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_data",
+   "department": "dept_engineering",
+   "manager": "per_kenji_castillo",
+   "role": "member",
+   "skills": [
+    "query optimization",
+    "service mesh networking"
+   ]
+  },
+  {
+   "id": "per_tariq_mori",
+   "name": "Tariq Mori",
+   "first": "Tariq",
+   "last": "Mori",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_data",
+   "department": "dept_engineering",
+   "manager": "per_kenji_castillo",
+   "role": "member",
+   "skills": [
+    "data quality testing",
+    "Airflow orchestration"
+   ]
+  },
+  {
+   "id": "per_linnea_hussain",
+   "name": "Linnea Hussain",
+   "first": "Linnea",
+   "last": "Hussain",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_mobile",
+   "department": "dept_engineering",
+   "manager": "per_valentina_bhatt",
+   "role": "team_lead",
+   "skills": [
+    "SwiftUI",
+    "applied cryptography"
+   ]
+  },
+  {
+   "id": "per_fatima_morales",
+   "name": "Fatima Morales",
+   "first": "Fatima",
+   "last": "Morales",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_mobile",
+   "department": "dept_engineering",
+   "manager": "per_linnea_hussain",
+   "role": "member",
+   "skills": [
+    "Kotlin",
+    "threat modeling"
+   ]
+  },
+  {
+   "id": "per_aleksander_siddiqui",
+   "name": "Aleksander Siddiqui",
+   "first": "Aleksander",
+   "last": "Siddiqui",
+   "nickname": "Alek",
+   "pronoun": "he",
+   "team": "team_mobile",
+   "department": "dept_engineering",
+   "manager": "per_linnea_hussain",
+   "role": "member",
+   "skills": [
+    "Kotlin",
+    "app store releases"
+   ]
+  },
+  {
+   "id": "per_roisin_brennan",
+   "name": "Roisin Brennan",
+   "first": "Roisin",
+   "last": "Brennan",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_mobile",
+   "department": "dept_engineering",
+   "manager": "per_linnea_hussain",
+   "role": "member",
+   "skills": [
+    "mobile accessibility",
+    "Kotlin"
+   ]
+  },
+  {
+   "id": "per_farah_eze",
+   "name": "Farah Eze",
+   "first": "Farah",
+   "last": "Eze",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_mobile",
+   "department": "dept_engineering",
+   "manager": "per_linnea_hussain",
+   "role": "member",
+   "skills": [
+    "mobile accessibility",
+    "SwiftUI"
+   ]
+  },
+  {
+   "id": "per_tendai_iyer",
+   "name": "Tendai Iyer",
+   "first": "Tendai",
+   "last": "Iyer",
+   "nickname": null,
+   "pronoun": "they",
+   "team": "team_mobile",
+   "department": "dept_engineering",
+   "manager": "per_linnea_hussain",
+   "role": "member",
+   "skills": [
+    "React Native",
+    "requirements writing"
+   ]
+  },
+  {
+   "id": "per_bogdan_petrova",
+   "name": "Bogdan Petrova",
+   "first": "Bogdan",
+   "last": "Petrova",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_mobile",
+   "department": "dept_engineering",
+   "manager": "per_linnea_hussain",
+   "role": "member",
+   "skills": [
+    "mobile accessibility",
+    "Kotlin"
+   ]
+  },
+  {
+   "id": "per_nadia_obi",
+   "name": "Nadia Obi",
+   "first": "Nadia",
+   "last": "Obi",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_security",
+   "department": "dept_engineering",
+   "manager": "per_valentina_bhatt",
+   "role": "team_lead",
+   "skills": [
+    "threat modeling",
+    "penetration testing"
+   ]
+  },
+  {
+   "id": "per_saoirse_villanueva",
+   "name": "Saoirse Villanueva",
+   "first": "Saoirse",
+   "last": "Villanueva",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_security",
+   "department": "dept_engineering",
+   "manager": "per_nadia_obi",
+   "role": "member",
+   "skills": [
+    "penetration testing",
+    "data quality testing"
+   ]
+  },
+  {
+   "id": "per_babajide_bergstrom",
+   "name": "Babajide Bergstrom",
+   "first": "Babajide",
+   "last": "Bergstrom",
+   "nickname": "Jide",
+   "pronoun": "he",
+   "team": "team_security",
+   "department": "dept_engineering",
+   "manager": "per_nadia_obi",
+   "role": "member",
+   "skills": [
+    "penetration testing",
+    "identity and access management"
+   ]
+  },
+  {
+   "id": "per_hamid_rahimi",
+   "name": "Hamid Rahimi",
+   "first": "Hamid",
+   "last": "Rahimi",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_security",
+   "department": "dept_engineering",
+   "manager": "per_nadia_obi",
+   "role": "member",
+   "skills": [
+    "applied cryptography",
+    "churn analysis"
+   ]
+  },
+  {
+   "id": "per_imani_novak",
+   "name": "Imani Novak",
+   "first": "Imani",
+   "last": "Novak",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_security",
+   "department": "dept_engineering",
+   "manager": "per_nadia_obi",
+   "role": "member",
+   "skills": [
+    "applied cryptography",
+    "interaction design"
+   ]
+  },
+  {
+   "id": "per_leilani_esposito",
+   "name": "Leilani Esposito",
+   "first": "Leilani",
+   "last": "Esposito",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_security",
+   "department": "dept_engineering",
+   "manager": "per_nadia_obi",
+   "role": "member",
+   "skills": [
+    "incident forensics",
+    "identity and access management"
+   ]
+  },
+  {
+   "id": "per_oluwaseun_mehta",
+   "name": "Oluwaseun Mehta",
+   "first": "Oluwaseun",
+   "last": "Mehta",
+   "nickname": "Seun",
+   "pronoun": "he",
+   "team": "team_security",
+   "department": "dept_engineering",
+   "manager": "per_nadia_obi",
+   "role": "member",
+   "skills": [
+    "identity and access management",
+    "observability tooling"
+   ]
+  },
+  {
+   "id": "per_jaewon_laine",
+   "name": "Jaewon Laine",
+   "first": "Jaewon",
+   "last": "Laine",
+   "nickname": null,
+   "pronoun": "he",
+   "team": null,
+   "department": "dept_product",
+   "manager": "per_anjali_bello",
+   "role": "dept_head",
+   "skills": [
+    "roadmap planning",
+    "information architecture"
+   ]
+  },
+  {
+   "id": "per_emeka_doyle",
+   "name": "Emeka Doyle",
+   "first": "Emeka",
+   "last": "Doyle",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_pm",
+   "department": "dept_product",
+   "manager": "per_jaewon_laine",
+   "role": "team_lead",
+   "skills": [
+    "roadmap planning",
+    "observability tooling"
+   ]
+  },
+  {
+   "id": "per_amara_mahlangu",
+   "name": "Amara Mahlangu",
+   "first": "Amara",
+   "last": "Mahlangu",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_pm",
+   "department": "dept_product",
+   "manager": "per_emeka_doyle",
+   "role": "member",
+   "skills": [
+    "pricing strategy",
+    "Go performance tuning"
+   ]
+  },
+  {
+   "id": "per_kofi_mensah",
+   "name": "Kofi Mensah",
+   "first": "Kofi",
+   "last": "Mensah",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_pm",
+   "department": "dept_product",
+   "manager": "per_emeka_doyle",
+   "role": "member",
+   "skills": [
+    "requirements writing",
+    "user interviews"
+   ]
+  },
+  {
+   "id": "per_priya_volkov",
+   "name": "Priya Volkov",
+   "first": "Priya",
+   "last": "Volkov",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_pm",
+   "department": "dept_product",
+   "manager": "per_emeka_doyle",
+   "role": "member",
+   "skills": [
+    "A/B test design",
+    "market sizing"
+   ]
+  },
+  {
+   "id": "per_kwame_ndlovu",
+   "name": "Kwame Ndlovu",
+   "first": "Kwame",
+   "last": "Ndlovu",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_pm",
+   "department": "dept_product",
+   "manager": "per_emeka_doyle",
+   "role": "member",
+   "skills": [
+    "A/B test design",
+    "requirements writing"
+   ]
+  },
+  {
+   "id": "per_kai_duarte",
+   "name": "Kai Duarte",
+   "first": "Kai",
+   "last": "Duarte",
+   "nickname": null,
+   "pronoun": "they",
+   "team": "team_pm",
+   "department": "dept_product",
+   "manager": "per_emeka_doyle",
+   "role": "member",
+   "skills": [
+    "A/B test design",
+    "support tooling"
+   ]
+  },
+  {
+   "id": "per_henrik_kapoor",
+   "name": "Henrik Kapoor",
+   "first": "Henrik",
+   "last": "Kapoor",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_pm",
+   "department": "dept_product",
+   "manager": "per_emeka_doyle",
+   "role": "member",
+   "skills": [
+    "roadmap planning",
+    "user interviews"
+   ]
+  },
+  {
+   "id": "per_zainab_popescu",
+   "name": "Zainab Popescu",
+   "first": "Zainab",
+   "last": "Popescu",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_design",
+   "department": "dept_product",
+   "manager": "per_jaewon_laine",
+   "role": "team_lead",
+   "skills": [
+    "survey design",
+    "Figma prototyping"
+   ]
+  },
+  {
+   "id": "per_wilhelmina_zhang",
+   "name": "Wilhelmina Zhang",
+   "first": "Wilhelmina",
+   "last": "Zhang",
+   "nickname": "Mina",
+   "pronoun": "she",
+   "team": "team_design",
+   "department": "dept_product",
+   "manager": "per_zainab_popescu",
+   "role": "member",
+   "skills": [
+    "usability testing",
+    "Figma prototyping"
+   ]
+  },
+  {
+   "id": "per_dmitri_pillai",
+   "name": "Dmitri Pillai",
+   "first": "Dmitri",
+   "last": "Pillai",
+   "nickname": "Dima",
+   "pronoun": "he",
+   "team": "team_design",
+   "department": "dept_product",
+   "manager": "per_zainab_popescu",
+   "role": "member",
+   "skills": [
+    "design systems",
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "per_yuki_raman",
+   "name": "Yuki Raman",
+   "first": "Yuki",
+   "last": "Raman",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_design",
+   "department": "dept_product",
+   "manager": "per_zainab_popescu",
+   "role": "member",
+   "skills": [
+    "usability testing",
+    "dbt modeling"
+   ]
+  },
+  {
+   "id": "per_rafael_lindqvist",
+   "name": "Rafael Lindqvist",
+   "first": "Rafael",
+   "last": "Lindqvist",
+   "nickname": "Rafa",
+   "pronoun": "he",
+   "team": "team_design",
+   "department": "dept_product",
+   "manager": "per_zainab_popescu",
+   "role": "member",
+   "skills": [
+    "information architecture",
+    "interaction design"
+   ]
+  },
+  {
+   "id": "per_joaquin_benali",
+   "name": "Joaquin Benali",
+   "first": "Joaquin",
+   "last": "Benali",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_design",
+   "department": "dept_product",
+   "manager": "per_zainab_popescu",
+   "role": "member",
+   "skills": [
+    "interaction design",
+    "usability testing"
+   ]
+  },
+  {
+   "id": "per_lucia_nowak",
+   "name": "Lucia Nowak",
+   "first": "Lucia",
+   "last": "Nowak",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_design",
+   "department": "dept_product",
+   "manager": "per_zainab_popescu",
+   "role": "member",
+   "skills": [
+    "interaction design",
+    "Figma prototyping"
+   ]
+  },
+  {
+   "id": "per_soren_kahale",
+   "name": "Soren Kahale",
+   "first": "Soren",
+   "last": "Kahale",
+   "nickname": null,
+   "pronoun": "he",
+   "team": null,
+   "department": "dept_operations",
+   "manager": "per_anjali_bello",
+   "role": "dept_head",
+   "skills": [
+    "procurement",
+    "escalation handling"
+   ]
+  },
+  {
+   "id": "per_keiko_gallagher",
+   "name": "Keiko Gallagher",
+   "first": "Keiko",
+   "last": "Gallagher",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_cs",
+   "department": "dept_operations",
+   "manager": "per_soren_kahale",
+   "role": "team_lead",
+   "skills": [
+    "support tooling",
+    "Terraform"
+   ]
+  },
+  {
+   "id": "per_lorenzo_okafor",
+   "name": "Lorenzo Okafor",
+   "first": "Lorenzo",
+   "last": "Okafor",
+   "nickname": "Enzo",
+   "pronoun": "he",
+   "team": "team_cs",
+   "department": "dept_operations",
+   "manager": "per_keiko_gallagher",
+   "role": "member",
+   "skills": [
+    "customer onboarding",
+    "market sizing"
+   ]
+  },
+  {
+   "id": "per_siobhan_byrne",
+   "name": "Siobhan Byrne",
+   "first": "Siobhan",
+   "last": "Byrne",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_cs",
+   "department": "dept_operations",
+   "manager": "per_keiko_gallagher",
+   "role": "member",
+   "skills": [
+    "support tooling",
+    "technical account management"
+   ]
+  },
+  {
+   "id": "per_ximena_vogel",
+   "name": "Ximena Vogel",
+   "first": "Ximena",
+   "last": "Vogel",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_cs",
+   "department": "dept_operations",
+   "manager": "per_keiko_gallagher",
+   "role": "member",
+   "skills": [
+    "churn analysis",
+    "support tooling"
+   ]
+  },
+  {
+   "id": "per_haruto_park",
+   "name": "Haruto Park",
+   "first": "Haruto",
+   "last": "Park",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_cs",
+   "department": "dept_operations",
+   "manager": "per_keiko_gallagher",
+   "role": "member",
+   "skills": [
+    "customer onboarding",
+    "roadmap planning"
+   ]
+  },
+  {
+   "id": "per_tomasz_karimi",
+   "name": "Tomasz Karimi",
+   "first": "Tomasz",
+   "last": "Karimi",
+   "nickname": "Tomek",
+   "pronoun": "he",
+   "team": "team_cs",
+   "department": "dept_operations",
+   "manager": "per_keiko_gallagher",
+   "role": "member",
+   "skills": [
+    "support tooling",
+    "mobile accessibility"
+   ]
+  },
+  {
+   "id": "per_paulo_asante",
+   "name": "Paulo Asante",
+   "first": "Paulo",
+   "last": "Asante",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_cs",
+   "department": "dept_operations",
+   "manager": "per_keiko_gallagher",
+   "role": "member",
+   "skills": [
+    "technical account management",
+    "customer onboarding"
+   ]
+  },
+  {
+   "id": "per_nikhil_oduya",
+   "name": "Nikhil Oduya",
+   "first": "Nikhil",
+   "last": "Oduya",
+   "nickname": "Nik",
+   "pronoun": "he",
+   "team": "team_bizops",
+   "department": "dept_operations",
+   "manager": "per_soren_kahale",
+   "role": "team_lead",
+   "skills": [
+    "vendor contracts",
+    "SwiftUI"
+   ]
+  },
+  {
+   "id": "per_ayesha_oyelaran",
+   "name": "Ayesha Oyelaran",
+   "first": "Ayesha",
+   "last": "Oyelaran",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_bizops",
+   "department": "dept_operations",
+   "manager": "per_nikhil_oduya",
+   "role": "member",
+   "skills": [
+    "financial modeling",
+    "vendor contracts"
+   ]
+  },
+  {
+   "id": "per_mikael_sato",
+   "name": "Mikael Sato",
+   "first": "Mikael",
+   "last": "Sato",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_bizops",
+   "department": "dept_operations",
+   "manager": "per_nikhil_oduya",
+   "role": "member",
+   "skills": [
+    "SQL reporting",
+    "survey design"
+   ]
+  },
+  {
+   "id": "per_annika_moretti",
+   "name": "Annika Moretti",
+   "first": "Annika",
+   "last": "Moretti",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_bizops",
+   "department": "dept_operations",
+   "manager": "per_nikhil_oduya",
+   "role": "member",
+   "skills": [
+    "vendor contracts",
+    "procurement"
+   ]
+  },
+  {
+   "id": "per_sunita_fuentes",
+   "name": "Sunita Fuentes",
+   "first": "Sunita",
+   "last": "Fuentes",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_bizops",
+   "department": "dept_operations",
+   "manager": "per_nikhil_oduya",
+   "role": "member",
+   "skills": [
+    "SQL reporting",
+    "OKR tracking"
+   ]
+  },
+  {
+   "id": "per_chiara_ortega",
+   "name": "Chiara Ortega",
+   "first": "Chiara",
+   "last": "Ortega",
+   "nickname": null,
+   "pronoun": "she",
+   "team": "team_bizops",
+   "department": "dept_operations",
+   "manager": "per_nikhil_oduya",
+   "role": "member",
+   "skills": [
+    "OKR tracking",
+    "financial modeling"
+   ]
+  },
+  {
+   "id": "per_ravi_amaral",
+   "name": "Ravi Amaral",
+   "first": "Ravi",
+   "last": "Amaral",
+   "nickname": null,
+   "pronoun": "he",
+   "team": "team_bizops",
+   "department": "dept_operations",
+   "manager": "per_nikhil_oduya",
+   "role": "member",
+   "skills": [
+    "OKR tracking",
+    "vendor contracts"
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "proj_atlas",
+   "name": "Atlas",
+   "description": "the internal service mesh and API gateway",
+   "owner_team": "team_platform",
+   "lead": "per_marisol_romero",
+   "members": [
+    "per_hyejin_watanabe",
+    "per_catalina_tanaka",
+    "per_priya_volkov"
+   ],
+   "depends_on": []
+  },
+  {
+   "id": "proj_nimbus",
+   "name": "Nimbus",
+   "description": "the migration of batch jobs to the new compute cluster",
+   "owner_team": "team_platform",
+   "lead": "per_arjun_yilmaz",
+   "members": [
+    "per_marisol_romero",
+    "per_catalina_tanaka",
+    "per_bogdan_petrova",
+    "per_ravi_amaral"
+   ],
+   "depends_on": []
+  },
+  {
+   "id": "proj_heron",
+   "name": "Heron",
+   "description": "real-time event streaming for analytics",
+   "owner_team": "team_data",
+   "lead": "per_meilin_ricci",
+   "members": [
+    "per_malik_chikwanha",
+    "per_tariq_mori",
+    "per_lucia_nowak",
+    "per_leilani_esposito"
+   ],
+   "depends_on": [
+    "proj_lumen",
+    "proj_sable"
+   ]
+  },
+  {
+   "id": "proj_tundra",
+   "name": "Tundra",
+   "description": "cold storage and data retention tooling",
+   "owner_team": "team_data",
+   "lead": "per_kenji_castillo",
+   "members": [
+    "per_malik_chikwanha",
+    "per_meilin_ricci",
+    "per_fatima_morales",
+    "per_hamid_rahimi"
+   ],
+   "depends_on": [
+    "proj_lumen"
+   ]
+  },
+  {
+   "id": "proj_marlin",
+   "name": "Marlin",
+   "description": "offline mode for the field app",
+   "owner_team": "team_mobile",
+   "lead": "per_roisin_brennan",
+   "members": [
+    "per_aleksander_siddiqui",
+    "per_tendai_iyer",
+    "per_malik_chikwanha"
+   ],
+   "depends_on": [
+    "proj_nimbus",
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "proj_zephyr",
+   "name": "Zephyr",
+   "description": "the push notification rework",
+   "owner_team": "team_mobile",
+   "lead": "per_linnea_hussain",
+   "members": [
+    "per_tendai_iyer",
+    "per_fatima_morales",
+    "per_yuki_raman",
+    "per_kofi_mensah"
+   ],
+   "depends_on": [
+    "proj_lumen"
+   ]
+  },
+  {
+   "id": "proj_kestrel",
+   "name": "Kestrel",
+   "description": "zero-trust access for internal tools",
+   "owner_team": "team_security",
+   "lead": "per_leilani_esposito",
+   "members": [
+    "per_babajide_bergstrom",
+    "per_oluwaseun_mehta",
+    "per_elif_lund"
+   ],
+   "depends_on": []
+  },
+  {
+   "id": "proj_sable",
+   "name": "Sable",
+   "description": "the secrets management overhaul",
+   "owner_team": "team_security",
+   "lead": "per_oluwaseun_mehta",
+   "members": [
+    "per_nadia_obi",
+    "per_saoirse_villanueva",
+    "per_elif_lund"
+   ],
+   "depends_on": [
+    "proj_pelican"
+   ]
+  },
+  {
+   "id": "proj_pelican",
+   "name": "Pelican",
+   "description": "the usage-based pricing rollout",
+   "owner_team": "team_pm",
+   "lead": "per_kwame_ndlovu",
+   "members": [
+    "per_amara_mahlangu",
+    "per_kofi_mensah",
+    "per_siobhan_byrne",
+    "per_dmitri_pillai"
+   ],
+   "depends_on": []
+  },
+  {
+   "id": "proj_lumen",
+   "name": "Lumen",
+   "description": "the self-serve analytics dashboard",
+   "owner_team": "team_pm",
+   "lead": "per_henrik_kapoor",
+   "members": [
+    "per_kwame_ndlovu",
+    "per_kofi_mensah",
+    "per_saoirse_villanueva"
+   ],
+   "depends_on": [
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "proj_orchid",
+   "name": "Orchid",
+   "description": "the unified design system",
+   "owner_team": "team_design",
+   "lead": "per_wilhelmina_zhang",
+   "members": [
+    "per_joaquin_benali",
+    "per_yuki_raman",
+    "per_kai_duarte",
+    "per_oluwaseun_mehta"
+   ],
+   "depends_on": [
+    "proj_vireo"
+   ]
+  },
+  {
+   "id": "proj_juniper",
+   "name": "Juniper",
+   "description": "the redesigned onboarding flow",
+   "owner_team": "team_design",
+   "lead": "per_zainab_popescu",
+   "members": [
+    "per_wilhelmina_zhang",
+    "per_lucia_nowak",
+    "per_roisin_brennan",
+    "per_ingrid_kowalski"
+   ],
+   "depends_on": [
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "proj_quartz",
+   "name": "Quartz",
+   "description": "the customer health scoring model",
+   "owner_team": "team_cs",
+   "lead": "per_siobhan_byrne",
+   "members": [
+    "per_lorenzo_okafor",
+    "per_paulo_asante",
+    "per_kwame_ndlovu"
+   ],
+   "depends_on": []
+  },
+  {
+   "id": "proj_vireo",
+   "name": "Vireo",
+   "description": "in-app support chat",
+   "owner_team": "team_cs",
+   "lead": "per_paulo_asante",
+   "members": [
+    "per_tomasz_karimi",
+    "per_lorenzo_okafor",
+    "per_farah_eze",
+    "per_yuki_raman"
+   ],
+   "depends_on": [
+    "proj_nimbus"
+   ]
+  },
+  {
+   "id": "proj_willow",
+   "name": "Willow",
+   "description": "vendor spend tracking",
+   "owner_team": "team_bizops",
+   "lead": "per_annika_moretti",
+   "members": [
+    "per_nikhil_oduya",
+    "per_sunita_fuentes",
+    "per_emeka_doyle"
+   ],
+   "depends_on": []
+  }
+ ],
+ "meetings": [
+  {
+   "id": "mtg_01",
+   "title": "Tundra go/no-go review",
+   "title_entities": [
+    "proj_tundra"
+   ],
+   "date": "2026-01-19",
+   "attendees": [
+    "per_valentina_bhatt",
+    "per_kenji_castillo",
+    "per_emeka_doyle",
+    "per_dmitri_pillai"
+   ]
+  },
+  {
+   "id": "mtg_02",
+   "title": "Quarterly roadmap review",
+   "title_entities": [],
+   "date": "2026-02-06",
+   "attendees": [
+    "per_kenji_castillo",
+    "per_meilin_ricci",
+    "per_aleksander_siddiqui",
+    "per_priya_volkov",
+    "per_linnea_hussain",
+    "per_roisin_brennan",
+    "per_elif_lund",
+    "per_ingrid_kowalski"
+   ]
+  },
+  {
+   "id": "mtg_03",
+   "title": "Architecture review board",
+   "title_entities": [],
+   "date": "2026-02-12",
+   "attendees": [
+    "per_zainab_popescu",
+    "per_anjali_bello",
+    "per_babajide_bergstrom"
+   ]
+  },
+  {
+   "id": "mtg_04",
+   "title": "Customer escalation review",
+   "title_entities": [],
+   "date": "2026-03-06",
+   "attendees": [
+    "per_jaewon_laine",
+    "per_wilhelmina_zhang",
+    "per_zainab_popescu",
+    "per_ximena_vogel",
+    "per_rafael_lindqvist"
+   ]
+  },
+  {
+   "id": "mtg_05",
+   "title": "Quarterly roadmap review",
+   "title_entities": [],
+   "date": "2026-03-31",
+   "attendees": [
+    "per_valentina_bhatt",
+    "per_arjun_yilmaz",
+    "per_saoirse_villanueva",
+    "per_mikael_sato",
+    "per_jaewon_laine",
+    "per_wilhelmina_zhang",
+    "per_zainab_popescu",
+    "per_nadia_obi",
+    "per_malik_chikwanha"
+   ]
+  },
+  {
+   "id": "mtg_06",
+   "title": "Engineering leadership sync",
+   "title_entities": [
+    "dept_engineering"
+   ],
+   "date": "2026-04-06",
+   "attendees": [
+    "per_roisin_brennan",
+    "per_linnea_hussain",
+    "per_rafael_lindqvist",
+    "per_ignacio_sorensen",
+    "per_annika_moretti",
+    "per_nikhil_oduya",
+    "per_zainab_popescu",
+    "per_ingrid_kowalski"
+   ]
+  },
+  {
+   "id": "mtg_07",
+   "title": "Architecture review board",
+   "title_entities": [],
+   "date": "2026-04-13",
+   "attendees": [
+    "per_soren_kahale",
+    "per_annika_moretti",
+    "per_nikhil_oduya",
+    "per_ravi_amaral"
+   ]
+  },
+  {
+   "id": "mtg_08",
+   "title": "Architecture review board",
+   "title_entities": [],
+   "date": "2026-06-04",
+   "attendees": [
+    "per_marisol_romero",
+    "per_arjun_yilmaz",
+    "per_thandiwe_haddad",
+    "per_keiko_gallagher",
+    "per_kenji_castillo",
+    "per_tendai_iyer",
+    "per_kai_duarte",
+    "per_jaewon_laine",
+    "per_zainab_popescu",
+    "per_valentina_bhatt",
+    "per_sunita_fuentes",
+    "per_siobhan_byrne",
+    "per_tomasz_karimi",
+    "per_dmitri_pillai"
+   ]
+  },
+  {
+   "id": "mtg_09",
+   "title": "CS weekly sync",
+   "title_entities": [
+    "team_cs"
+   ],
+   "date": "2026-06-12",
+   "attendees": [
+    "per_siobhan_byrne",
+    "per_keiko_gallagher",
+    "per_nikhil_oduya",
+    "per_oluwaseun_mehta",
+    "per_valentina_bhatt",
+    "per_marisol_romero",
+    "per_arjun_yilmaz",
+    "per_hamid_rahimi",
+    "per_ingrid_kowalski",
+    "per_fatima_morales",
+    "per_jaewon_laine"
+   ]
+  },
+  {
+   "id": "mtg_10",
+   "title": "Customer escalation review",
+   "title_entities": [],
+   "date": "2026-06-15",
+   "attendees": [
+    "per_leilani_esposito",
+    "per_nadia_obi",
+    "per_malik_chikwanha",
+    "per_haruto_park"
+   ]
+  },
+  {
+   "id": "mtg_11",
+   "title": "Zephyr go/no-go review",
+   "title_entities": [
+    "proj_zephyr"
+   ],
+   "date": "2026-06-23",
+   "attendees": [
+    "per_valentina_bhatt",
+    "per_linnea_hussain",
+    "per_anjali_bello",
+    "per_ignacio_sorensen",
+    "per_zainab_popescu",
+    "per_wilhelmina_zhang",
+    "per_chiara_ortega"
+   ]
+  },
+  {
+   "id": "mtg_12",
+   "title": "Architecture review board",
+   "title_entities": [],
+   "date": "2026-07-06",
+   "attendees": [
+    "per_emeka_doyle",
+    "per_kwame_ndlovu",
+    "per_lorenzo_okafor",
+    "per_saoirse_villanueva"
+   ]
+  },
+  {
+   "id": "mtg_13",
+   "title": "PM weekly sync",
+   "title_entities": [
+    "team_pm"
+   ],
+   "date": "2026-07-23",
+   "attendees": [
+    "per_jaewon_laine",
+    "per_henrik_kapoor",
+    "per_emeka_doyle",
+    "per_tomasz_karimi",
+    "per_priya_volkov"
+   ]
+  },
+  {
+   "id": "mtg_14",
+   "title": "Architecture review board",
+   "title_entities": [],
+   "date": "2026-08-18",
+   "attendees": [
+    "per_nadia_obi",
+    "per_oluwaseun_mehta",
+    "per_zainab_popescu",
+    "per_roisin_brennan"
+   ]
+  },
+  {
+   "id": "mtg_15",
+   "title": "CS weekly sync",
+   "title_entities": [
+    "team_cs"
+   ],
+   "date": "2026-08-31",
+   "attendees": [
+    "per_soren_kahale",
+    "per_paulo_asante",
+    "per_keiko_gallagher",
+    "per_arjun_yilmaz",
+    "per_ravi_amaral"
+   ]
+  },
+  {
+   "id": "mtg_16",
+   "title": "Customer escalation review",
+   "title_entities": [],
+   "date": "2026-09-15",
+   "attendees": [
+    "per_valentina_bhatt",
+    "per_kenji_castillo",
+    "per_tendai_iyer",
+    "per_marisol_romero"
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "id": "dec_01",
+   "meeting": "mtg_01",
+   "date": "2026-01-19",
+   "decided_by": "per_valentina_bhatt",
+   "project": "proj_tundra",
+   "text": "freeze new feature work on {P} until February 16"
+  },
+  {
+   "id": "dec_02",
+   "meeting": "mtg_02",
+   "date": "2026-02-06",
+   "decided_by": "per_kenji_castillo",
+   "project": "proj_heron",
+   "text": "push the {P} launch to March 20"
+  },
+  {
+   "id": "dec_03",
+   "meeting": "mtg_02",
+   "date": "2026-02-06",
+   "decided_by": "per_linnea_hussain",
+   "project": "proj_marlin",
+   "text": "adopt PostgreSQL 16 for {P}"
+  },
+  {
+   "id": "dec_04",
+   "meeting": "mtg_03",
+   "date": "2026-02-12",
+   "decided_by": "per_zainab_popescu",
+   "project": "proj_juniper",
+   "text": "freeze new feature work on {P} until March 26"
+  },
+  {
+   "id": "dec_05",
+   "meeting": "mtg_04",
+   "date": "2026-03-06",
+   "decided_by": "per_jaewon_laine",
+   "project": "proj_orchid",
+   "text": "approve two additional contractors for {P}"
+  },
+  {
+   "id": "dec_06",
+   "meeting": "mtg_05",
+   "date": "2026-03-31",
+   "decided_by": "per_valentina_bhatt",
+   "project": "proj_nimbus",
+   "text": "make {P} the default for all new teams"
+  },
+  {
+   "id": "dec_07",
+   "meeting": "mtg_05",
+   "date": "2026-03-31",
+   "decided_by": "per_jaewon_laine",
+   "project": "proj_orchid",
+   "text": "make {P} the default for all new teams"
+  },
+  {
+   "id": "dec_08",
+   "meeting": "mtg_06",
+   "date": "2026-04-06",
+   "decided_by": "per_roisin_brennan",
+   "project": "proj_marlin",
+   "text": "drop the CSV export from the {P} scope"
+  },
+  {
+   "id": "dec_09",
+   "meeting": "mtg_06",
+   "date": "2026-04-06",
+   "decided_by": "per_annika_moretti",
+   "project": "proj_willow",
+   "text": "make {P} the default for all new teams"
+  },
+  {
+   "id": "dec_10",
+   "meeting": "mtg_07",
+   "date": "2026-04-13",
+   "decided_by": "per_soren_kahale",
+   "project": "proj_willow",
+   "text": "drop multi-region failover from the {P} scope"
+  },
+  {
+   "id": "dec_11",
+   "meeting": "mtg_08",
+   "date": "2026-06-04",
+   "decided_by": "per_marisol_romero",
+   "project": "proj_atlas",
+   "text": "run a pilot of {P} with Fennick Health"
+  },
+  {
+   "id": "dec_12",
+   "meeting": "mtg_08",
+   "date": "2026-06-04",
+   "decided_by": "per_kenji_castillo",
+   "project": "proj_tundra",
+   "text": "push the {P} launch to July 2"
+  },
+  {
+   "id": "dec_13",
+   "meeting": "mtg_08",
+   "date": "2026-06-04",
+   "decided_by": "per_jaewon_laine",
+   "project": "proj_juniper",
+   "text": "retire the hand-maintained spreadsheet in favor of {P}"
+  },
+  {
+   "id": "dec_14",
+   "meeting": "mtg_08",
+   "date": "2026-06-04",
+   "decided_by": "per_siobhan_byrne",
+   "project": "proj_quartz",
+   "text": "push the {P} launch to June 25"
+  },
+  {
+   "id": "dec_15",
+   "meeting": "mtg_09",
+   "date": "2026-06-12",
+   "decided_by": "per_siobhan_byrne",
+   "project": "proj_quartz",
+   "text": "adopt Rust for the ingestion service for {P}"
+  },
+  {
+   "id": "dec_16",
+   "meeting": "mtg_09",
+   "date": "2026-06-12",
+   "decided_by": "per_valentina_bhatt",
+   "project": "proj_atlas",
+   "text": "run a pilot of {P} with Olmsted Retail"
+  },
+  {
+   "id": "dec_17",
+   "meeting": "mtg_09",
+   "date": "2026-06-12",
+   "decided_by": "per_arjun_yilmaz",
+   "project": "proj_atlas",
+   "text": "approve two additional contractors for {P}"
+  },
+  {
+   "id": "dec_18",
+   "meeting": "mtg_10",
+   "date": "2026-06-15",
+   "decided_by": "per_leilani_esposito",
+   "project": "proj_kestrel",
+   "text": "push the {P} launch to July 6"
+  },
+  {
+   "id": "dec_19",
+   "meeting": "mtg_11",
+   "date": "2026-06-23",
+   "decided_by": "per_valentina_bhatt",
+   "project": "proj_zephyr",
+   "text": "retire the old VPN in favor of {P}"
+  },
+  {
+   "id": "dec_20",
+   "meeting": "mtg_11",
+   "date": "2026-06-23",
+   "decided_by": "per_zainab_popescu",
+   "project": "proj_orchid",
+   "text": "push the {P} launch to August 11"
+  },
+  {
+   "id": "dec_21",
+   "meeting": "mtg_12",
+   "date": "2026-07-06",
+   "decided_by": "per_emeka_doyle",
+   "project": "proj_pelican",
+   "text": "adopt OpenTelemetry for {P}"
+  },
+  {
+   "id": "dec_22",
+   "meeting": "mtg_13",
+   "date": "2026-07-23",
+   "decided_by": "per_jaewon_laine",
+   "project": "proj_lumen",
+   "text": "drop multi-region failover from the {P} scope"
+  },
+  {
+   "id": "dec_23",
+   "meeting": "mtg_14",
+   "date": "2026-08-18",
+   "decided_by": "per_nadia_obi",
+   "project": "proj_sable",
+   "text": "retire the legacy cron scheduler in favor of {P}"
+  },
+  {
+   "id": "dec_24",
+   "meeting": "mtg_15",
+   "date": "2026-08-31",
+   "decided_by": "per_soren_kahale",
+   "project": "proj_vireo",
+   "text": "freeze new feature work on {P} until October 26"
+  },
+  {
+   "id": "dec_25",
+   "meeting": "mtg_16",
+   "date": "2026-09-15",
+   "decided_by": "per_valentina_bhatt",
+   "project": "proj_tundra",
+   "text": "make {P} the default for all new teams"
+  }
+ ],
+ "incidents": [
+  {
+   "id": "INC-1040",
+   "date": "2026-01-12",
+   "project": "proj_tundra",
+   "reported_by": "per_ximena_vogel",
+   "resolved_by": "per_hyejin_watanabe",
+   "severity": "SEV2",
+   "symptom": "app crashes on startup",
+   "cause": "a full disk on a broker node"
+  },
+  {
+   "id": "INC-1047",
+   "date": "2026-06-04",
+   "project": "proj_heron",
+   "reported_by": "per_ravi_amaral",
+   "resolved_by": "per_lucia_nowak",
+   "severity": "SEV2",
+   "symptom": "missing events in dashboards",
+   "cause": "a bad config push"
+  },
+  {
+   "id": "INC-1054",
+   "date": "2026-02-24",
+   "project": "proj_juniper",
+   "reported_by": "per_elif_lund",
+   "resolved_by": "per_wilhelmina_zhang",
+   "severity": "SEV2",
+   "symptom": "stale data in reports",
+   "cause": "a third-party API outage"
+  },
+  {
+   "id": "INC-1061",
+   "date": "2026-04-07",
+   "project": "proj_orchid",
+   "reported_by": "per_sunita_fuentes",
+   "resolved_by": "per_oluwaseun_mehta",
+   "severity": "SEV2",
+   "symptom": "duplicate push notifications",
+   "cause": "a timezone bug in batch scheduling"
+  },
+  {
+   "id": "INC-1068",
+   "date": "2026-04-24",
+   "project": "proj_nimbus",
+   "reported_by": "per_wilhelmina_zhang",
+   "resolved_by": "per_hyejin_watanabe",
+   "severity": "SEV3",
+   "symptom": "slow page loads in the admin console",
+   "cause": "a memory leak after the last deploy"
+  },
+  {
+   "id": "INC-1075",
+   "date": "2026-03-03",
+   "project": "proj_marlin",
+   "reported_by": "per_ximena_vogel",
+   "resolved_by": "per_tendai_iyer",
+   "severity": "SEV1",
+   "symptom": "failed nightly jobs",
+   "cause": "a stale DNS record"
+  },
+  {
+   "id": "INC-1082",
+   "date": "2026-03-09",
+   "project": "proj_willow",
+   "reported_by": "per_emeka_doyle",
+   "resolved_by": "per_sunita_fuentes",
+   "severity": "SEV2",
+   "symptom": "incorrect invoice totals",
+   "cause": "a misconfigured feature flag"
+  },
+  {
+   "id": "INC-1089",
+   "date": "2026-01-27",
+   "project": "proj_kestrel",
+   "reported_by": "per_chiara_ortega",
+   "resolved_by": "per_elif_lund",
+   "severity": "SEV2",
+   "symptom": "a latency spike on checkout",
+   "cause": "database connection pool exhaustion"
+  },
+  {
+   "id": "INC-1096",
+   "date": "2026-09-10",
+   "project": "proj_vireo",
+   "reported_by": "per_nadia_obi",
+   "resolved_by": "per_yuki_raman",
+   "severity": "SEV3",
+   "symptom": "login failures for some users",
+   "cause": "an overly aggressive rate limit"
+  },
+  {
+   "id": "INC-1103",
+   "date": "2026-09-07",
+   "project": "proj_juniper",
+   "reported_by": "per_aleksander_siddiqui",
+   "resolved_by": "per_lucia_nowak",
+   "severity": "SEV3",
+   "symptom": "dropped support chats",
+   "cause": "a race condition in the sync client"
+  },
+  {
+   "id": "INC-1110",
+   "date": "2026-09-01",
+   "project": "proj_heron",
+   "reported_by": "per_paulo_asante",
+   "resolved_by": "per_malik_chikwanha",
+   "severity": "SEV3",
+   "symptom": "expired credentials in production",
+   "cause": "a schema change without a migration"
+  },
+  {
+   "id": "INC-1117",
+   "date": "2026-06-01",
+   "project": "proj_juniper",
+   "reported_by": "per_tomasz_karimi",
+   "resolved_by": "per_ingrid_kowalski",
+   "severity": "SEV2",
+   "symptom": "a spike in 5xx errors",
+   "cause": "an expired TLS certificate"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F0001",
+   "type": "has_skill",
+   "s": "per_anjali_bello",
+   "o": "applied cryptography",
+   "entities": [
+    "per_anjali_bello"
+   ]
+  },
+  {
+   "id": "F0002",
+   "type": "has_skill",
+   "s": "per_anjali_bello",
+   "o": "incident forensics",
+   "entities": [
+    "per_anjali_bello"
+   ]
+  },
+  {
+   "id": "F0003",
+   "type": "reports_to",
+   "s": "per_valentina_bhatt",
+   "o": "per_anjali_bello",
+   "entities": [
+    "per_valentina_bhatt",
+    "per_anjali_bello"
+   ]
+  },
+  {
+   "id": "F0004",
+   "type": "has_skill",
+   "s": "per_valentina_bhatt",
+   "o": "SwiftUI",
+   "entities": [
+    "per_valentina_bhatt"
+   ]
+  },
+  {
+   "id": "F0005",
+   "type": "has_skill",
+   "s": "per_valentina_bhatt",
+   "o": "app store releases",
+   "entities": [
+    "per_valentina_bhatt"
+   ]
+  },
+  {
+   "id": "F0006",
+   "type": "reports_to",
+   "s": "per_arjun_yilmaz",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_arjun_yilmaz",
+    "per_valentina_bhatt"
+   ]
+  },
+  {
+   "id": "F0007",
+   "type": "member_of",
+   "s": "per_arjun_yilmaz",
+   "o": "team_platform",
+   "entities": [
+    "per_arjun_yilmaz",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0008",
+   "type": "has_skill",
+   "s": "per_arjun_yilmaz",
+   "o": "Kubernetes",
+   "entities": [
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0009",
+   "type": "has_skill",
+   "s": "per_arjun_yilmaz",
+   "o": "CI/CD pipelines",
+   "entities": [
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0010",
+   "type": "reports_to",
+   "s": "per_ignacio_sorensen",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "per_ignacio_sorensen",
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0011",
+   "type": "member_of",
+   "s": "per_ignacio_sorensen",
+   "o": "team_platform",
+   "entities": [
+    "per_ignacio_sorensen",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0012",
+   "type": "has_skill",
+   "s": "per_ignacio_sorensen",
+   "o": "service mesh networking",
+   "entities": [
+    "per_ignacio_sorensen"
+   ]
+  },
+  {
+   "id": "F0013",
+   "type": "has_skill",
+   "s": "per_ignacio_sorensen",
+   "o": "Go performance tuning",
+   "entities": [
+    "per_ignacio_sorensen"
+   ]
+  },
+  {
+   "id": "F0014",
+   "type": "reports_to",
+   "s": "per_hyejin_watanabe",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "per_hyejin_watanabe",
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0015",
+   "type": "member_of",
+   "s": "per_hyejin_watanabe",
+   "o": "team_platform",
+   "entities": [
+    "per_hyejin_watanabe",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0016",
+   "type": "has_skill",
+   "s": "per_hyejin_watanabe",
+   "o": "service mesh networking",
+   "entities": [
+    "per_hyejin_watanabe"
+   ]
+  },
+  {
+   "id": "F0017",
+   "type": "has_skill",
+   "s": "per_hyejin_watanabe",
+   "o": "applied cryptography",
+   "entities": [
+    "per_hyejin_watanabe"
+   ]
+  },
+  {
+   "id": "F0018",
+   "type": "reports_to",
+   "s": "per_catalina_tanaka",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "per_catalina_tanaka",
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0019",
+   "type": "member_of",
+   "s": "per_catalina_tanaka",
+   "o": "team_platform",
+   "entities": [
+    "per_catalina_tanaka",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0020",
+   "type": "has_skill",
+   "s": "per_catalina_tanaka",
+   "o": "Terraform",
+   "entities": [
+    "per_catalina_tanaka"
+   ]
+  },
+  {
+   "id": "F0021",
+   "type": "has_skill",
+   "s": "per_catalina_tanaka",
+   "o": "CI/CD pipelines",
+   "entities": [
+    "per_catalina_tanaka"
+   ]
+  },
+  {
+   "id": "F0022",
+   "type": "reports_to",
+   "s": "per_thandiwe_haddad",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "per_thandiwe_haddad",
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0023",
+   "type": "member_of",
+   "s": "per_thandiwe_haddad",
+   "o": "team_platform",
+   "entities": [
+    "per_thandiwe_haddad",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0024",
+   "type": "has_skill",
+   "s": "per_thandiwe_haddad",
+   "o": "service mesh networking",
+   "entities": [
+    "per_thandiwe_haddad"
+   ]
+  },
+  {
+   "id": "F0025",
+   "type": "has_skill",
+   "s": "per_thandiwe_haddad",
+   "o": "Go performance tuning",
+   "entities": [
+    "per_thandiwe_haddad"
+   ]
+  },
+  {
+   "id": "F0026",
+   "type": "reports_to",
+   "s": "per_marisol_romero",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "per_marisol_romero",
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0027",
+   "type": "member_of",
+   "s": "per_marisol_romero",
+   "o": "team_platform",
+   "entities": [
+    "per_marisol_romero",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0028",
+   "type": "has_skill",
+   "s": "per_marisol_romero",
+   "o": "Terraform",
+   "entities": [
+    "per_marisol_romero"
+   ]
+  },
+  {
+   "id": "F0029",
+   "type": "has_skill",
+   "s": "per_marisol_romero",
+   "o": "CI/CD pipelines",
+   "entities": [
+    "per_marisol_romero"
+   ]
+  },
+  {
+   "id": "F0030",
+   "type": "reports_to",
+   "s": "per_svetlana_herrera",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "per_svetlana_herrera",
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0031",
+   "type": "member_of",
+   "s": "per_svetlana_herrera",
+   "o": "team_platform",
+   "entities": [
+    "per_svetlana_herrera",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0032",
+   "type": "has_skill",
+   "s": "per_svetlana_herrera",
+   "o": "service mesh networking",
+   "entities": [
+    "per_svetlana_herrera"
+   ]
+  },
+  {
+   "id": "F0033",
+   "type": "has_skill",
+   "s": "per_svetlana_herrera",
+   "o": "CI/CD pipelines",
+   "entities": [
+    "per_svetlana_herrera"
+   ]
+  },
+  {
+   "id": "F0034",
+   "type": "reports_to",
+   "s": "per_kenji_castillo",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_kenji_castillo",
+    "per_valentina_bhatt"
+   ]
+  },
+  {
+   "id": "F0035",
+   "type": "member_of",
+   "s": "per_kenji_castillo",
+   "o": "team_data",
+   "entities": [
+    "per_kenji_castillo",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0036",
+   "type": "has_skill",
+   "s": "per_kenji_castillo",
+   "o": "Kafka streaming",
+   "entities": [
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0037",
+   "type": "has_skill",
+   "s": "per_kenji_castillo",
+   "o": "service mesh networking",
+   "entities": [
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0038",
+   "type": "reports_to",
+   "s": "per_elif_lund",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "per_elif_lund",
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0039",
+   "type": "member_of",
+   "s": "per_elif_lund",
+   "o": "team_data",
+   "entities": [
+    "per_elif_lund",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0040",
+   "type": "has_skill",
+   "s": "per_elif_lund",
+   "o": "query optimization",
+   "entities": [
+    "per_elif_lund"
+   ]
+  },
+  {
+   "id": "F0041",
+   "type": "has_skill",
+   "s": "per_elif_lund",
+   "o": "dbt modeling",
+   "entities": [
+    "per_elif_lund"
+   ]
+  },
+  {
+   "id": "F0042",
+   "type": "reports_to",
+   "s": "per_malik_chikwanha",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "per_malik_chikwanha",
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0043",
+   "type": "member_of",
+   "s": "per_malik_chikwanha",
+   "o": "team_data",
+   "entities": [
+    "per_malik_chikwanha",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0044",
+   "type": "has_skill",
+   "s": "per_malik_chikwanha",
+   "o": "dbt modeling",
+   "entities": [
+    "per_malik_chikwanha"
+   ]
+  },
+  {
+   "id": "F0045",
+   "type": "has_skill",
+   "s": "per_malik_chikwanha",
+   "o": "Kafka streaming",
+   "entities": [
+    "per_malik_chikwanha"
+   ]
+  },
+  {
+   "id": "F0046",
+   "type": "reports_to",
+   "s": "per_ingrid_kowalski",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "per_ingrid_kowalski",
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0047",
+   "type": "member_of",
+   "s": "per_ingrid_kowalski",
+   "o": "team_data",
+   "entities": [
+    "per_ingrid_kowalski",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0048",
+   "type": "has_skill",
+   "s": "per_ingrid_kowalski",
+   "o": "dbt modeling",
+   "entities": [
+    "per_ingrid_kowalski"
+   ]
+  },
+  {
+   "id": "F0049",
+   "type": "has_skill",
+   "s": "per_ingrid_kowalski",
+   "o": "data quality testing",
+   "entities": [
+    "per_ingrid_kowalski"
+   ]
+  },
+  {
+   "id": "F0050",
+   "type": "reports_to",
+   "s": "per_desmond_adeyemi",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "per_desmond_adeyemi",
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0051",
+   "type": "member_of",
+   "s": "per_desmond_adeyemi",
+   "o": "team_data",
+   "entities": [
+    "per_desmond_adeyemi",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0052",
+   "type": "has_skill",
+   "s": "per_desmond_adeyemi",
+   "o": "Kafka streaming",
+   "entities": [
+    "per_desmond_adeyemi"
+   ]
+  },
+  {
+   "id": "F0053",
+   "type": "has_skill",
+   "s": "per_desmond_adeyemi",
+   "o": "data quality testing",
+   "entities": [
+    "per_desmond_adeyemi"
+   ]
+  },
+  {
+   "id": "F0054",
+   "type": "reports_to",
+   "s": "per_meilin_ricci",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "per_meilin_ricci",
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0055",
+   "type": "member_of",
+   "s": "per_meilin_ricci",
+   "o": "team_data",
+   "entities": [
+    "per_meilin_ricci",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0056",
+   "type": "has_skill",
+   "s": "per_meilin_ricci",
+   "o": "query optimization",
+   "entities": [
+    "per_meilin_ricci"
+   ]
+  },
+  {
+   "id": "F0057",
+   "type": "has_skill",
+   "s": "per_meilin_ricci",
+   "o": "service mesh networking",
+   "entities": [
+    "per_meilin_ricci"
+   ]
+  },
+  {
+   "id": "F0058",
+   "type": "reports_to",
+   "s": "per_tariq_mori",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "per_tariq_mori",
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0059",
+   "type": "member_of",
+   "s": "per_tariq_mori",
+   "o": "team_data",
+   "entities": [
+    "per_tariq_mori",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0060",
+   "type": "has_skill",
+   "s": "per_tariq_mori",
+   "o": "data quality testing",
+   "entities": [
+    "per_tariq_mori"
+   ]
+  },
+  {
+   "id": "F0061",
+   "type": "has_skill",
+   "s": "per_tariq_mori",
+   "o": "Airflow orchestration",
+   "entities": [
+    "per_tariq_mori"
+   ]
+  },
+  {
+   "id": "F0062",
+   "type": "reports_to",
+   "s": "per_linnea_hussain",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_linnea_hussain",
+    "per_valentina_bhatt"
+   ]
+  },
+  {
+   "id": "F0063",
+   "type": "member_of",
+   "s": "per_linnea_hussain",
+   "o": "team_mobile",
+   "entities": [
+    "per_linnea_hussain",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0064",
+   "type": "has_skill",
+   "s": "per_linnea_hussain",
+   "o": "SwiftUI",
+   "entities": [
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0065",
+   "type": "has_skill",
+   "s": "per_linnea_hussain",
+   "o": "applied cryptography",
+   "entities": [
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0066",
+   "type": "reports_to",
+   "s": "per_fatima_morales",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "per_fatima_morales",
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0067",
+   "type": "member_of",
+   "s": "per_fatima_morales",
+   "o": "team_mobile",
+   "entities": [
+    "per_fatima_morales",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0068",
+   "type": "has_skill",
+   "s": "per_fatima_morales",
+   "o": "Kotlin",
+   "entities": [
+    "per_fatima_morales"
+   ]
+  },
+  {
+   "id": "F0069",
+   "type": "has_skill",
+   "s": "per_fatima_morales",
+   "o": "threat modeling",
+   "entities": [
+    "per_fatima_morales"
+   ]
+  },
+  {
+   "id": "F0070",
+   "type": "reports_to",
+   "s": "per_aleksander_siddiqui",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "per_aleksander_siddiqui",
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0071",
+   "type": "member_of",
+   "s": "per_aleksander_siddiqui",
+   "o": "team_mobile",
+   "entities": [
+    "per_aleksander_siddiqui",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0072",
+   "type": "has_skill",
+   "s": "per_aleksander_siddiqui",
+   "o": "Kotlin",
+   "entities": [
+    "per_aleksander_siddiqui"
+   ]
+  },
+  {
+   "id": "F0073",
+   "type": "has_skill",
+   "s": "per_aleksander_siddiqui",
+   "o": "app store releases",
+   "entities": [
+    "per_aleksander_siddiqui"
+   ]
+  },
+  {
+   "id": "F0074",
+   "type": "reports_to",
+   "s": "per_roisin_brennan",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "per_roisin_brennan",
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0075",
+   "type": "member_of",
+   "s": "per_roisin_brennan",
+   "o": "team_mobile",
+   "entities": [
+    "per_roisin_brennan",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0076",
+   "type": "has_skill",
+   "s": "per_roisin_brennan",
+   "o": "mobile accessibility",
+   "entities": [
+    "per_roisin_brennan"
+   ]
+  },
+  {
+   "id": "F0077",
+   "type": "has_skill",
+   "s": "per_roisin_brennan",
+   "o": "Kotlin",
+   "entities": [
+    "per_roisin_brennan"
+   ]
+  },
+  {
+   "id": "F0078",
+   "type": "reports_to",
+   "s": "per_farah_eze",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "per_farah_eze",
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0079",
+   "type": "member_of",
+   "s": "per_farah_eze",
+   "o": "team_mobile",
+   "entities": [
+    "per_farah_eze",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0080",
+   "type": "has_skill",
+   "s": "per_farah_eze",
+   "o": "mobile accessibility",
+   "entities": [
+    "per_farah_eze"
+   ]
+  },
+  {
+   "id": "F0081",
+   "type": "has_skill",
+   "s": "per_farah_eze",
+   "o": "SwiftUI",
+   "entities": [
+    "per_farah_eze"
+   ]
+  },
+  {
+   "id": "F0082",
+   "type": "reports_to",
+   "s": "per_tendai_iyer",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "per_tendai_iyer",
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0083",
+   "type": "member_of",
+   "s": "per_tendai_iyer",
+   "o": "team_mobile",
+   "entities": [
+    "per_tendai_iyer",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0084",
+   "type": "has_skill",
+   "s": "per_tendai_iyer",
+   "o": "React Native",
+   "entities": [
+    "per_tendai_iyer"
+   ]
+  },
+  {
+   "id": "F0085",
+   "type": "has_skill",
+   "s": "per_tendai_iyer",
+   "o": "requirements writing",
+   "entities": [
+    "per_tendai_iyer"
+   ]
+  },
+  {
+   "id": "F0086",
+   "type": "reports_to",
+   "s": "per_bogdan_petrova",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "per_bogdan_petrova",
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0087",
+   "type": "member_of",
+   "s": "per_bogdan_petrova",
+   "o": "team_mobile",
+   "entities": [
+    "per_bogdan_petrova",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0088",
+   "type": "has_skill",
+   "s": "per_bogdan_petrova",
+   "o": "mobile accessibility",
+   "entities": [
+    "per_bogdan_petrova"
+   ]
+  },
+  {
+   "id": "F0089",
+   "type": "has_skill",
+   "s": "per_bogdan_petrova",
+   "o": "Kotlin",
+   "entities": [
+    "per_bogdan_petrova"
+   ]
+  },
+  {
+   "id": "F0090",
+   "type": "reports_to",
+   "s": "per_nadia_obi",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_nadia_obi",
+    "per_valentina_bhatt"
+   ]
+  },
+  {
+   "id": "F0091",
+   "type": "member_of",
+   "s": "per_nadia_obi",
+   "o": "team_security",
+   "entities": [
+    "per_nadia_obi",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0092",
+   "type": "has_skill",
+   "s": "per_nadia_obi",
+   "o": "threat modeling",
+   "entities": [
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0093",
+   "type": "has_skill",
+   "s": "per_nadia_obi",
+   "o": "penetration testing",
+   "entities": [
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0094",
+   "type": "reports_to",
+   "s": "per_saoirse_villanueva",
+   "o": "per_nadia_obi",
+   "entities": [
+    "per_saoirse_villanueva",
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0095",
+   "type": "member_of",
+   "s": "per_saoirse_villanueva",
+   "o": "team_security",
+   "entities": [
+    "per_saoirse_villanueva",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0096",
+   "type": "has_skill",
+   "s": "per_saoirse_villanueva",
+   "o": "penetration testing",
+   "entities": [
+    "per_saoirse_villanueva"
+   ]
+  },
+  {
+   "id": "F0097",
+   "type": "has_skill",
+   "s": "per_saoirse_villanueva",
+   "o": "data quality testing",
+   "entities": [
+    "per_saoirse_villanueva"
+   ]
+  },
+  {
+   "id": "F0098",
+   "type": "reports_to",
+   "s": "per_babajide_bergstrom",
+   "o": "per_nadia_obi",
+   "entities": [
+    "per_babajide_bergstrom",
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0099",
+   "type": "member_of",
+   "s": "per_babajide_bergstrom",
+   "o": "team_security",
+   "entities": [
+    "per_babajide_bergstrom",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0100",
+   "type": "has_skill",
+   "s": "per_babajide_bergstrom",
+   "o": "penetration testing",
+   "entities": [
+    "per_babajide_bergstrom"
+   ]
+  },
+  {
+   "id": "F0101",
+   "type": "has_skill",
+   "s": "per_babajide_bergstrom",
+   "o": "identity and access management",
+   "entities": [
+    "per_babajide_bergstrom"
+   ]
+  },
+  {
+   "id": "F0102",
+   "type": "reports_to",
+   "s": "per_hamid_rahimi",
+   "o": "per_nadia_obi",
+   "entities": [
+    "per_hamid_rahimi",
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0103",
+   "type": "member_of",
+   "s": "per_hamid_rahimi",
+   "o": "team_security",
+   "entities": [
+    "per_hamid_rahimi",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0104",
+   "type": "has_skill",
+   "s": "per_hamid_rahimi",
+   "o": "applied cryptography",
+   "entities": [
+    "per_hamid_rahimi"
+   ]
+  },
+  {
+   "id": "F0105",
+   "type": "has_skill",
+   "s": "per_hamid_rahimi",
+   "o": "churn analysis",
+   "entities": [
+    "per_hamid_rahimi"
+   ]
+  },
+  {
+   "id": "F0106",
+   "type": "reports_to",
+   "s": "per_imani_novak",
+   "o": "per_nadia_obi",
+   "entities": [
+    "per_imani_novak",
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0107",
+   "type": "member_of",
+   "s": "per_imani_novak",
+   "o": "team_security",
+   "entities": [
+    "per_imani_novak",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0108",
+   "type": "has_skill",
+   "s": "per_imani_novak",
+   "o": "applied cryptography",
+   "entities": [
+    "per_imani_novak"
+   ]
+  },
+  {
+   "id": "F0109",
+   "type": "has_skill",
+   "s": "per_imani_novak",
+   "o": "interaction design",
+   "entities": [
+    "per_imani_novak"
+   ]
+  },
+  {
+   "id": "F0110",
+   "type": "reports_to",
+   "s": "per_leilani_esposito",
+   "o": "per_nadia_obi",
+   "entities": [
+    "per_leilani_esposito",
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0111",
+   "type": "member_of",
+   "s": "per_leilani_esposito",
+   "o": "team_security",
+   "entities": [
+    "per_leilani_esposito",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0112",
+   "type": "has_skill",
+   "s": "per_leilani_esposito",
+   "o": "incident forensics",
+   "entities": [
+    "per_leilani_esposito"
+   ]
+  },
+  {
+   "id": "F0113",
+   "type": "has_skill",
+   "s": "per_leilani_esposito",
+   "o": "identity and access management",
+   "entities": [
+    "per_leilani_esposito"
+   ]
+  },
+  {
+   "id": "F0114",
+   "type": "reports_to",
+   "s": "per_oluwaseun_mehta",
+   "o": "per_nadia_obi",
+   "entities": [
+    "per_oluwaseun_mehta",
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0115",
+   "type": "member_of",
+   "s": "per_oluwaseun_mehta",
+   "o": "team_security",
+   "entities": [
+    "per_oluwaseun_mehta",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0116",
+   "type": "has_skill",
+   "s": "per_oluwaseun_mehta",
+   "o": "identity and access management",
+   "entities": [
+    "per_oluwaseun_mehta"
+   ]
+  },
+  {
+   "id": "F0117",
+   "type": "has_skill",
+   "s": "per_oluwaseun_mehta",
+   "o": "observability tooling",
+   "entities": [
+    "per_oluwaseun_mehta"
+   ]
+  },
+  {
+   "id": "F0118",
+   "type": "reports_to",
+   "s": "per_jaewon_laine",
+   "o": "per_anjali_bello",
+   "entities": [
+    "per_jaewon_laine",
+    "per_anjali_bello"
+   ]
+  },
+  {
+   "id": "F0119",
+   "type": "has_skill",
+   "s": "per_jaewon_laine",
+   "o": "roadmap planning",
+   "entities": [
+    "per_jaewon_laine"
+   ]
+  },
+  {
+   "id": "F0120",
+   "type": "has_skill",
+   "s": "per_jaewon_laine",
+   "o": "information architecture",
+   "entities": [
+    "per_jaewon_laine"
+   ]
+  },
+  {
+   "id": "F0121",
+   "type": "reports_to",
+   "s": "per_emeka_doyle",
+   "o": "per_jaewon_laine",
+   "entities": [
+    "per_emeka_doyle",
+    "per_jaewon_laine"
+   ]
+  },
+  {
+   "id": "F0122",
+   "type": "member_of",
+   "s": "per_emeka_doyle",
+   "o": "team_pm",
+   "entities": [
+    "per_emeka_doyle",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0123",
+   "type": "has_skill",
+   "s": "per_emeka_doyle",
+   "o": "roadmap planning",
+   "entities": [
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0124",
+   "type": "has_skill",
+   "s": "per_emeka_doyle",
+   "o": "observability tooling",
+   "entities": [
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0125",
+   "type": "reports_to",
+   "s": "per_amara_mahlangu",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "per_amara_mahlangu",
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0126",
+   "type": "member_of",
+   "s": "per_amara_mahlangu",
+   "o": "team_pm",
+   "entities": [
+    "per_amara_mahlangu",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0127",
+   "type": "has_skill",
+   "s": "per_amara_mahlangu",
+   "o": "pricing strategy",
+   "entities": [
+    "per_amara_mahlangu"
+   ]
+  },
+  {
+   "id": "F0128",
+   "type": "has_skill",
+   "s": "per_amara_mahlangu",
+   "o": "Go performance tuning",
+   "entities": [
+    "per_amara_mahlangu"
+   ]
+  },
+  {
+   "id": "F0129",
+   "type": "reports_to",
+   "s": "per_kofi_mensah",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "per_kofi_mensah",
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0130",
+   "type": "member_of",
+   "s": "per_kofi_mensah",
+   "o": "team_pm",
+   "entities": [
+    "per_kofi_mensah",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0131",
+   "type": "has_skill",
+   "s": "per_kofi_mensah",
+   "o": "requirements writing",
+   "entities": [
+    "per_kofi_mensah"
+   ]
+  },
+  {
+   "id": "F0132",
+   "type": "has_skill",
+   "s": "per_kofi_mensah",
+   "o": "user interviews",
+   "entities": [
+    "per_kofi_mensah"
+   ]
+  },
+  {
+   "id": "F0133",
+   "type": "reports_to",
+   "s": "per_priya_volkov",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "per_priya_volkov",
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0134",
+   "type": "member_of",
+   "s": "per_priya_volkov",
+   "o": "team_pm",
+   "entities": [
+    "per_priya_volkov",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0135",
+   "type": "has_skill",
+   "s": "per_priya_volkov",
+   "o": "A/B test design",
+   "entities": [
+    "per_priya_volkov"
+   ]
+  },
+  {
+   "id": "F0136",
+   "type": "has_skill",
+   "s": "per_priya_volkov",
+   "o": "market sizing",
+   "entities": [
+    "per_priya_volkov"
+   ]
+  },
+  {
+   "id": "F0137",
+   "type": "reports_to",
+   "s": "per_kwame_ndlovu",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "per_kwame_ndlovu",
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0138",
+   "type": "member_of",
+   "s": "per_kwame_ndlovu",
+   "o": "team_pm",
+   "entities": [
+    "per_kwame_ndlovu",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0139",
+   "type": "has_skill",
+   "s": "per_kwame_ndlovu",
+   "o": "A/B test design",
+   "entities": [
+    "per_kwame_ndlovu"
+   ]
+  },
+  {
+   "id": "F0140",
+   "type": "has_skill",
+   "s": "per_kwame_ndlovu",
+   "o": "requirements writing",
+   "entities": [
+    "per_kwame_ndlovu"
+   ]
+  },
+  {
+   "id": "F0141",
+   "type": "reports_to",
+   "s": "per_kai_duarte",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "per_kai_duarte",
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0142",
+   "type": "member_of",
+   "s": "per_kai_duarte",
+   "o": "team_pm",
+   "entities": [
+    "per_kai_duarte",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0143",
+   "type": "has_skill",
+   "s": "per_kai_duarte",
+   "o": "A/B test design",
+   "entities": [
+    "per_kai_duarte"
+   ]
+  },
+  {
+   "id": "F0144",
+   "type": "has_skill",
+   "s": "per_kai_duarte",
+   "o": "support tooling",
+   "entities": [
+    "per_kai_duarte"
+   ]
+  },
+  {
+   "id": "F0145",
+   "type": "reports_to",
+   "s": "per_henrik_kapoor",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "per_henrik_kapoor",
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0146",
+   "type": "member_of",
+   "s": "per_henrik_kapoor",
+   "o": "team_pm",
+   "entities": [
+    "per_henrik_kapoor",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0147",
+   "type": "has_skill",
+   "s": "per_henrik_kapoor",
+   "o": "roadmap planning",
+   "entities": [
+    "per_henrik_kapoor"
+   ]
+  },
+  {
+   "id": "F0148",
+   "type": "has_skill",
+   "s": "per_henrik_kapoor",
+   "o": "user interviews",
+   "entities": [
+    "per_henrik_kapoor"
+   ]
+  },
+  {
+   "id": "F0149",
+   "type": "reports_to",
+   "s": "per_zainab_popescu",
+   "o": "per_jaewon_laine",
+   "entities": [
+    "per_zainab_popescu",
+    "per_jaewon_laine"
+   ]
+  },
+  {
+   "id": "F0150",
+   "type": "member_of",
+   "s": "per_zainab_popescu",
+   "o": "team_design",
+   "entities": [
+    "per_zainab_popescu",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0151",
+   "type": "has_skill",
+   "s": "per_zainab_popescu",
+   "o": "survey design",
+   "entities": [
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0152",
+   "type": "has_skill",
+   "s": "per_zainab_popescu",
+   "o": "Figma prototyping",
+   "entities": [
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0153",
+   "type": "reports_to",
+   "s": "per_wilhelmina_zhang",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "per_wilhelmina_zhang",
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0154",
+   "type": "member_of",
+   "s": "per_wilhelmina_zhang",
+   "o": "team_design",
+   "entities": [
+    "per_wilhelmina_zhang",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0155",
+   "type": "has_skill",
+   "s": "per_wilhelmina_zhang",
+   "o": "usability testing",
+   "entities": [
+    "per_wilhelmina_zhang"
+   ]
+  },
+  {
+   "id": "F0156",
+   "type": "has_skill",
+   "s": "per_wilhelmina_zhang",
+   "o": "Figma prototyping",
+   "entities": [
+    "per_wilhelmina_zhang"
+   ]
+  },
+  {
+   "id": "F0157",
+   "type": "reports_to",
+   "s": "per_dmitri_pillai",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "per_dmitri_pillai",
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0158",
+   "type": "member_of",
+   "s": "per_dmitri_pillai",
+   "o": "team_design",
+   "entities": [
+    "per_dmitri_pillai",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0159",
+   "type": "has_skill",
+   "s": "per_dmitri_pillai",
+   "o": "design systems",
+   "entities": [
+    "per_dmitri_pillai"
+   ]
+  },
+  {
+   "id": "F0160",
+   "type": "has_skill",
+   "s": "per_dmitri_pillai",
+   "o": "Kubernetes",
+   "entities": [
+    "per_dmitri_pillai"
+   ]
+  },
+  {
+   "id": "F0161",
+   "type": "reports_to",
+   "s": "per_yuki_raman",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "per_yuki_raman",
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0162",
+   "type": "member_of",
+   "s": "per_yuki_raman",
+   "o": "team_design",
+   "entities": [
+    "per_yuki_raman",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0163",
+   "type": "has_skill",
+   "s": "per_yuki_raman",
+   "o": "usability testing",
+   "entities": [
+    "per_yuki_raman"
+   ]
+  },
+  {
+   "id": "F0164",
+   "type": "has_skill",
+   "s": "per_yuki_raman",
+   "o": "dbt modeling",
+   "entities": [
+    "per_yuki_raman"
+   ]
+  },
+  {
+   "id": "F0165",
+   "type": "reports_to",
+   "s": "per_rafael_lindqvist",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "per_rafael_lindqvist",
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0166",
+   "type": "member_of",
+   "s": "per_rafael_lindqvist",
+   "o": "team_design",
+   "entities": [
+    "per_rafael_lindqvist",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0167",
+   "type": "has_skill",
+   "s": "per_rafael_lindqvist",
+   "o": "information architecture",
+   "entities": [
+    "per_rafael_lindqvist"
+   ]
+  },
+  {
+   "id": "F0168",
+   "type": "has_skill",
+   "s": "per_rafael_lindqvist",
+   "o": "interaction design",
+   "entities": [
+    "per_rafael_lindqvist"
+   ]
+  },
+  {
+   "id": "F0169",
+   "type": "reports_to",
+   "s": "per_joaquin_benali",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "per_joaquin_benali",
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0170",
+   "type": "member_of",
+   "s": "per_joaquin_benali",
+   "o": "team_design",
+   "entities": [
+    "per_joaquin_benali",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0171",
+   "type": "has_skill",
+   "s": "per_joaquin_benali",
+   "o": "interaction design",
+   "entities": [
+    "per_joaquin_benali"
+   ]
+  },
+  {
+   "id": "F0172",
+   "type": "has_skill",
+   "s": "per_joaquin_benali",
+   "o": "usability testing",
+   "entities": [
+    "per_joaquin_benali"
+   ]
+  },
+  {
+   "id": "F0173",
+   "type": "reports_to",
+   "s": "per_lucia_nowak",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "per_lucia_nowak",
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0174",
+   "type": "member_of",
+   "s": "per_lucia_nowak",
+   "o": "team_design",
+   "entities": [
+    "per_lucia_nowak",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0175",
+   "type": "has_skill",
+   "s": "per_lucia_nowak",
+   "o": "interaction design",
+   "entities": [
+    "per_lucia_nowak"
+   ]
+  },
+  {
+   "id": "F0176",
+   "type": "has_skill",
+   "s": "per_lucia_nowak",
+   "o": "Figma prototyping",
+   "entities": [
+    "per_lucia_nowak"
+   ]
+  },
+  {
+   "id": "F0177",
+   "type": "reports_to",
+   "s": "per_soren_kahale",
+   "o": "per_anjali_bello",
+   "entities": [
+    "per_soren_kahale",
+    "per_anjali_bello"
+   ]
+  },
+  {
+   "id": "F0178",
+   "type": "has_skill",
+   "s": "per_soren_kahale",
+   "o": "procurement",
+   "entities": [
+    "per_soren_kahale"
+   ]
+  },
+  {
+   "id": "F0179",
+   "type": "has_skill",
+   "s": "per_soren_kahale",
+   "o": "escalation handling",
+   "entities": [
+    "per_soren_kahale"
+   ]
+  },
+  {
+   "id": "F0180",
+   "type": "reports_to",
+   "s": "per_keiko_gallagher",
+   "o": "per_soren_kahale",
+   "entities": [
+    "per_keiko_gallagher",
+    "per_soren_kahale"
+   ]
+  },
+  {
+   "id": "F0181",
+   "type": "member_of",
+   "s": "per_keiko_gallagher",
+   "o": "team_cs",
+   "entities": [
+    "per_keiko_gallagher",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0182",
+   "type": "has_skill",
+   "s": "per_keiko_gallagher",
+   "o": "support tooling",
+   "entities": [
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0183",
+   "type": "has_skill",
+   "s": "per_keiko_gallagher",
+   "o": "Terraform",
+   "entities": [
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0184",
+   "type": "reports_to",
+   "s": "per_lorenzo_okafor",
+   "o": "per_keiko_gallagher",
+   "entities": [
+    "per_lorenzo_okafor",
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0185",
+   "type": "member_of",
+   "s": "per_lorenzo_okafor",
+   "o": "team_cs",
+   "entities": [
+    "per_lorenzo_okafor",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0186",
+   "type": "has_skill",
+   "s": "per_lorenzo_okafor",
+   "o": "customer onboarding",
+   "entities": [
+    "per_lorenzo_okafor"
+   ]
+  },
+  {
+   "id": "F0187",
+   "type": "has_skill",
+   "s": "per_lorenzo_okafor",
+   "o": "market sizing",
+   "entities": [
+    "per_lorenzo_okafor"
+   ]
+  },
+  {
+   "id": "F0188",
+   "type": "reports_to",
+   "s": "per_siobhan_byrne",
+   "o": "per_keiko_gallagher",
+   "entities": [
+    "per_siobhan_byrne",
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0189",
+   "type": "member_of",
+   "s": "per_siobhan_byrne",
+   "o": "team_cs",
+   "entities": [
+    "per_siobhan_byrne",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0190",
+   "type": "has_skill",
+   "s": "per_siobhan_byrne",
+   "o": "support tooling",
+   "entities": [
+    "per_siobhan_byrne"
+   ]
+  },
+  {
+   "id": "F0191",
+   "type": "has_skill",
+   "s": "per_siobhan_byrne",
+   "o": "technical account management",
+   "entities": [
+    "per_siobhan_byrne"
+   ]
+  },
+  {
+   "id": "F0192",
+   "type": "reports_to",
+   "s": "per_ximena_vogel",
+   "o": "per_keiko_gallagher",
+   "entities": [
+    "per_ximena_vogel",
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0193",
+   "type": "member_of",
+   "s": "per_ximena_vogel",
+   "o": "team_cs",
+   "entities": [
+    "per_ximena_vogel",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0194",
+   "type": "has_skill",
+   "s": "per_ximena_vogel",
+   "o": "churn analysis",
+   "entities": [
+    "per_ximena_vogel"
+   ]
+  },
+  {
+   "id": "F0195",
+   "type": "has_skill",
+   "s": "per_ximena_vogel",
+   "o": "support tooling",
+   "entities": [
+    "per_ximena_vogel"
+   ]
+  },
+  {
+   "id": "F0196",
+   "type": "reports_to",
+   "s": "per_haruto_park",
+   "o": "per_keiko_gallagher",
+   "entities": [
+    "per_haruto_park",
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0197",
+   "type": "member_of",
+   "s": "per_haruto_park",
+   "o": "team_cs",
+   "entities": [
+    "per_haruto_park",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0198",
+   "type": "has_skill",
+   "s": "per_haruto_park",
+   "o": "customer onboarding",
+   "entities": [
+    "per_haruto_park"
+   ]
+  },
+  {
+   "id": "F0199",
+   "type": "has_skill",
+   "s": "per_haruto_park",
+   "o": "roadmap planning",
+   "entities": [
+    "per_haruto_park"
+   ]
+  },
+  {
+   "id": "F0200",
+   "type": "reports_to",
+   "s": "per_tomasz_karimi",
+   "o": "per_keiko_gallagher",
+   "entities": [
+    "per_tomasz_karimi",
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0201",
+   "type": "member_of",
+   "s": "per_tomasz_karimi",
+   "o": "team_cs",
+   "entities": [
+    "per_tomasz_karimi",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0202",
+   "type": "has_skill",
+   "s": "per_tomasz_karimi",
+   "o": "support tooling",
+   "entities": [
+    "per_tomasz_karimi"
+   ]
+  },
+  {
+   "id": "F0203",
+   "type": "has_skill",
+   "s": "per_tomasz_karimi",
+   "o": "mobile accessibility",
+   "entities": [
+    "per_tomasz_karimi"
+   ]
+  },
+  {
+   "id": "F0204",
+   "type": "reports_to",
+   "s": "per_paulo_asante",
+   "o": "per_keiko_gallagher",
+   "entities": [
+    "per_paulo_asante",
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0205",
+   "type": "member_of",
+   "s": "per_paulo_asante",
+   "o": "team_cs",
+   "entities": [
+    "per_paulo_asante",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0206",
+   "type": "has_skill",
+   "s": "per_paulo_asante",
+   "o": "technical account management",
+   "entities": [
+    "per_paulo_asante"
+   ]
+  },
+  {
+   "id": "F0207",
+   "type": "has_skill",
+   "s": "per_paulo_asante",
+   "o": "customer onboarding",
+   "entities": [
+    "per_paulo_asante"
+   ]
+  },
+  {
+   "id": "F0208",
+   "type": "reports_to",
+   "s": "per_nikhil_oduya",
+   "o": "per_soren_kahale",
+   "entities": [
+    "per_nikhil_oduya",
+    "per_soren_kahale"
+   ]
+  },
+  {
+   "id": "F0209",
+   "type": "member_of",
+   "s": "per_nikhil_oduya",
+   "o": "team_bizops",
+   "entities": [
+    "per_nikhil_oduya",
+    "team_bizops"
+   ]
+  },
+  {
+   "id": "F0210",
+   "type": "has_skill",
+   "s": "per_nikhil_oduya",
+   "o": "vendor contracts",
+   "entities": [
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0211",
+   "type": "has_skill",
+   "s": "per_nikhil_oduya",
+   "o": "SwiftUI",
+   "entities": [
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0212",
+   "type": "reports_to",
+   "s": "per_ayesha_oyelaran",
+   "o": "per_nikhil_oduya",
+   "entities": [
+    "per_ayesha_oyelaran",
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0213",
+   "type": "member_of",
+   "s": "per_ayesha_oyelaran",
+   "o": "team_bizops",
+   "entities": [
+    "per_ayesha_oyelaran",
+    "team_bizops"
+   ]
+  },
+  {
+   "id": "F0214",
+   "type": "has_skill",
+   "s": "per_ayesha_oyelaran",
+   "o": "financial modeling",
+   "entities": [
+    "per_ayesha_oyelaran"
+   ]
+  },
+  {
+   "id": "F0215",
+   "type": "has_skill",
+   "s": "per_ayesha_oyelaran",
+   "o": "vendor contracts",
+   "entities": [
+    "per_ayesha_oyelaran"
+   ]
+  },
+  {
+   "id": "F0216",
+   "type": "reports_to",
+   "s": "per_mikael_sato",
+   "o": "per_nikhil_oduya",
+   "entities": [
+    "per_mikael_sato",
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0217",
+   "type": "member_of",
+   "s": "per_mikael_sato",
+   "o": "team_bizops",
+   "entities": [
+    "per_mikael_sato",
+    "team_bizops"
+   ]
+  },
+  {
+   "id": "F0218",
+   "type": "has_skill",
+   "s": "per_mikael_sato",
+   "o": "SQL reporting",
+   "entities": [
+    "per_mikael_sato"
+   ]
+  },
+  {
+   "id": "F0219",
+   "type": "has_skill",
+   "s": "per_mikael_sato",
+   "o": "survey design",
+   "entities": [
+    "per_mikael_sato"
+   ]
+  },
+  {
+   "id": "F0220",
+   "type": "reports_to",
+   "s": "per_annika_moretti",
+   "o": "per_nikhil_oduya",
+   "entities": [
+    "per_annika_moretti",
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0221",
+   "type": "member_of",
+   "s": "per_annika_moretti",
+   "o": "team_bizops",
+   "entities": [
+    "per_annika_moretti",
+    "team_bizops"
+   ]
+  },
+  {
+   "id": "F0222",
+   "type": "has_skill",
+   "s": "per_annika_moretti",
+   "o": "vendor contracts",
+   "entities": [
+    "per_annika_moretti"
+   ]
+  },
+  {
+   "id": "F0223",
+   "type": "has_skill",
+   "s": "per_annika_moretti",
+   "o": "procurement",
+   "entities": [
+    "per_annika_moretti"
+   ]
+  },
+  {
+   "id": "F0224",
+   "type": "reports_to",
+   "s": "per_sunita_fuentes",
+   "o": "per_nikhil_oduya",
+   "entities": [
+    "per_sunita_fuentes",
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0225",
+   "type": "member_of",
+   "s": "per_sunita_fuentes",
+   "o": "team_bizops",
+   "entities": [
+    "per_sunita_fuentes",
+    "team_bizops"
+   ]
+  },
+  {
+   "id": "F0226",
+   "type": "has_skill",
+   "s": "per_sunita_fuentes",
+   "o": "SQL reporting",
+   "entities": [
+    "per_sunita_fuentes"
+   ]
+  },
+  {
+   "id": "F0227",
+   "type": "has_skill",
+   "s": "per_sunita_fuentes",
+   "o": "OKR tracking",
+   "entities": [
+    "per_sunita_fuentes"
+   ]
+  },
+  {
+   "id": "F0228",
+   "type": "reports_to",
+   "s": "per_chiara_ortega",
+   "o": "per_nikhil_oduya",
+   "entities": [
+    "per_chiara_ortega",
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0229",
+   "type": "member_of",
+   "s": "per_chiara_ortega",
+   "o": "team_bizops",
+   "entities": [
+    "per_chiara_ortega",
+    "team_bizops"
+   ]
+  },
+  {
+   "id": "F0230",
+   "type": "has_skill",
+   "s": "per_chiara_ortega",
+   "o": "OKR tracking",
+   "entities": [
+    "per_chiara_ortega"
+   ]
+  },
+  {
+   "id": "F0231",
+   "type": "has_skill",
+   "s": "per_chiara_ortega",
+   "o": "financial modeling",
+   "entities": [
+    "per_chiara_ortega"
+   ]
+  },
+  {
+   "id": "F0232",
+   "type": "reports_to",
+   "s": "per_ravi_amaral",
+   "o": "per_nikhil_oduya",
+   "entities": [
+    "per_ravi_amaral",
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0233",
+   "type": "member_of",
+   "s": "per_ravi_amaral",
+   "o": "team_bizops",
+   "entities": [
+    "per_ravi_amaral",
+    "team_bizops"
+   ]
+  },
+  {
+   "id": "F0234",
+   "type": "has_skill",
+   "s": "per_ravi_amaral",
+   "o": "OKR tracking",
+   "entities": [
+    "per_ravi_amaral"
+   ]
+  },
+  {
+   "id": "F0235",
+   "type": "has_skill",
+   "s": "per_ravi_amaral",
+   "o": "vendor contracts",
+   "entities": [
+    "per_ravi_amaral"
+   ]
+  },
+  {
+   "id": "F0236",
+   "type": "leads_team",
+   "s": "team_platform",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "team_platform",
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0237",
+   "type": "team_in_dept",
+   "s": "team_platform",
+   "o": "dept_engineering",
+   "entities": [
+    "team_platform",
+    "dept_engineering"
+   ]
+  },
+  {
+   "id": "F0238",
+   "type": "leads_team",
+   "s": "team_data",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "team_data",
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0239",
+   "type": "team_in_dept",
+   "s": "team_data",
+   "o": "dept_engineering",
+   "entities": [
+    "team_data",
+    "dept_engineering"
+   ]
+  },
+  {
+   "id": "F0240",
+   "type": "leads_team",
+   "s": "team_mobile",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "team_mobile",
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0241",
+   "type": "team_in_dept",
+   "s": "team_mobile",
+   "o": "dept_engineering",
+   "entities": [
+    "team_mobile",
+    "dept_engineering"
+   ]
+  },
+  {
+   "id": "F0242",
+   "type": "leads_team",
+   "s": "team_security",
+   "o": "per_nadia_obi",
+   "entities": [
+    "team_security",
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0243",
+   "type": "team_in_dept",
+   "s": "team_security",
+   "o": "dept_engineering",
+   "entities": [
+    "team_security",
+    "dept_engineering"
+   ]
+  },
+  {
+   "id": "F0244",
+   "type": "leads_team",
+   "s": "team_pm",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "team_pm",
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0245",
+   "type": "team_in_dept",
+   "s": "team_pm",
+   "o": "dept_product",
+   "entities": [
+    "team_pm",
+    "dept_product"
+   ]
+  },
+  {
+   "id": "F0246",
+   "type": "leads_team",
+   "s": "team_design",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "team_design",
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0247",
+   "type": "team_in_dept",
+   "s": "team_design",
+   "o": "dept_product",
+   "entities": [
+    "team_design",
+    "dept_product"
+   ]
+  },
+  {
+   "id": "F0248",
+   "type": "leads_team",
+   "s": "team_cs",
+   "o": "per_keiko_gallagher",
+   "entities": [
+    "team_cs",
+    "per_keiko_gallagher"
+   ]
+  },
+  {
+   "id": "F0249",
+   "type": "team_in_dept",
+   "s": "team_cs",
+   "o": "dept_operations",
+   "entities": [
+    "team_cs",
+    "dept_operations"
+   ]
+  },
+  {
+   "id": "F0250",
+   "type": "leads_team",
+   "s": "team_bizops",
+   "o": "per_nikhil_oduya",
+   "entities": [
+    "team_bizops",
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0251",
+   "type": "team_in_dept",
+   "s": "team_bizops",
+   "o": "dept_operations",
+   "entities": [
+    "team_bizops",
+    "dept_operations"
+   ]
+  },
+  {
+   "id": "F0252",
+   "type": "heads_dept",
+   "s": "dept_engineering",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "dept_engineering",
+    "per_valentina_bhatt"
+   ]
+  },
+  {
+   "id": "F0253",
+   "type": "heads_dept",
+   "s": "dept_product",
+   "o": "per_jaewon_laine",
+   "entities": [
+    "dept_product",
+    "per_jaewon_laine"
+   ]
+  },
+  {
+   "id": "F0254",
+   "type": "heads_dept",
+   "s": "dept_operations",
+   "o": "per_soren_kahale",
+   "entities": [
+    "dept_operations",
+    "per_soren_kahale"
+   ]
+  },
+  {
+   "id": "F0255",
+   "type": "owns_project",
+   "s": "proj_atlas",
+   "o": "team_platform",
+   "entities": [
+    "proj_atlas",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0256",
+   "type": "leads_project",
+   "s": "proj_atlas",
+   "o": "per_marisol_romero",
+   "entities": [
+    "proj_atlas",
+    "per_marisol_romero"
+   ]
+  },
+  {
+   "id": "F0257",
+   "type": "project_member",
+   "s": "proj_atlas",
+   "o": "per_hyejin_watanabe",
+   "entities": [
+    "proj_atlas",
+    "per_hyejin_watanabe"
+   ]
+  },
+  {
+   "id": "F0258",
+   "type": "project_member",
+   "s": "proj_atlas",
+   "o": "per_catalina_tanaka",
+   "entities": [
+    "proj_atlas",
+    "per_catalina_tanaka"
+   ]
+  },
+  {
+   "id": "F0259",
+   "type": "project_member",
+   "s": "proj_atlas",
+   "o": "per_priya_volkov",
+   "entities": [
+    "proj_atlas",
+    "per_priya_volkov"
+   ]
+  },
+  {
+   "id": "F0260",
+   "type": "owns_project",
+   "s": "proj_nimbus",
+   "o": "team_platform",
+   "entities": [
+    "proj_nimbus",
+    "team_platform"
+   ]
+  },
+  {
+   "id": "F0261",
+   "type": "leads_project",
+   "s": "proj_nimbus",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "proj_nimbus",
+    "per_arjun_yilmaz"
+   ]
+  },
+  {
+   "id": "F0262",
+   "type": "project_member",
+   "s": "proj_nimbus",
+   "o": "per_marisol_romero",
+   "entities": [
+    "proj_nimbus",
+    "per_marisol_romero"
+   ]
+  },
+  {
+   "id": "F0263",
+   "type": "project_member",
+   "s": "proj_nimbus",
+   "o": "per_catalina_tanaka",
+   "entities": [
+    "proj_nimbus",
+    "per_catalina_tanaka"
+   ]
+  },
+  {
+   "id": "F0264",
+   "type": "project_member",
+   "s": "proj_nimbus",
+   "o": "per_bogdan_petrova",
+   "entities": [
+    "proj_nimbus",
+    "per_bogdan_petrova"
+   ]
+  },
+  {
+   "id": "F0265",
+   "type": "project_member",
+   "s": "proj_nimbus",
+   "o": "per_ravi_amaral",
+   "entities": [
+    "proj_nimbus",
+    "per_ravi_amaral"
+   ]
+  },
+  {
+   "id": "F0266",
+   "type": "owns_project",
+   "s": "proj_heron",
+   "o": "team_data",
+   "entities": [
+    "proj_heron",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0267",
+   "type": "leads_project",
+   "s": "proj_heron",
+   "o": "per_meilin_ricci",
+   "entities": [
+    "proj_heron",
+    "per_meilin_ricci"
+   ]
+  },
+  {
+   "id": "F0268",
+   "type": "project_member",
+   "s": "proj_heron",
+   "o": "per_malik_chikwanha",
+   "entities": [
+    "proj_heron",
+    "per_malik_chikwanha"
+   ]
+  },
+  {
+   "id": "F0269",
+   "type": "project_member",
+   "s": "proj_heron",
+   "o": "per_tariq_mori",
+   "entities": [
+    "proj_heron",
+    "per_tariq_mori"
+   ]
+  },
+  {
+   "id": "F0270",
+   "type": "project_member",
+   "s": "proj_heron",
+   "o": "per_lucia_nowak",
+   "entities": [
+    "proj_heron",
+    "per_lucia_nowak"
+   ]
+  },
+  {
+   "id": "F0271",
+   "type": "project_member",
+   "s": "proj_heron",
+   "o": "per_leilani_esposito",
+   "entities": [
+    "proj_heron",
+    "per_leilani_esposito"
+   ]
+  },
+  {
+   "id": "F0272",
+   "type": "depends_on",
+   "s": "proj_heron",
+   "o": "proj_lumen",
+   "entities": [
+    "proj_heron",
+    "proj_lumen"
+   ]
+  },
+  {
+   "id": "F0273",
+   "type": "depends_on",
+   "s": "proj_heron",
+   "o": "proj_sable",
+   "entities": [
+    "proj_heron",
+    "proj_sable"
+   ]
+  },
+  {
+   "id": "F0274",
+   "type": "owns_project",
+   "s": "proj_tundra",
+   "o": "team_data",
+   "entities": [
+    "proj_tundra",
+    "team_data"
+   ]
+  },
+  {
+   "id": "F0275",
+   "type": "leads_project",
+   "s": "proj_tundra",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "proj_tundra",
+    "per_kenji_castillo"
+   ]
+  },
+  {
+   "id": "F0276",
+   "type": "project_member",
+   "s": "proj_tundra",
+   "o": "per_malik_chikwanha",
+   "entities": [
+    "proj_tundra",
+    "per_malik_chikwanha"
+   ]
+  },
+  {
+   "id": "F0277",
+   "type": "project_member",
+   "s": "proj_tundra",
+   "o": "per_meilin_ricci",
+   "entities": [
+    "proj_tundra",
+    "per_meilin_ricci"
+   ]
+  },
+  {
+   "id": "F0278",
+   "type": "project_member",
+   "s": "proj_tundra",
+   "o": "per_fatima_morales",
+   "entities": [
+    "proj_tundra",
+    "per_fatima_morales"
+   ]
+  },
+  {
+   "id": "F0279",
+   "type": "project_member",
+   "s": "proj_tundra",
+   "o": "per_hamid_rahimi",
+   "entities": [
+    "proj_tundra",
+    "per_hamid_rahimi"
+   ]
+  },
+  {
+   "id": "F0280",
+   "type": "depends_on",
+   "s": "proj_tundra",
+   "o": "proj_lumen",
+   "entities": [
+    "proj_tundra",
+    "proj_lumen"
+   ]
+  },
+  {
+   "id": "F0281",
+   "type": "owns_project",
+   "s": "proj_marlin",
+   "o": "team_mobile",
+   "entities": [
+    "proj_marlin",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0282",
+   "type": "leads_project",
+   "s": "proj_marlin",
+   "o": "per_roisin_brennan",
+   "entities": [
+    "proj_marlin",
+    "per_roisin_brennan"
+   ]
+  },
+  {
+   "id": "F0283",
+   "type": "project_member",
+   "s": "proj_marlin",
+   "o": "per_aleksander_siddiqui",
+   "entities": [
+    "proj_marlin",
+    "per_aleksander_siddiqui"
+   ]
+  },
+  {
+   "id": "F0284",
+   "type": "project_member",
+   "s": "proj_marlin",
+   "o": "per_tendai_iyer",
+   "entities": [
+    "proj_marlin",
+    "per_tendai_iyer"
+   ]
+  },
+  {
+   "id": "F0285",
+   "type": "project_member",
+   "s": "proj_marlin",
+   "o": "per_malik_chikwanha",
+   "entities": [
+    "proj_marlin",
+    "per_malik_chikwanha"
+   ]
+  },
+  {
+   "id": "F0286",
+   "type": "depends_on",
+   "s": "proj_marlin",
+   "o": "proj_nimbus",
+   "entities": [
+    "proj_marlin",
+    "proj_nimbus"
+   ]
+  },
+  {
+   "id": "F0287",
+   "type": "depends_on",
+   "s": "proj_marlin",
+   "o": "proj_tundra",
+   "entities": [
+    "proj_marlin",
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0288",
+   "type": "owns_project",
+   "s": "proj_zephyr",
+   "o": "team_mobile",
+   "entities": [
+    "proj_zephyr",
+    "team_mobile"
+   ]
+  },
+  {
+   "id": "F0289",
+   "type": "leads_project",
+   "s": "proj_zephyr",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "proj_zephyr",
+    "per_linnea_hussain"
+   ]
+  },
+  {
+   "id": "F0290",
+   "type": "project_member",
+   "s": "proj_zephyr",
+   "o": "per_tendai_iyer",
+   "entities": [
+    "proj_zephyr",
+    "per_tendai_iyer"
+   ]
+  },
+  {
+   "id": "F0291",
+   "type": "project_member",
+   "s": "proj_zephyr",
+   "o": "per_fatima_morales",
+   "entities": [
+    "proj_zephyr",
+    "per_fatima_morales"
+   ]
+  },
+  {
+   "id": "F0292",
+   "type": "project_member",
+   "s": "proj_zephyr",
+   "o": "per_yuki_raman",
+   "entities": [
+    "proj_zephyr",
+    "per_yuki_raman"
+   ]
+  },
+  {
+   "id": "F0293",
+   "type": "project_member",
+   "s": "proj_zephyr",
+   "o": "per_kofi_mensah",
+   "entities": [
+    "proj_zephyr",
+    "per_kofi_mensah"
+   ]
+  },
+  {
+   "id": "F0294",
+   "type": "depends_on",
+   "s": "proj_zephyr",
+   "o": "proj_lumen",
+   "entities": [
+    "proj_zephyr",
+    "proj_lumen"
+   ]
+  },
+  {
+   "id": "F0295",
+   "type": "owns_project",
+   "s": "proj_kestrel",
+   "o": "team_security",
+   "entities": [
+    "proj_kestrel",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0296",
+   "type": "leads_project",
+   "s": "proj_kestrel",
+   "o": "per_leilani_esposito",
+   "entities": [
+    "proj_kestrel",
+    "per_leilani_esposito"
+   ]
+  },
+  {
+   "id": "F0297",
+   "type": "project_member",
+   "s": "proj_kestrel",
+   "o": "per_babajide_bergstrom",
+   "entities": [
+    "proj_kestrel",
+    "per_babajide_bergstrom"
+   ]
+  },
+  {
+   "id": "F0298",
+   "type": "project_member",
+   "s": "proj_kestrel",
+   "o": "per_oluwaseun_mehta",
+   "entities": [
+    "proj_kestrel",
+    "per_oluwaseun_mehta"
+   ]
+  },
+  {
+   "id": "F0299",
+   "type": "project_member",
+   "s": "proj_kestrel",
+   "o": "per_elif_lund",
+   "entities": [
+    "proj_kestrel",
+    "per_elif_lund"
+   ]
+  },
+  {
+   "id": "F0300",
+   "type": "owns_project",
+   "s": "proj_sable",
+   "o": "team_security",
+   "entities": [
+    "proj_sable",
+    "team_security"
+   ]
+  },
+  {
+   "id": "F0301",
+   "type": "leads_project",
+   "s": "proj_sable",
+   "o": "per_oluwaseun_mehta",
+   "entities": [
+    "proj_sable",
+    "per_oluwaseun_mehta"
+   ]
+  },
+  {
+   "id": "F0302",
+   "type": "project_member",
+   "s": "proj_sable",
+   "o": "per_nadia_obi",
+   "entities": [
+    "proj_sable",
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0303",
+   "type": "project_member",
+   "s": "proj_sable",
+   "o": "per_saoirse_villanueva",
+   "entities": [
+    "proj_sable",
+    "per_saoirse_villanueva"
+   ]
+  },
+  {
+   "id": "F0304",
+   "type": "project_member",
+   "s": "proj_sable",
+   "o": "per_elif_lund",
+   "entities": [
+    "proj_sable",
+    "per_elif_lund"
+   ]
+  },
+  {
+   "id": "F0305",
+   "type": "depends_on",
+   "s": "proj_sable",
+   "o": "proj_pelican",
+   "entities": [
+    "proj_sable",
+    "proj_pelican"
+   ]
+  },
+  {
+   "id": "F0306",
+   "type": "owns_project",
+   "s": "proj_pelican",
+   "o": "team_pm",
+   "entities": [
+    "proj_pelican",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0307",
+   "type": "leads_project",
+   "s": "proj_pelican",
+   "o": "per_kwame_ndlovu",
+   "entities": [
+    "proj_pelican",
+    "per_kwame_ndlovu"
+   ]
+  },
+  {
+   "id": "F0308",
+   "type": "project_member",
+   "s": "proj_pelican",
+   "o": "per_amara_mahlangu",
+   "entities": [
+    "proj_pelican",
+    "per_amara_mahlangu"
+   ]
+  },
+  {
+   "id": "F0309",
+   "type": "project_member",
+   "s": "proj_pelican",
+   "o": "per_kofi_mensah",
+   "entities": [
+    "proj_pelican",
+    "per_kofi_mensah"
+   ]
+  },
+  {
+   "id": "F0310",
+   "type": "project_member",
+   "s": "proj_pelican",
+   "o": "per_siobhan_byrne",
+   "entities": [
+    "proj_pelican",
+    "per_siobhan_byrne"
+   ]
+  },
+  {
+   "id": "F0311",
+   "type": "project_member",
+   "s": "proj_pelican",
+   "o": "per_dmitri_pillai",
+   "entities": [
+    "proj_pelican",
+    "per_dmitri_pillai"
+   ]
+  },
+  {
+   "id": "F0312",
+   "type": "owns_project",
+   "s": "proj_lumen",
+   "o": "team_pm",
+   "entities": [
+    "proj_lumen",
+    "team_pm"
+   ]
+  },
+  {
+   "id": "F0313",
+   "type": "leads_project",
+   "s": "proj_lumen",
+   "o": "per_henrik_kapoor",
+   "entities": [
+    "proj_lumen",
+    "per_henrik_kapoor"
+   ]
+  },
+  {
+   "id": "F0314",
+   "type": "project_member",
+   "s": "proj_lumen",
+   "o": "per_kwame_ndlovu",
+   "entities": [
+    "proj_lumen",
+    "per_kwame_ndlovu"
+   ]
+  },
+  {
+   "id": "F0315",
+   "type": "project_member",
+   "s": "proj_lumen",
+   "o": "per_kofi_mensah",
+   "entities": [
+    "proj_lumen",
+    "per_kofi_mensah"
+   ]
+  },
+  {
+   "id": "F0316",
+   "type": "project_member",
+   "s": "proj_lumen",
+   "o": "per_saoirse_villanueva",
+   "entities": [
+    "proj_lumen",
+    "per_saoirse_villanueva"
+   ]
+  },
+  {
+   "id": "F0317",
+   "type": "depends_on",
+   "s": "proj_lumen",
+   "o": "proj_quartz",
+   "entities": [
+    "proj_lumen",
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "F0318",
+   "type": "owns_project",
+   "s": "proj_orchid",
+   "o": "team_design",
+   "entities": [
+    "proj_orchid",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0319",
+   "type": "leads_project",
+   "s": "proj_orchid",
+   "o": "per_wilhelmina_zhang",
+   "entities": [
+    "proj_orchid",
+    "per_wilhelmina_zhang"
+   ]
+  },
+  {
+   "id": "F0320",
+   "type": "project_member",
+   "s": "proj_orchid",
+   "o": "per_joaquin_benali",
+   "entities": [
+    "proj_orchid",
+    "per_joaquin_benali"
+   ]
+  },
+  {
+   "id": "F0321",
+   "type": "project_member",
+   "s": "proj_orchid",
+   "o": "per_yuki_raman",
+   "entities": [
+    "proj_orchid",
+    "per_yuki_raman"
+   ]
+  },
+  {
+   "id": "F0322",
+   "type": "project_member",
+   "s": "proj_orchid",
+   "o": "per_kai_duarte",
+   "entities": [
+    "proj_orchid",
+    "per_kai_duarte"
+   ]
+  },
+  {
+   "id": "F0323",
+   "type": "project_member",
+   "s": "proj_orchid",
+   "o": "per_oluwaseun_mehta",
+   "entities": [
+    "proj_orchid",
+    "per_oluwaseun_mehta"
+   ]
+  },
+  {
+   "id": "F0324",
+   "type": "depends_on",
+   "s": "proj_orchid",
+   "o": "proj_vireo",
+   "entities": [
+    "proj_orchid",
+    "proj_vireo"
+   ]
+  },
+  {
+   "id": "F0325",
+   "type": "owns_project",
+   "s": "proj_juniper",
+   "o": "team_design",
+   "entities": [
+    "proj_juniper",
+    "team_design"
+   ]
+  },
+  {
+   "id": "F0326",
+   "type": "leads_project",
+   "s": "proj_juniper",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "proj_juniper",
+    "per_zainab_popescu"
+   ]
+  },
+  {
+   "id": "F0327",
+   "type": "project_member",
+   "s": "proj_juniper",
+   "o": "per_wilhelmina_zhang",
+   "entities": [
+    "proj_juniper",
+    "per_wilhelmina_zhang"
+   ]
+  },
+  {
+   "id": "F0328",
+   "type": "project_member",
+   "s": "proj_juniper",
+   "o": "per_lucia_nowak",
+   "entities": [
+    "proj_juniper",
+    "per_lucia_nowak"
+   ]
+  },
+  {
+   "id": "F0329",
+   "type": "project_member",
+   "s": "proj_juniper",
+   "o": "per_roisin_brennan",
+   "entities": [
+    "proj_juniper",
+    "per_roisin_brennan"
+   ]
+  },
+  {
+   "id": "F0330",
+   "type": "project_member",
+   "s": "proj_juniper",
+   "o": "per_ingrid_kowalski",
+   "entities": [
+    "proj_juniper",
+    "per_ingrid_kowalski"
+   ]
+  },
+  {
+   "id": "F0331",
+   "type": "depends_on",
+   "s": "proj_juniper",
+   "o": "proj_quartz",
+   "entities": [
+    "proj_juniper",
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "F0332",
+   "type": "owns_project",
+   "s": "proj_quartz",
+   "o": "team_cs",
+   "entities": [
+    "proj_quartz",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0333",
+   "type": "leads_project",
+   "s": "proj_quartz",
+   "o": "per_siobhan_byrne",
+   "entities": [
+    "proj_quartz",
+    "per_siobhan_byrne"
+   ]
+  },
+  {
+   "id": "F0334",
+   "type": "project_member",
+   "s": "proj_quartz",
+   "o": "per_lorenzo_okafor",
+   "entities": [
+    "proj_quartz",
+    "per_lorenzo_okafor"
+   ]
+  },
+  {
+   "id": "F0335",
+   "type": "project_member",
+   "s": "proj_quartz",
+   "o": "per_paulo_asante",
+   "entities": [
+    "proj_quartz",
+    "per_paulo_asante"
+   ]
+  },
+  {
+   "id": "F0336",
+   "type": "project_member",
+   "s": "proj_quartz",
+   "o": "per_kwame_ndlovu",
+   "entities": [
+    "proj_quartz",
+    "per_kwame_ndlovu"
+   ]
+  },
+  {
+   "id": "F0337",
+   "type": "owns_project",
+   "s": "proj_vireo",
+   "o": "team_cs",
+   "entities": [
+    "proj_vireo",
+    "team_cs"
+   ]
+  },
+  {
+   "id": "F0338",
+   "type": "leads_project",
+   "s": "proj_vireo",
+   "o": "per_paulo_asante",
+   "entities": [
+    "proj_vireo",
+    "per_paulo_asante"
+   ]
+  },
+  {
+   "id": "F0339",
+   "type": "project_member",
+   "s": "proj_vireo",
+   "o": "per_tomasz_karimi",
+   "entities": [
+    "proj_vireo",
+    "per_tomasz_karimi"
+   ]
+  },
+  {
+   "id": "F0340",
+   "type": "project_member",
+   "s": "proj_vireo",
+   "o": "per_lorenzo_okafor",
+   "entities": [
+    "proj_vireo",
+    "per_lorenzo_okafor"
+   ]
+  },
+  {
+   "id": "F0341",
+   "type": "project_member",
+   "s": "proj_vireo",
+   "o": "per_farah_eze",
+   "entities": [
+    "proj_vireo",
+    "per_farah_eze"
+   ]
+  },
+  {
+   "id": "F0342",
+   "type": "project_member",
+   "s": "proj_vireo",
+   "o": "per_yuki_raman",
+   "entities": [
+    "proj_vireo",
+    "per_yuki_raman"
+   ]
+  },
+  {
+   "id": "F0343",
+   "type": "depends_on",
+   "s": "proj_vireo",
+   "o": "proj_nimbus",
+   "entities": [
+    "proj_vireo",
+    "proj_nimbus"
+   ]
+  },
+  {
+   "id": "F0344",
+   "type": "owns_project",
+   "s": "proj_willow",
+   "o": "team_bizops",
+   "entities": [
+    "proj_willow",
+    "team_bizops"
+   ]
+  },
+  {
+   "id": "F0345",
+   "type": "leads_project",
+   "s": "proj_willow",
+   "o": "per_annika_moretti",
+   "entities": [
+    "proj_willow",
+    "per_annika_moretti"
+   ]
+  },
+  {
+   "id": "F0346",
+   "type": "project_member",
+   "s": "proj_willow",
+   "o": "per_nikhil_oduya",
+   "entities": [
+    "proj_willow",
+    "per_nikhil_oduya"
+   ]
+  },
+  {
+   "id": "F0347",
+   "type": "project_member",
+   "s": "proj_willow",
+   "o": "per_sunita_fuentes",
+   "entities": [
+    "proj_willow",
+    "per_sunita_fuentes"
+   ]
+  },
+  {
+   "id": "F0348",
+   "type": "project_member",
+   "s": "proj_willow",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "proj_willow",
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0349",
+   "type": "decision_what",
+   "s": "dec_01",
+   "o": "proj_tundra",
+   "entities": [
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0350",
+   "type": "decision_by",
+   "s": "dec_01",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_valentina_bhatt",
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0351",
+   "type": "decision_meeting",
+   "s": "dec_01",
+   "o": "mtg_01",
+   "entities": [
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0352",
+   "type": "decision_what",
+   "s": "dec_02",
+   "o": "proj_heron",
+   "entities": [
+    "proj_heron"
+   ]
+  },
+  {
+   "id": "F0353",
+   "type": "decision_by",
+   "s": "dec_02",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "per_kenji_castillo",
+    "proj_heron"
+   ]
+  },
+  {
+   "id": "F0354",
+   "type": "decision_meeting",
+   "s": "dec_02",
+   "o": "mtg_02",
+   "entities": [
+    "proj_heron"
+   ]
+  },
+  {
+   "id": "F0355",
+   "type": "decision_what",
+   "s": "dec_03",
+   "o": "proj_marlin",
+   "entities": [
+    "proj_marlin"
+   ]
+  },
+  {
+   "id": "F0356",
+   "type": "decision_by",
+   "s": "dec_03",
+   "o": "per_linnea_hussain",
+   "entities": [
+    "per_linnea_hussain",
+    "proj_marlin"
+   ]
+  },
+  {
+   "id": "F0357",
+   "type": "decision_meeting",
+   "s": "dec_03",
+   "o": "mtg_02",
+   "entities": [
+    "proj_marlin"
+   ]
+  },
+  {
+   "id": "F0358",
+   "type": "decision_what",
+   "s": "dec_04",
+   "o": "proj_juniper",
+   "entities": [
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0359",
+   "type": "decision_by",
+   "s": "dec_04",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "per_zainab_popescu",
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0360",
+   "type": "decision_meeting",
+   "s": "dec_04",
+   "o": "mtg_03",
+   "entities": [
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0361",
+   "type": "decision_what",
+   "s": "dec_05",
+   "o": "proj_orchid",
+   "entities": [
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0362",
+   "type": "decision_by",
+   "s": "dec_05",
+   "o": "per_jaewon_laine",
+   "entities": [
+    "per_jaewon_laine",
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0363",
+   "type": "decision_meeting",
+   "s": "dec_05",
+   "o": "mtg_04",
+   "entities": [
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0364",
+   "type": "decision_what",
+   "s": "dec_06",
+   "o": "proj_nimbus",
+   "entities": [
+    "proj_nimbus"
+   ]
+  },
+  {
+   "id": "F0365",
+   "type": "decision_by",
+   "s": "dec_06",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_valentina_bhatt",
+    "proj_nimbus"
+   ]
+  },
+  {
+   "id": "F0366",
+   "type": "decision_meeting",
+   "s": "dec_06",
+   "o": "mtg_05",
+   "entities": [
+    "proj_nimbus"
+   ]
+  },
+  {
+   "id": "F0367",
+   "type": "decision_what",
+   "s": "dec_07",
+   "o": "proj_orchid",
+   "entities": [
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0368",
+   "type": "decision_by",
+   "s": "dec_07",
+   "o": "per_jaewon_laine",
+   "entities": [
+    "per_jaewon_laine",
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0369",
+   "type": "decision_meeting",
+   "s": "dec_07",
+   "o": "mtg_05",
+   "entities": [
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0370",
+   "type": "decision_what",
+   "s": "dec_08",
+   "o": "proj_marlin",
+   "entities": [
+    "proj_marlin"
+   ]
+  },
+  {
+   "id": "F0371",
+   "type": "decision_by",
+   "s": "dec_08",
+   "o": "per_roisin_brennan",
+   "entities": [
+    "per_roisin_brennan",
+    "proj_marlin"
+   ]
+  },
+  {
+   "id": "F0372",
+   "type": "decision_meeting",
+   "s": "dec_08",
+   "o": "mtg_06",
+   "entities": [
+    "proj_marlin"
+   ]
+  },
+  {
+   "id": "F0373",
+   "type": "decision_what",
+   "s": "dec_09",
+   "o": "proj_willow",
+   "entities": [
+    "proj_willow"
+   ]
+  },
+  {
+   "id": "F0374",
+   "type": "decision_by",
+   "s": "dec_09",
+   "o": "per_annika_moretti",
+   "entities": [
+    "per_annika_moretti",
+    "proj_willow"
+   ]
+  },
+  {
+   "id": "F0375",
+   "type": "decision_meeting",
+   "s": "dec_09",
+   "o": "mtg_06",
+   "entities": [
+    "proj_willow"
+   ]
+  },
+  {
+   "id": "F0376",
+   "type": "decision_what",
+   "s": "dec_10",
+   "o": "proj_willow",
+   "entities": [
+    "proj_willow"
+   ]
+  },
+  {
+   "id": "F0377",
+   "type": "decision_by",
+   "s": "dec_10",
+   "o": "per_soren_kahale",
+   "entities": [
+    "per_soren_kahale",
+    "proj_willow"
+   ]
+  },
+  {
+   "id": "F0378",
+   "type": "decision_meeting",
+   "s": "dec_10",
+   "o": "mtg_07",
+   "entities": [
+    "proj_willow"
+   ]
+  },
+  {
+   "id": "F0379",
+   "type": "decision_what",
+   "s": "dec_11",
+   "o": "proj_atlas",
+   "entities": [
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0380",
+   "type": "decision_by",
+   "s": "dec_11",
+   "o": "per_marisol_romero",
+   "entities": [
+    "per_marisol_romero",
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0381",
+   "type": "decision_meeting",
+   "s": "dec_11",
+   "o": "mtg_08",
+   "entities": [
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0382",
+   "type": "decision_what",
+   "s": "dec_12",
+   "o": "proj_tundra",
+   "entities": [
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0383",
+   "type": "decision_by",
+   "s": "dec_12",
+   "o": "per_kenji_castillo",
+   "entities": [
+    "per_kenji_castillo",
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0384",
+   "type": "decision_meeting",
+   "s": "dec_12",
+   "o": "mtg_08",
+   "entities": [
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0385",
+   "type": "decision_what",
+   "s": "dec_13",
+   "o": "proj_juniper",
+   "entities": [
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0386",
+   "type": "decision_by",
+   "s": "dec_13",
+   "o": "per_jaewon_laine",
+   "entities": [
+    "per_jaewon_laine",
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0387",
+   "type": "decision_meeting",
+   "s": "dec_13",
+   "o": "mtg_08",
+   "entities": [
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0388",
+   "type": "decision_what",
+   "s": "dec_14",
+   "o": "proj_quartz",
+   "entities": [
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "F0389",
+   "type": "decision_by",
+   "s": "dec_14",
+   "o": "per_siobhan_byrne",
+   "entities": [
+    "per_siobhan_byrne",
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "F0390",
+   "type": "decision_meeting",
+   "s": "dec_14",
+   "o": "mtg_08",
+   "entities": [
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "F0391",
+   "type": "decision_what",
+   "s": "dec_15",
+   "o": "proj_quartz",
+   "entities": [
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "F0392",
+   "type": "decision_by",
+   "s": "dec_15",
+   "o": "per_siobhan_byrne",
+   "entities": [
+    "per_siobhan_byrne",
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "F0393",
+   "type": "decision_meeting",
+   "s": "dec_15",
+   "o": "mtg_09",
+   "entities": [
+    "proj_quartz"
+   ]
+  },
+  {
+   "id": "F0394",
+   "type": "decision_what",
+   "s": "dec_16",
+   "o": "proj_atlas",
+   "entities": [
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0395",
+   "type": "decision_by",
+   "s": "dec_16",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_valentina_bhatt",
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0396",
+   "type": "decision_meeting",
+   "s": "dec_16",
+   "o": "mtg_09",
+   "entities": [
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0397",
+   "type": "decision_what",
+   "s": "dec_17",
+   "o": "proj_atlas",
+   "entities": [
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0398",
+   "type": "decision_by",
+   "s": "dec_17",
+   "o": "per_arjun_yilmaz",
+   "entities": [
+    "per_arjun_yilmaz",
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0399",
+   "type": "decision_meeting",
+   "s": "dec_17",
+   "o": "mtg_09",
+   "entities": [
+    "proj_atlas"
+   ]
+  },
+  {
+   "id": "F0400",
+   "type": "decision_what",
+   "s": "dec_18",
+   "o": "proj_kestrel",
+   "entities": [
+    "proj_kestrel"
+   ]
+  },
+  {
+   "id": "F0401",
+   "type": "decision_by",
+   "s": "dec_18",
+   "o": "per_leilani_esposito",
+   "entities": [
+    "per_leilani_esposito",
+    "proj_kestrel"
+   ]
+  },
+  {
+   "id": "F0402",
+   "type": "decision_meeting",
+   "s": "dec_18",
+   "o": "mtg_10",
+   "entities": [
+    "proj_kestrel"
+   ]
+  },
+  {
+   "id": "F0403",
+   "type": "decision_what",
+   "s": "dec_19",
+   "o": "proj_zephyr",
+   "entities": [
+    "proj_zephyr"
+   ]
+  },
+  {
+   "id": "F0404",
+   "type": "decision_by",
+   "s": "dec_19",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_valentina_bhatt",
+    "proj_zephyr"
+   ]
+  },
+  {
+   "id": "F0405",
+   "type": "decision_meeting",
+   "s": "dec_19",
+   "o": "mtg_11",
+   "entities": [
+    "proj_zephyr"
+   ]
+  },
+  {
+   "id": "F0406",
+   "type": "decision_what",
+   "s": "dec_20",
+   "o": "proj_orchid",
+   "entities": [
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0407",
+   "type": "decision_by",
+   "s": "dec_20",
+   "o": "per_zainab_popescu",
+   "entities": [
+    "per_zainab_popescu",
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0408",
+   "type": "decision_meeting",
+   "s": "dec_20",
+   "o": "mtg_11",
+   "entities": [
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0409",
+   "type": "decision_what",
+   "s": "dec_21",
+   "o": "proj_pelican",
+   "entities": [
+    "proj_pelican"
+   ]
+  },
+  {
+   "id": "F0410",
+   "type": "decision_by",
+   "s": "dec_21",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "per_emeka_doyle",
+    "proj_pelican"
+   ]
+  },
+  {
+   "id": "F0411",
+   "type": "decision_meeting",
+   "s": "dec_21",
+   "o": "mtg_12",
+   "entities": [
+    "proj_pelican"
+   ]
+  },
+  {
+   "id": "F0412",
+   "type": "decision_what",
+   "s": "dec_22",
+   "o": "proj_lumen",
+   "entities": [
+    "proj_lumen"
+   ]
+  },
+  {
+   "id": "F0413",
+   "type": "decision_by",
+   "s": "dec_22",
+   "o": "per_jaewon_laine",
+   "entities": [
+    "per_jaewon_laine",
+    "proj_lumen"
+   ]
+  },
+  {
+   "id": "F0414",
+   "type": "decision_meeting",
+   "s": "dec_22",
+   "o": "mtg_13",
+   "entities": [
+    "proj_lumen"
+   ]
+  },
+  {
+   "id": "F0415",
+   "type": "decision_what",
+   "s": "dec_23",
+   "o": "proj_sable",
+   "entities": [
+    "proj_sable"
+   ]
+  },
+  {
+   "id": "F0416",
+   "type": "decision_by",
+   "s": "dec_23",
+   "o": "per_nadia_obi",
+   "entities": [
+    "per_nadia_obi",
+    "proj_sable"
+   ]
+  },
+  {
+   "id": "F0417",
+   "type": "decision_meeting",
+   "s": "dec_23",
+   "o": "mtg_14",
+   "entities": [
+    "proj_sable"
+   ]
+  },
+  {
+   "id": "F0418",
+   "type": "decision_what",
+   "s": "dec_24",
+   "o": "proj_vireo",
+   "entities": [
+    "proj_vireo"
+   ]
+  },
+  {
+   "id": "F0419",
+   "type": "decision_by",
+   "s": "dec_24",
+   "o": "per_soren_kahale",
+   "entities": [
+    "per_soren_kahale",
+    "proj_vireo"
+   ]
+  },
+  {
+   "id": "F0420",
+   "type": "decision_meeting",
+   "s": "dec_24",
+   "o": "mtg_15",
+   "entities": [
+    "proj_vireo"
+   ]
+  },
+  {
+   "id": "F0421",
+   "type": "decision_what",
+   "s": "dec_25",
+   "o": "proj_tundra",
+   "entities": [
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0422",
+   "type": "decision_by",
+   "s": "dec_25",
+   "o": "per_valentina_bhatt",
+   "entities": [
+    "per_valentina_bhatt",
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0423",
+   "type": "decision_meeting",
+   "s": "dec_25",
+   "o": "mtg_16",
+   "entities": [
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0424",
+   "type": "incident_project",
+   "s": "INC-1040",
+   "o": "proj_tundra",
+   "entities": [
+    "proj_tundra"
+   ]
+  },
+  {
+   "id": "F0425",
+   "type": "incident_reporter",
+   "s": "INC-1040",
+   "o": "per_ximena_vogel",
+   "entities": [
+    "per_ximena_vogel"
+   ]
+  },
+  {
+   "id": "F0426",
+   "type": "incident_resolver",
+   "s": "INC-1040",
+   "o": "per_hyejin_watanabe",
+   "entities": [
+    "per_hyejin_watanabe"
+   ]
+  },
+  {
+   "id": "F0427",
+   "type": "incident_cause",
+   "s": "INC-1040",
+   "o": "a full disk on a broker node",
+   "entities": []
+  },
+  {
+   "id": "F0428",
+   "type": "incident_project",
+   "s": "INC-1047",
+   "o": "proj_heron",
+   "entities": [
+    "proj_heron"
+   ]
+  },
+  {
+   "id": "F0429",
+   "type": "incident_reporter",
+   "s": "INC-1047",
+   "o": "per_ravi_amaral",
+   "entities": [
+    "per_ravi_amaral"
+   ]
+  },
+  {
+   "id": "F0430",
+   "type": "incident_resolver",
+   "s": "INC-1047",
+   "o": "per_lucia_nowak",
+   "entities": [
+    "per_lucia_nowak"
+   ]
+  },
+  {
+   "id": "F0431",
+   "type": "incident_cause",
+   "s": "INC-1047",
+   "o": "a bad config push",
+   "entities": []
+  },
+  {
+   "id": "F0432",
+   "type": "incident_project",
+   "s": "INC-1054",
+   "o": "proj_juniper",
+   "entities": [
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0433",
+   "type": "incident_reporter",
+   "s": "INC-1054",
+   "o": "per_elif_lund",
+   "entities": [
+    "per_elif_lund"
+   ]
+  },
+  {
+   "id": "F0434",
+   "type": "incident_resolver",
+   "s": "INC-1054",
+   "o": "per_wilhelmina_zhang",
+   "entities": [
+    "per_wilhelmina_zhang"
+   ]
+  },
+  {
+   "id": "F0435",
+   "type": "incident_cause",
+   "s": "INC-1054",
+   "o": "a third-party API outage",
+   "entities": []
+  },
+  {
+   "id": "F0436",
+   "type": "incident_project",
+   "s": "INC-1061",
+   "o": "proj_orchid",
+   "entities": [
+    "proj_orchid"
+   ]
+  },
+  {
+   "id": "F0437",
+   "type": "incident_reporter",
+   "s": "INC-1061",
+   "o": "per_sunita_fuentes",
+   "entities": [
+    "per_sunita_fuentes"
+   ]
+  },
+  {
+   "id": "F0438",
+   "type": "incident_resolver",
+   "s": "INC-1061",
+   "o": "per_oluwaseun_mehta",
+   "entities": [
+    "per_oluwaseun_mehta"
+   ]
+  },
+  {
+   "id": "F0439",
+   "type": "incident_cause",
+   "s": "INC-1061",
+   "o": "a timezone bug in batch scheduling",
+   "entities": []
+  },
+  {
+   "id": "F0440",
+   "type": "incident_project",
+   "s": "INC-1068",
+   "o": "proj_nimbus",
+   "entities": [
+    "proj_nimbus"
+   ]
+  },
+  {
+   "id": "F0441",
+   "type": "incident_reporter",
+   "s": "INC-1068",
+   "o": "per_wilhelmina_zhang",
+   "entities": [
+    "per_wilhelmina_zhang"
+   ]
+  },
+  {
+   "id": "F0442",
+   "type": "incident_resolver",
+   "s": "INC-1068",
+   "o": "per_hyejin_watanabe",
+   "entities": [
+    "per_hyejin_watanabe"
+   ]
+  },
+  {
+   "id": "F0443",
+   "type": "incident_cause",
+   "s": "INC-1068",
+   "o": "a memory leak after the last deploy",
+   "entities": []
+  },
+  {
+   "id": "F0444",
+   "type": "incident_project",
+   "s": "INC-1075",
+   "o": "proj_marlin",
+   "entities": [
+    "proj_marlin"
+   ]
+  },
+  {
+   "id": "F0445",
+   "type": "incident_reporter",
+   "s": "INC-1075",
+   "o": "per_ximena_vogel",
+   "entities": [
+    "per_ximena_vogel"
+   ]
+  },
+  {
+   "id": "F0446",
+   "type": "incident_resolver",
+   "s": "INC-1075",
+   "o": "per_tendai_iyer",
+   "entities": [
+    "per_tendai_iyer"
+   ]
+  },
+  {
+   "id": "F0447",
+   "type": "incident_cause",
+   "s": "INC-1075",
+   "o": "a stale DNS record",
+   "entities": []
+  },
+  {
+   "id": "F0448",
+   "type": "incident_project",
+   "s": "INC-1082",
+   "o": "proj_willow",
+   "entities": [
+    "proj_willow"
+   ]
+  },
+  {
+   "id": "F0449",
+   "type": "incident_reporter",
+   "s": "INC-1082",
+   "o": "per_emeka_doyle",
+   "entities": [
+    "per_emeka_doyle"
+   ]
+  },
+  {
+   "id": "F0450",
+   "type": "incident_resolver",
+   "s": "INC-1082",
+   "o": "per_sunita_fuentes",
+   "entities": [
+    "per_sunita_fuentes"
+   ]
+  },
+  {
+   "id": "F0451",
+   "type": "incident_cause",
+   "s": "INC-1082",
+   "o": "a misconfigured feature flag",
+   "entities": []
+  },
+  {
+   "id": "F0452",
+   "type": "incident_project",
+   "s": "INC-1089",
+   "o": "proj_kestrel",
+   "entities": [
+    "proj_kestrel"
+   ]
+  },
+  {
+   "id": "F0453",
+   "type": "incident_reporter",
+   "s": "INC-1089",
+   "o": "per_chiara_ortega",
+   "entities": [
+    "per_chiara_ortega"
+   ]
+  },
+  {
+   "id": "F0454",
+   "type": "incident_resolver",
+   "s": "INC-1089",
+   "o": "per_elif_lund",
+   "entities": [
+    "per_elif_lund"
+   ]
+  },
+  {
+   "id": "F0455",
+   "type": "incident_cause",
+   "s": "INC-1089",
+   "o": "database connection pool exhaustion",
+   "entities": []
+  },
+  {
+   "id": "F0456",
+   "type": "incident_project",
+   "s": "INC-1096",
+   "o": "proj_vireo",
+   "entities": [
+    "proj_vireo"
+   ]
+  },
+  {
+   "id": "F0457",
+   "type": "incident_reporter",
+   "s": "INC-1096",
+   "o": "per_nadia_obi",
+   "entities": [
+    "per_nadia_obi"
+   ]
+  },
+  {
+   "id": "F0458",
+   "type": "incident_resolver",
+   "s": "INC-1096",
+   "o": "per_yuki_raman",
+   "entities": [
+    "per_yuki_raman"
+   ]
+  },
+  {
+   "id": "F0459",
+   "type": "incident_cause",
+   "s": "INC-1096",
+   "o": "an overly aggressive rate limit",
+   "entities": []
+  },
+  {
+   "id": "F0460",
+   "type": "incident_project",
+   "s": "INC-1103",
+   "o": "proj_juniper",
+   "entities": [
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0461",
+   "type": "incident_reporter",
+   "s": "INC-1103",
+   "o": "per_aleksander_siddiqui",
+   "entities": [
+    "per_aleksander_siddiqui"
+   ]
+  },
+  {
+   "id": "F0462",
+   "type": "incident_resolver",
+   "s": "INC-1103",
+   "o": "per_lucia_nowak",
+   "entities": [
+    "per_lucia_nowak"
+   ]
+  },
+  {
+   "id": "F0463",
+   "type": "incident_cause",
+   "s": "INC-1103",
+   "o": "a race condition in the sync client",
+   "entities": []
+  },
+  {
+   "id": "F0464",
+   "type": "incident_project",
+   "s": "INC-1110",
+   "o": "proj_heron",
+   "entities": [
+    "proj_heron"
+   ]
+  },
+  {
+   "id": "F0465",
+   "type": "incident_reporter",
+   "s": "INC-1110",
+   "o": "per_paulo_asante",
+   "entities": [
+    "per_paulo_asante"
+   ]
+  },
+  {
+   "id": "F0466",
+   "type": "incident_resolver",
+   "s": "INC-1110",
+   "o": "per_malik_chikwanha",
+   "entities": [
+    "per_malik_chikwanha"
+   ]
+  },
+  {
+   "id": "F0467",
+   "type": "incident_cause",
+   "s": "INC-1110",
+   "o": "a schema change without a migration",
+   "entities": []
+  },
+  {
+   "id": "F0468",
+   "type": "incident_project",
+   "s": "INC-1117",
+   "o": "proj_juniper",
+   "entities": [
+    "proj_juniper"
+   ]
+  },
+  {
+   "id": "F0469",
+   "type": "incident_reporter",
+   "s": "INC-1117",
+   "o": "per_tomasz_karimi",
+   "entities": [
+    "per_tomasz_karimi"
+   ]
+  },
+  {
+   "id": "F0470",
+   "type": "incident_resolver",
+   "s": "INC-1117",
+   "o": "per_ingrid_kowalski",
+   "entities": [
+    "per_ingrid_kowalski"
+   ]
+  },
+  {
+   "id": "F0471",
+   "type": "incident_cause",
+   "s": "INC-1117",
+   "o": "an expired TLS certificate",
+   "entities": []
+  }
+ ]
+}

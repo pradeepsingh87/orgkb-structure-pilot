@@ -1,0 +1,86 @@
+{"id": "dept_engineering", "type": "department", "name": "Engineering", "aliases": ["Eng", "the engineering org"]}
+{"id": "dept_operations", "type": "department", "name": "Operations", "aliases": ["Ops", "the operations org"]}
+{"id": "dept_product", "type": "department", "name": "Product & Design", "aliases": ["Product and Design", "P&D"]}
+{"id": "per_aleksander_moretti", "type": "person", "name": "Aleksander Moretti", "aliases": ["Aleksander", "Alek"]}
+{"id": "per_alexis_bello", "type": "person", "name": "Alexis Bello", "aliases": ["Alexis"]}
+{"id": "per_amara_vogel", "type": "person", "name": "Amara Vogel", "aliases": ["Amara"]}
+{"id": "per_anjali_iyer", "type": "person", "name": "Anjali Iyer", "aliases": ["Anjali"]}
+{"id": "per_annika_pillai", "type": "person", "name": "Annika Pillai", "aliases": ["Annika"]}
+{"id": "per_arjun_sorensen", "type": "person", "name": "Arjun Sorensen", "aliases": ["Arjun"]}
+{"id": "per_ayesha_karimi", "type": "person", "name": "Ayesha Karimi", "aliases": ["Ayesha"]}
+{"id": "per_babajide_raman", "type": "person", "name": "Babajide Raman", "aliases": ["Babajide", "Jide"]}
+{"id": "per_beatriz_watanabe", "type": "person", "name": "Beatriz Watanabe", "aliases": ["Beatriz"]}
+{"id": "per_bogdan_villanueva", "type": "person", "name": "Bogdan Villanueva", "aliases": ["Bogdan"]}
+{"id": "per_catalina_tanaka", "type": "person", "name": "Catalina Tanaka", "aliases": ["Catalina", "Cata"]}
+{"id": "per_chiara_oduya", "type": "person", "name": "Chiara Oduya", "aliases": ["Chiara"]}
+{"id": "per_desmond_novak", "type": "person", "name": "Desmond Novak", "aliases": ["Desmond", "Dez"]}
+{"id": "per_dmitri_sato", "type": "person", "name": "Dmitri Sato", "aliases": ["Dmitri", "Dima"]}
+{"id": "per_elif_volkov", "type": "person", "name": "Elif Volkov", "aliases": ["Elif"]}
+{"id": "per_farah_obi", "type": "person", "name": "Farah Obi", "aliases": ["Farah"]}
+{"id": "per_fatima_yilmaz", "type": "person", "name": "Fatima Yilmaz", "aliases": ["Fatima"]}
+{"id": "per_hamid_popescu", "type": "person", "name": "Hamid Popescu", "aliases": ["Hamid"]}
+{"id": "per_haruto_ricci", "type": "person", "name": "Haruto Ricci", "aliases": ["Haruto"]}
+{"id": "per_henrik_romero", "type": "person", "name": "Henrik Romero", "aliases": ["Henrik"]}
+{"id": "per_hyejin_castillo", "type": "person", "name": "Hyejin Castillo", "aliases": ["Hyejin"]}
+{"id": "per_ignacio_bhatt", "type": "person", "name": "Ignacio Bhatt", "aliases": ["Ignacio", "Nacho"]}
+{"id": "per_imani_kahale", "type": "person", "name": "Imani Kahale", "aliases": ["Imani"]}
+{"id": "per_ingrid_siddiqui", "type": "person", "name": "Ingrid Siddiqui", "aliases": ["Ingrid"]}
+{"id": "per_jaewon_doyle", "type": "person", "name": "Jaewon Doyle", "aliases": ["Jaewon"]}
+{"id": "per_joaquin_fuentes", "type": "person", "name": "Joaquin Fuentes", "aliases": ["Joaquin"]}
+{"id": "per_kai_kowalski", "type": "person", "name": "Kai Kowalski", "aliases": ["Kai"]}
+{"id": "per_keiko_morales", "type": "person", "name": "Keiko Morales", "aliases": ["Keiko"]}
+{"id": "per_kenji_adeyemi", "type": "person", "name": "Kenji Adeyemi", "aliases": ["Kenji"]}
+{"id": "per_kofi_ortega", "type": "person", "name": "Kofi Ortega", "aliases": ["Kofi"]}
+{"id": "per_kwame_petrova", "type": "person", "name": "Kwame Petrova", "aliases": ["Kwame"]}
+{"id": "per_leilani_amaral", "type": "person", "name": "Leilani Amaral", "aliases": ["Leilani"]}
+{"id": "per_linnea_gallagher", "type": "person", "name": "Linnea Gallagher", "aliases": ["Linnea"]}
+{"id": "per_lorenzo_mahlangu", "type": "person", "name": "Lorenzo Mahlangu", "aliases": ["Lorenzo", "Enzo"]}
+{"id": "per_lucia_park", "type": "person", "name": "Lucia Park", "aliases": ["Lucia"]}
+{"id": "per_malik_duarte", "type": "person", "name": "Malik Duarte", "aliases": ["Malik"]}
+{"id": "per_marisol_rahimi", "type": "person", "name": "Marisol Rahimi", "aliases": ["Marisol"]}
+{"id": "per_meilin_mehta", "type": "person", "name": "Meilin Mehta", "aliases": ["Meilin"]}
+{"id": "per_mikael_brennan", "type": "person", "name": "Mikael Brennan", "aliases": ["Mikael"]}
+{"id": "per_nadia_zhang", "type": "person", "name": "Nadia Zhang", "aliases": ["Nadia"]}
+{"id": "per_obinna_kapoor", "type": "person", "name": "Obinna Kapoor", "aliases": ["Obinna"]}
+{"id": "per_oluwaseun_mensah", "type": "person", "name": "Oluwaseun Mensah", "aliases": ["Oluwaseun", "Seun"]}
+{"id": "per_paulo_byrne", "type": "person", "name": "Paulo Byrne", "aliases": ["Paulo"]}
+{"id": "per_priya_nowak", "type": "person", "name": "Priya Nowak", "aliases": ["Priya"]}
+{"id": "per_rafael_oyelaran", "type": "person", "name": "Rafael Oyelaran", "aliases": ["Rafael", "Rafa"]}
+{"id": "per_ravi_esposito", "type": "person", "name": "Ravi Esposito", "aliases": ["Ravi"]}
+{"id": "per_roisin_herrera", "type": "person", "name": "Roisin Herrera", "aliases": ["Roisin"]}
+{"id": "per_saoirse_ndlovu", "type": "person", "name": "Saoirse Ndlovu", "aliases": ["Saoirse"]}
+{"id": "per_siobhan_okafor", "type": "person", "name": "Siobhan Okafor", "aliases": ["Siobhan"]}
+{"id": "per_soren_eze", "type": "person", "name": "Soren Eze", "aliases": ["Soren"]}
+{"id": "per_sunita_mori", "type": "person", "name": "Sunita Mori", "aliases": ["Sunita"]}
+{"id": "per_svetlana_haddad", "type": "person", "name": "Svetlana Haddad", "aliases": ["Svetlana", "Sveta"]}
+{"id": "per_tariq_lund", "type": "person", "name": "Tariq Lund", "aliases": ["Tariq"]}
+{"id": "per_tendai_benali", "type": "person", "name": "Tendai Benali", "aliases": ["Tendai"]}
+{"id": "per_thandiwe_lindqvist", "type": "person", "name": "Thandiwe Lindqvist", "aliases": ["Thandiwe", "Thandi"]}
+{"id": "per_tomasz_bergstrom", "type": "person", "name": "Tomasz Bergstrom", "aliases": ["Tomasz", "Tomek"]}
+{"id": "per_valentina_chikwanha", "type": "person", "name": "Valentina Chikwanha", "aliases": ["Valentina", "Vale"]}
+{"id": "per_wilhelmina_laine", "type": "person", "name": "Wilhelmina Laine", "aliases": ["Wilhelmina", "Mina"]}
+{"id": "per_ximena_hussain", "type": "person", "name": "Ximena Hussain", "aliases": ["Ximena"]}
+{"id": "per_zainab_asante", "type": "person", "name": "Zainab Asante", "aliases": ["Zainab"]}
+{"id": "proj_atlas", "type": "project", "name": "Atlas", "aliases": ["Project Atlas"]}
+{"id": "proj_heron", "type": "project", "name": "Heron", "aliases": ["Project Heron"]}
+{"id": "proj_juniper", "type": "project", "name": "Juniper", "aliases": ["Project Juniper"]}
+{"id": "proj_kestrel", "type": "project", "name": "Kestrel", "aliases": ["Project Kestrel"]}
+{"id": "proj_lumen", "type": "project", "name": "Lumen", "aliases": ["Project Lumen"]}
+{"id": "proj_marlin", "type": "project", "name": "Marlin", "aliases": ["Project Marlin"]}
+{"id": "proj_nimbus", "type": "project", "name": "Nimbus", "aliases": ["Project Nimbus"]}
+{"id": "proj_orchid", "type": "project", "name": "Orchid", "aliases": ["Project Orchid"]}
+{"id": "proj_pelican", "type": "project", "name": "Pelican", "aliases": ["Project Pelican"]}
+{"id": "proj_quartz", "type": "project", "name": "Quartz", "aliases": ["Project Quartz"]}
+{"id": "proj_sable", "type": "project", "name": "Sable", "aliases": ["Project Sable"]}
+{"id": "proj_tundra", "type": "project", "name": "Tundra", "aliases": ["Project Tundra"]}
+{"id": "proj_vireo", "type": "project", "name": "Vireo", "aliases": ["Project Vireo"]}
+{"id": "proj_willow", "type": "project", "name": "Willow", "aliases": ["Project Willow"]}
+{"id": "proj_zephyr", "type": "project", "name": "Zephyr", "aliases": ["Project Zephyr"]}
+{"id": "team_bizops", "type": "team", "name": "Business Operations", "aliases": ["BizOps", "BizOps team"]}
+{"id": "team_cs", "type": "team", "name": "Customer Success", "aliases": ["CS", "CS team"]}
+{"id": "team_data", "type": "team", "name": "Data Infrastructure", "aliases": ["Data Infra", "Data Infra team"]}
+{"id": "team_design", "type": "team", "name": "Design Research", "aliases": ["Design", "Design team"]}
+{"id": "team_mobile", "type": "team", "name": "Mobile Apps", "aliases": ["Mobile", "Mobile team"]}
+{"id": "team_platform", "type": "team", "name": "Platform Engineering", "aliases": ["Platform", "Platform team"]}
+{"id": "team_pm", "type": "team", "name": "Product Management", "aliases": ["PM", "PM team"]}
+{"id": "team_security", "type": "team", "name": "Security Engineering", "aliases": ["SecEng", "SecEng team"]}

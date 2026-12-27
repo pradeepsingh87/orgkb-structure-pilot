@@ -1,0 +1,22 @@
+{
+ "multi_hop": {
+  "graph_local": {
+   "full_support": 0.2,
+   "examined": 79.46666666666667
+  },
+  "agentic_iter": {
+   "full_support": 0.23333333333333334,
+   "examined": 17.333333333333332
+  }
+ },
+ "aggregation": {
+  "graph_local": {
+   "full_support": 0.4,
+   "examined": 84.26666666666667
+  },
+  "agentic_iter": {
+   "full_support": 0.3333333333333333,
+   "examined": 18.0
+  }
+ }
+}

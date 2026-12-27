@@ -1,0 +1,1854 @@
+{
+ "flags": [
+  {
+   "seed": 15,
+   "system": "bm25",
+   "type": "aggregation",
+   "dev_minus_test": 0.3238095238095238
+  },
+  {
+   "seed": 15,
+   "system": "dense",
+   "type": "aggregation",
+   "dev_minus_test": 0.3523809523809524
+  },
+  {
+   "seed": 15,
+   "system": "hybrid",
+   "type": "aggregation",
+   "dev_minus_test": 0.3619047619047619
+  },
+  {
+   "seed": 15,
+   "system": "graph_local",
+   "type": "aggregation",
+   "dev_minus_test": 0.3619047619047619
+  },
+  {
+   "seed": 15,
+   "system": "agentic_iter",
+   "type": "aggregation",
+   "dev_minus_test": 0.38095238095238093
+  },
+  {
+   "seed": 15,
+   "system": "router",
+   "type": "aggregation",
+   "dev_minus_test": 0.4476190476190476
+  },
+  {
+   "seed": 15,
+   "system": "router_oracle",
+   "type": "aggregation",
+   "dev_minus_test": 0.38095238095238093
+  },
+  {
+   "seed": 15,
+   "system": "ce_rerank",
+   "type": "aggregation",
+   "dev_minus_test": 0.2571428571428571
+  },
+  {
+   "seed": 15,
+   "system": "dense_bge",
+   "type": "aggregation",
+   "dev_minus_test": 0.20952380952380956
+  },
+  {
+   "seed": 15,
+   "system": "graph_local_bm25",
+   "type": "aggregation",
+   "dev_minus_test": 0.3904761904761905
+  },
+  {
+   "seed": 15,
+   "system": "agentic_iter_bm25",
+   "type": "aggregation",
+   "dev_minus_test": 0.2476190476190476
+  }
+ ],
+ "per_template": {
+  "seed15/aggregation/hybrid": {
+   "ag_dependencies": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/bm25": {
+   "ag_dependencies": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/dense": {
+   "ag_dependencies": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     2,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/graph_local": {
+   "ag_dependencies": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/agentic_iter": {
+   "ag_dependencies": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/router": {
+   "ag_dependencies": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/router_oracle": {
+   "ag_dependencies": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/ce_rerank": {
+   "ag_dependencies": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     2,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     2,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     2,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/dense_bge": {
+   "ag_dependencies": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     2,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     2,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/graph_local_bm25": {
+   "ag_dependencies": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   }
+  },
+  "seed15/aggregation/agentic_iter_bm25": {
+   "ag_dependencies": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_dependents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_dept_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_dept_teams": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_direct_reports": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     4
+    ]
+   },
+   "ag_inc_reporters": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_inc_resolvers": {
+    "dev": [
+     0,
+     0
+    ],
+    "test": [
+     1,
+     3
+    ]
+   },
+   "ag_owner_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_decisions": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_person_leads": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     1
+    ]
+   },
+   "ag_person_projects": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     3
+    ]
+   },
+   "ag_proj_incidents": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_proj_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     1,
+     2
+    ]
+   },
+   "ag_skill_people": {
+    "dev": [
+     3,
+     3
+    ],
+    "test": [
+     0,
+     0
+    ]
+   },
+   "ag_team_members": {
+    "dev": [
+     0,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   },
+   "ag_team_projects": {
+    "dev": [
+     1,
+     1
+    ],
+    "test": [
+     0,
+     2
+    ]
+   }
+  }
+ }
+}

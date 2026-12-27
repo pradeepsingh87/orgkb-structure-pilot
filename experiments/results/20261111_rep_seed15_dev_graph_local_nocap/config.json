@@ -1,0 +1,14 @@
+{
+ "split": "dev",
+ "base": {
+  "min_weight": 8,
+  "max_neighbors": 5,
+  "ref_entities": false
+ },
+ "max_neighbors": null,
+ "min_weights": [
+  1,
+  3,
+  8
+ ]
+}

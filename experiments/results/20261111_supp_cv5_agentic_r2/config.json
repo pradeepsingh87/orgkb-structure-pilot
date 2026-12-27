@@ -1,0 +1,2031 @@
+{
+ "grid": [
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": false
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 1,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 2,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 1,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 2,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 3,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "rrf",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "interleave",
+   "edge_filter": 3,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": null,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 1,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 2,
+   "sentence_focus": true
+  },
+  {
+   "read_m": 3,
+   "max_new": 5,
+   "merge_scheme": "step1_first",
+   "edge_filter": 3,
+   "sentence_focus": true
+  }
+ ],
+ "default": {
+  "read_m": 2,
+  "max_new": 3,
+  "merge_scheme": "rrf",
+  "edge_filter": null,
+  "sentence_focus": false
+ },
+ "k": 10,
+ "folds": 5,
+ "seed": 13,
+ "split": "dev+test answerable"
+}

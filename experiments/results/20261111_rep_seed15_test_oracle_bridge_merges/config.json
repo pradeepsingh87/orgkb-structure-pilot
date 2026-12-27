@@ -1,0 +1,9 @@
+{
+ "label": "ORACLE DIAGNOSTIC (gold bridge_entities)",
+ "merges": [
+  "oracle_bridge_step1_first",
+  "oracle_bridge_rrf",
+  "oracle_bridge_interleave"
+ ],
+ "split": "test"
+}

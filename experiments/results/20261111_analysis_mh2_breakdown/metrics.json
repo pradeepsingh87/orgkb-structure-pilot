@@ -1,0 +1,360 @@
+{
+ "by_template": {
+  "multi_hop_2": [
+   {
+    "template": "m2_decider_team",
+    "chain": "decision_by:fwd+member_of:fwd",
+    "dev/bm25_n": 1,
+    "test/bm25_n": 4,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_dep_lead",
+    "chain": "depends_on:fwd+leads_project:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 3,
+    "dev/bm25": 0.5,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.3333333333333333,
+    "test/hybrid": 0.3333333333333333,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_dep_owner",
+    "chain": "depends_on:fwd+owns_project:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 3,
+    "dev/bm25": 0.5,
+    "dev/hybrid": 0.5,
+    "dev/agentic_iter": 0.5,
+    "test/bm25": 0.3333333333333333,
+    "test/hybrid": 0.3333333333333333,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_expert_team",
+    "chain": "has_skill:rev+member_of:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 3,
+    "dev/bm25": 1.0,
+    "dev/hybrid": 1.0,
+    "dev/agentic_iter": 1.0,
+    "test/bm25": 0.6666666666666666,
+    "test/hybrid": 0.3333333333333333,
+    "test/agentic_iter": 0.6666666666666666
+   },
+   {
+    "template": "m2_inc_lead",
+    "chain": "incident_project:fwd+leads_project:fwd",
+    "dev/bm25_n": 1,
+    "test/bm25_n": 4,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_inc_owner",
+    "chain": "incident_project:fwd+owns_project:fwd",
+    "dev/bm25_n": 1,
+    "test/bm25_n": 4,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 1.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_owner_dept",
+    "chain": "owns_project:fwd+team_in_dept:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 3,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.5,
+    "dev/agentic_iter": 0.5,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_owner_lead",
+    "chain": "owns_project:fwd+leads_team:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 3,
+    "dev/bm25": 0.5,
+    "dev/hybrid": 0.5,
+    "dev/agentic_iter": 0.5,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_person_dept",
+    "chain": "member_of:fwd+team_in_dept:fwd",
+    "dev/bm25_n": 3,
+    "test/bm25_n": 1,
+    "dev/bm25": 0.3333333333333333,
+    "dev/hybrid": 0.3333333333333333,
+    "dev/agentic_iter": 0.3333333333333333,
+    "test/bm25": 1.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_projlead_manager",
+    "chain": "leads_project:fwd+reports_to:fwd",
+    "test/bm25_n": 4,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_reporter_team",
+    "chain": "incident_reporter:fwd+member_of:fwd",
+    "dev/bm25_n": 1,
+    "test/bm25_n": 3,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 1.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_resolver_manager",
+    "chain": "incident_resolver:fwd+reports_to:fwd",
+    "test/bm25_n": 4,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m2_skip_manager",
+    "chain": "reports_to:fwd+reports_to:fwd",
+    "dev/bm25_n": 1,
+    "test/bm25_n": 3,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 1.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   }
+  ],
+  "multi_hop_3": [
+   {
+    "template": "m3_decider_dept",
+    "chain": "decision_by:fwd+member_of:fwd+team_in_dept:fwd",
+    "test/bm25_n": 4,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_dep_lead_manager",
+    "chain": "depends_on:fwd+leads_project:fwd+reports_to:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 2,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_dep_owner_lead",
+    "chain": "depends_on:fwd+owns_project:fwd+leads_team:fwd",
+    "test/bm25_n": 4,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_expert_dept",
+    "chain": "has_skill:rev+member_of:fwd+team_in_dept:fwd",
+    "dev/bm25_n": 1,
+    "test/bm25_n": 3,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_inc_lead_manager",
+    "chain": "incident_project:fwd+leads_project:fwd+reports_to:fwd",
+    "test/bm25_n": 4,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_inc_owner_dept",
+    "chain": "incident_project:fwd+owns_project:fwd+team_in_dept:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 2,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_inc_owner_lead",
+    "chain": "incident_project:fwd+owns_project:fwd+leads_team:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 2,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_owner_dept_head",
+    "chain": "owns_project:fwd+team_in_dept:fwd+heads_dept:fwd",
+    "dev/bm25_n": 1,
+    "test/bm25_n": 3,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_projlead_skip",
+    "chain": "leads_project:fwd+reports_to:fwd+reports_to:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 2,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   },
+   {
+    "template": "m3_reporter_dept",
+    "chain": "incident_reporter:fwd+member_of:fwd+team_in_dept:fwd",
+    "dev/bm25_n": 2,
+    "test/bm25_n": 2,
+    "dev/bm25": 0.0,
+    "dev/hybrid": 0.0,
+    "dev/agentic_iter": 0.0,
+    "test/bm25": 0.0,
+    "test/hybrid": 0.0,
+    "test/agentic_iter": 0.0
+   }
+  ]
+ },
+ "composition": {
+  "multi_hop_2/dev": {
+   "n": 18,
+   "hard": 12,
+   "any_single_doc_hop": 12,
+   "n_templates": 11
+  },
+  "multi_hop_2/test": {
+   "n": 42,
+   "hard": 34,
+   "any_single_doc_hop": 34,
+   "n_templates": 13
+  },
+  "multi_hop_3/dev": {
+   "n": 12,
+   "hard": 12,
+   "any_single_doc_hop": 12,
+   "n_templates": 7
+  },
+  "multi_hop_3/test": {
+   "n": 28,
+   "hard": 28,
+   "any_single_doc_hop": 26,
+   "n_templates": 10
+  }
+ },
+ "shared_templates": {
+  "multi_hop_2/bm25": {
+   "dev": [
+    6,
+    18
+   ],
+   "test": [
+    5,
+    34
+   ]
+  },
+  "multi_hop_2/hybrid": {
+   "dev": [
+    6,
+    18
+   ],
+   "test": [
+    3,
+    34
+   ]
+  },
+  "multi_hop_2/agentic_iter": {
+   "dev": [
+    9,
+    18
+   ],
+   "test": [
+    2,
+    34
+   ]
+  },
+  "multi_hop_3/bm25": {
+   "dev": [
+    0,
+    12
+   ],
+   "test": [
+    0,
+    16
+   ]
+  },
+  "multi_hop_3/hybrid": {
+   "dev": [
+    0,
+    12
+   ],
+   "test": [
+    0,
+    16
+   ]
+  },
+  "multi_hop_3/agentic_iter": {
+   "dev": [
+    0,
+    12
+   ],
+   "test": [
+    0,
+    16
+   ]
+  }
+ },
+ "fisher_dev_gt_test": {
+  "multi_hop_2/bm25/shared_templates": 0.1147620789167161,
+  "multi_hop_2/hybrid/shared_templates": 0.035464516981630764,
+  "multi_hop_2/agentic_iter/shared_templates": 0.00047671586759609724,
+  "multi_hop_3/bm25/shared_templates": 1.0,
+  "multi_hop_3/hybrid/shared_templates": 1.0,
+  "multi_hop_3/agentic_iter/shared_templates": 1.0
+ }
+}
